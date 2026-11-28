@@ -37,6 +37,7 @@ ICAO_RE = re.compile(r"^[A-Z0-9]{4}$")
 SECTOR_RE = re.compile(r"^[A-Z0-9_]+$")
 ZONE_KINDS: list[str] = list(RULES.get("zone_kinds", []))
 POSITION_ROLES: list[str] = list(RULES.get("position_roles", []))
+MAP_KINDS: tuple[str, ...] = ("tower", "approach", "center")
 FREQ_RE = re.compile(r"^\d{3}\.\d{3}$")
 LEVEL_RE = re.compile(r"^(?:[FA]\d{3}|EVEN|ODD)$")
 CODE_RE = re.compile(RULES["code_pattern"])
@@ -46,7 +47,7 @@ KEYS = {
     "layout_root": {"configurations", "runway_combinations"},
     "coordination_root": {"agreements"},
     "unit": {"id", "call_sign", "part_of", "title", "services", "airport", "unassigned_frequencies"},
-    "position": {"call_sign", "unit", "frequency", "roles", "airports"},
+    "position": {"call_sign", "unit", "frequency", "roles", "airports", "map_kind"},
     "zone": {"sector", "kind", "airport"},
     "configuration_entry": {"positions", "airports", "valid_for_runways"},
     "runway_combination": {"id", "title", "airports"},
@@ -385,9 +386,18 @@ def _check_positions(w: _Walk, payload: dict, units: dict[str, dict]) -> dict[st
             for a_index, code in enumerate(w.array(pos, "airports", where)):
                 if not isinstance(code, str) or not ICAO_RE.search(code):
                     w.add("TMA_AIRPORT_INVALID", f"{where}.airports[{a_index}]", code)
+        _check_map_kind(w, pos, where)
         if cs:
             positions[cs] = {"call_sign": cs, "unit": unit_id, "frequency": freq}
     return positions
+
+
+def _check_map_kind(w: _Walk, node: dict, where: str) -> None:
+    if "map_kind" not in node:
+        return
+    value = node["map_kind"]
+    if not isinstance(value, str) or value not in MAP_KINDS:
+        w.add("TMA_FIELD_SHAPE", f"{where}.map_kind", f"one of: {', '.join(MAP_KINDS)}")
 
 
 def _check_services(w: _Walk, unit: dict, where: str, *, required: bool = True) -> list[str]:

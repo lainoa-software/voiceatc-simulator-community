@@ -564,6 +564,30 @@ class TmaCheckerTests(unittest.TestCase):
                 payload = json.loads((CASES_DIR / name).read_text(encoding="utf-8"))
                 self.assertEqual(3, payload["schema"])
 
+    def test_position_map_kind_is_accepted_and_validated(self) -> None:
+        base_defs = {
+            "schema": 3,
+            "units": [{"id": "LEPAAPP", "call_sign": "Palma Control", "services": ["approach_radar"]}],
+            "positions": [{"call_sign": "LECPMXX", "unit": "LEPAAPP", "frequency": "120.700"}],
+        }
+        layout = {
+            "schema": 3,
+            "configurations": {
+                "LEPAAPP": {"1": {"positions": {"LECPMXX": ["SECMXX"]}, "airports": ["LEMH"]}}
+            },
+        }
+        for kind in ("tower", "approach", "center"):
+            defs = {**base_defs, "positions": [{**base_defs["positions"][0], "map_kind": kind}]}
+            with self.subTest(map_kind=kind):
+                self.assertEqual([], MODULE.check(defs, layout, "PALMA_TMA", {"SECMXX"}))
+        for bad in ("violet", 123, ""):
+            defs = {**base_defs, "positions": [{**base_defs["positions"][0], "map_kind": bad}]}
+            with self.subTest(map_kind=bad):
+                problems = MODULE.check(defs, layout, "PALMA_TMA", {"SECMXX"})
+                self.assertEqual([("TMA_FIELD_SHAPE", 'positions[0] "LECPMXX".map_kind')],
+                                 [(p.code, p.where) for p in problems])
+                self.assertIn("one of: tower, approach, center", problems[0].value)
+
     def test_parent_acc_sectors_and_part_of_pass_check_bundle(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
