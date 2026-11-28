@@ -57,8 +57,8 @@
       "content_type": "application/zip",
       "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-28/runway-configs-2612.zip",
       "preserves_repo_paths": true,
-      "sha256": "cfb4a18ed2a56691fc584229474cde9fe7e4e3d0b98f547cf7a45c72961a1564",
-      "size_bytes": 81463
+      "sha256": "6d6d1bd16b331b23ec6f4112731610bcb9f98ad2a300288f83bcf4a6e9191db4",
+      "size_bytes": 81534
     },
     "sector_data_zip": {
       "asset_name": "sector-data-2612.zip",
@@ -70,8 +70,8 @@
       "size_bytes": 580738
     }
   },
-  "commit_sha": "62f98661e6b037ab75900f91032982ba22c70044",
-  "published_at": "2026-11-28T08:53:46Z",
+  "commit_sha": "c8c41ebdac5016ad5d84f6528c7aeae43a778ade",
+  "published_at": "2026-11-28T16:01:04Z",
   "release_tag": "daily-2026-11-28",
   "release_title": "Daily Community Release - Saturday 2026-11-28",
   "repo": "lainoa-software/voiceatc-simulator-community",

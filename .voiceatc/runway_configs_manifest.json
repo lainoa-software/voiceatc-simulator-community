@@ -673,8 +673,8 @@
     },
     "LEPA": {
       "repo_path": "L/LE/LECB/LECP/PALMA_TMA/LEPA/runway_configs.json",
-      "sha256": "725bfc058370e7b1cc494df09e6b12859c5537d540a8495bd007787f777d64ce",
-      "size_bytes": 364
+      "sha256": "d87675ad9c6fe6a555a19733c75f83ce02edd5728da18d42999b889fef6d6097",
+      "size_bytes": 828
     },
     "LEPP": {
       "repo_path": "L/LE/LECM/LECM_R1/BILBAO_TMA/LEPP/runway_configs.json",
@@ -1313,12 +1313,12 @@
     }
   },
   "asset_name": "runway-configs-2612.zip",
-  "commit_sha": "62f98661e6b037ab75900f91032982ba22c70044",
+  "commit_sha": "c8c41ebdac5016ad5d84f6528c7aeae43a778ade",
   "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-28/runway-configs-2612.zip",
-  "published_at": "2026-11-28T08:53:46Z",
+  "published_at": "2026-11-28T16:01:04Z",
   "release_tag": "daily-2026-11-28",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 2,
-  "sha256": "cfb4a18ed2a56691fc584229474cde9fe7e4e3d0b98f547cf7a45c72961a1564",
-  "size_bytes": 81463
+  "sha256": "6d6d1bd16b331b23ec6f4112731610bcb9f98ad2a300288f83bcf4a6e9191db4",
+  "size_bytes": 81534
 }
