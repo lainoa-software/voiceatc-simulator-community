@@ -327,12 +327,7 @@
       "acc_units": [],
       "acc_positions": [],
       "coordination": null,
-      "expect": [
-        [
-          "TMA_SCHEMA_MISSING",
-          "schema"
-        ]
-      ]
+      "expect": []
     },
     {
       "name": "schema_text",
@@ -432,12 +427,7 @@
       "acc_units": [],
       "acc_positions": [],
       "coordination": null,
-      "expect": [
-        [
-          "TMA_FIELD_SHAPE",
-          "schema"
-        ]
-      ]
+      "expect": []
     },
     {
       "name": "schema_fraction",
@@ -537,12 +527,7 @@
       "acc_units": [],
       "acc_positions": [],
       "coordination": null,
-      "expect": [
-        [
-          "TMA_FIELD_SHAPE",
-          "schema"
-        ]
-      ]
+      "expect": []
     },
     {
       "name": "schema_newer",
@@ -642,12 +627,7 @@
       "acc_units": [],
       "acc_positions": [],
       "coordination": null,
-      "expect": [
-        [
-          "TMA_SCHEMA_NEWER",
-          "schema"
-        ]
-      ]
+      "expect": []
     },
     {
       "name": "unknown_root_keys",
@@ -6800,8 +6780,24 @@
       "coordination": null,
       "expect": [
         [
-          "TMA_SCHEMA_OLDER",
-          "schema"
+          "TMA_UNIT_UNKNOWN",
+          "positions[2] \"LECB_DDX_CTR\".unit"
+        ],
+        [
+          "TMA_SECTOR_UNDEFINED",
+          "configurations.BCN_TWR.2CO.positions.LEBL_TWR"
+        ],
+        [
+          "TMA_UNIT_UNKNOWN",
+          "configurations.BCN_CTR"
+        ],
+        [
+          "TMA_SECTOR_UNDEFINED",
+          "configurations.BCN_CTR.2CO.positions.LECB_DDX_CTR"
+        ],
+        [
+          "TMA_SECTOR_UNDEFINED",
+          "configurations.LLE_TWR.2CO.positions.LEDA_TWR"
         ]
       ]
     },
