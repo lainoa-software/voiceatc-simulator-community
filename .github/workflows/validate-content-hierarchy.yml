@@ -28,6 +28,8 @@ jobs:
         run: python -m unittest discover -s tests -p "test_*.py"
       - name: Validate content hierarchy
         run: python tools/content_hierarchy.py --validate-only
+      - name: Validate schema stamp
+        run: python tools/schema_stamp.py --check
       - name: Validate routes file
         run: python tools/routes_release_manifest.py --validate-only
       - name: Validate default routes file

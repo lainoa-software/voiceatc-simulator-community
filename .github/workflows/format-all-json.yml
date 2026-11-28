@@ -36,6 +36,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: npm ci
+      - run: python tools/schema_stamp.py --write
       - run: npm run format:json
       # Formatting changes the exact bytes protected by the visual manifest.
       # Refresh it in the same commit so main can never contain formatted data
