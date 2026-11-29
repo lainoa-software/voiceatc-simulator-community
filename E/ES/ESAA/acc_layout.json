@@ -4,7 +4,7 @@
     "ESOS_Y": {
       "1": {
         "positions": {
-          "ESOS 348NFK": ["OS1", "OS2", "OS6", "OS7", "OS9"]
+          "ESOS 12679": ["OS1", "OS2", "OS6", "OS7", "OS9"]
         }
       },
       "2": {
@@ -17,7 +17,7 @@
     "ESOS_Z": {
       "1": {
         "positions":{
-          "ESOS 12679": ["OS3", "OS4", "OS8", "OSF", "OSN", "OSK"]
+          "ESOS 348NFK": ["OS3", "OS4", "OS8", "OSF", "OSN", "OSK"]
         }
       },
       "2": {
