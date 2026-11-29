@@ -58,7 +58,7 @@ def typed_names(payload: object) -> set[str]:
 
 class TmaCheckerTests(unittest.TestCase):
     def test_every_corpus_case_matches_in_order(self) -> None:
-        self.assertEqual(73, len(CORPUS["cases"]))
+        self.assertEqual(76, len(CORPUS["cases"]))
         for case in CORPUS["cases"]:
             with self.subTest(case=case["name"]):
                 problems = MODULE.check(
@@ -73,10 +73,9 @@ class TmaCheckerTests(unittest.TestCase):
                 )
                 self.assertEqual([[problem.code, problem.where] for problem in problems], case["expect"])
 
-    def test_typed_code_form_is_accepted(self) -> None:
-        """The creator's code form (four-character prefix, then two to six capitals or digits,
-        no underscore) passes; the older ICAO_part_TYPE form still does, and a code that is
-        neither is still refused."""
+    def test_seat_code_form_is_accepted(self) -> None:
+        """Capital letters or digits in words split by one space, hyphen or underscore pass;
+        trailing/doubled separators and lowercase are refused."""
         defs = {
             "schema": 3,
             "units": [{"id": "LEPAAPP", "call_sign": "Palma Control",
@@ -87,7 +86,7 @@ class TmaCheckerTests(unittest.TestCase):
             "positions": {"LECPIXX": ["LECPIXX"]}, "airports": ["LEIB"]}}}}
         problems = MODULE.check(defs, layout, "PALMA_TMA", {"LECPIXX"})
         self.assertEqual([], [[problem.code, problem.where] for problem in problems])
-        for bad in ("LECP", "LECP_IXX", "LECPIXXAPPX"):
+        for bad in ("LECP_", "lecpixx", "LECP  IXX", " LECPIXX"):
             broken = {**defs, "positions": [{"call_sign": bad, "unit": "LEPAAPP",
                                              "frequency": "134.825"}]}
             with self.subTest(code=bad):
@@ -95,6 +94,23 @@ class TmaCheckerTests(unittest.TestCase):
                     "TMA_UNIT_CODE",
                     [problem.code for problem in
                      MODULE.check(broken, layout, "PALMA_TMA", {"LECPIXX"})])
+
+    def test_undeclared_layout_position_reports_position_unknown(self) -> None:
+        defs = {
+            "schema": 3,
+            "units": [{"id": "LEPAAPP", "call_sign": "Palma Control",
+                       "services": ["approach_radar"]}],
+            "positions": [{"call_sign": "ESOS 12679", "unit": "LEPAAPP", "frequency": "134.825"}],
+        }
+        layout = {"schema": 3, "configurations": {"LEPAAPP": {"3D": {
+            "positions": {"ESOS_UNKNOWN": ["LECPIXX"]}, "airports": ["LEIB"]}}}}
+        problems = MODULE.check(defs, layout, "PALMA_TMA", {"LECPIXX"})
+        self.assertEqual(1, len(problems))
+        self.assertEqual("TMA_POSITION_UNKNOWN", problems[0].code)
+        self.assertEqual(
+            'PALMA_TMA/tma_layout.json configurations.LEPAAPP.3D.positions.ESOS_UNKNOWN: position "ESOS_UNKNOWN" is not in positions.',
+            problems[0].message("PALMA_TMA"),
+        )
 
     def test_message_case_sentence_is_exact(self) -> None:
         message_case = CORPUS["message_case"]
@@ -242,7 +258,7 @@ class TmaCheckerTests(unittest.TestCase):
             self.assertEqual(
                 [
                     'BARCELONA_TMA/tma_coordination.json agreements[0] "LEBL_ARR_ALBER_LFMM".from: '
-                    'unit "LFMM_CTR" is not in units.'
+                    '"LFMM_CTR" is neither a unit nor a position.'
                 ],
                 sentences,
             )
@@ -282,7 +298,7 @@ class TmaCheckerTests(unittest.TestCase):
             self.assertEqual(
                 [
                     'BARCELONA_TMA/tma_coordination.json agreements[0] "LEBL_DEP_GEANT_LFXX".to: '
-                    'unit "LFXX_CTR" is not in units.'
+                    '"LFXX_CTR" is neither a unit nor a position.'
                 ],
                 MODULE.check_bundle(bundle),
             )
@@ -331,7 +347,7 @@ class TmaCheckerTests(unittest.TestCase):
                     "LFFF_TWR",
                     [
                         'BARCELONA_TMA/tma_coordination.json agreements[0] '
-                        '"LEBL_ARR_ALBER_LFFF".from: unit "LFFF_TWR" is not in units.'
+                        '"LEBL_ARR_ALBER_LFFF".from: "LFFF_TWR" is neither a unit nor a position.'
                     ],
                 ),
             ):
@@ -420,7 +436,7 @@ class TmaCheckerTests(unittest.TestCase):
             self.assertEqual(
                 [
                     'BARCELONA_TMA/tma_coordination.json agreements[0] '
-                    '"LEBL_DEP_GEANT_OUTSIDE".to: unit "A/BX" is not in units.'
+                    '"LEBL_DEP_GEANT_OUTSIDE".to: "A/BX" is neither a unit nor a position.'
                 ],
                 MODULE.check_bundle(bundle),
             )

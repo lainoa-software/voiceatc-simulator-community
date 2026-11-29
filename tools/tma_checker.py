@@ -475,7 +475,7 @@ def _check_layout(
             for cs_var, sids in pos_map.items():
                 cs = str(cs_var)
                 if cs not in positions:
-                    w.add("TMA_UNIT_UNKNOWN", f"{cwhere}.positions.{cs}", cs)
+                    w.add("TMA_POSITION_UNKNOWN", f"{cwhere}.positions.{cs}", cs)
                 if not isinstance(sids, list) or not sids:
                     w.add("TMA_FIELD_SHAPE", f"{cwhere}.positions.{cs}", "a non-empty list of sector ids")
                     continue
@@ -597,7 +597,7 @@ def _check_agreements(
         ends = [w.text(row, key, where) for key in ("from", "to")]
         for key, eid in zip(("from", "to"), ends):
             if eid and eid not in units and eid not in positions:
-                w.add("TMA_UNIT_UNKNOWN", f"{where}.{key}", eid)
+                w.add("TMA_END_UNKNOWN", f"{where}.{key}", eid)
         if ends[0] and ends[0] == ends[1]:
             w.add("TMA_AGREEMENT_SAME_UNIT", where, name)
         fixes = _check_agreement_fixes(w, row, where)
