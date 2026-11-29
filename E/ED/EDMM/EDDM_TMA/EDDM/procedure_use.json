@@ -1,0 +1,85 @@
+{
+  "schema": 3,
+  "airport": "EDDM",
+  "airac_min": 2503,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "sids": [
+        "MIQ8E",
+        "MIQ8S",
+        "MIQ9N",
+        "MIQ9Q",
+        "BIBA3W",
+        "KIRD3W",
+        "ROTA3W",
+        "TULS4W",
+        "TURB7W",
+        "VAVO3W"
+      ],
+      "spawn": false
+    },
+    {
+      "configs": ["26"],
+      "stars": [
+        "BAGS1C",
+        "BETO1A",
+        "LAND2A",
+        "LULA2C",
+        "NAPS4A",
+        "NIRG2C",
+        "RAST1C",
+        "ROKI1A",
+        "VATE1C",
+        "VESU2C"
+      ],
+      "spawn": false
+    },
+    {
+      "configs": ["26"],
+      "sids": [
+        "AKIN1E",
+        "AKIN1Q",
+        "ALG2E",
+        "ALG2Q",
+        "ANKE9E",
+        "ANKE9Q",
+        "BIBA2E",
+        "BIBA2Q",
+        "BIBA4N",
+        "EVIV4E",
+        "EVIV4Q",
+        "GIVM6E",
+        "GIVM6Q",
+        "INPU3E",
+        "INPU3Q",
+        "KIRD2E",
+        "KIRD2Q",
+        "MERS2P",
+        "MERS2T",
+        "MERS4E",
+        "MERS4Q",
+        "OBAX2P",
+        "OBAX2T",
+        "OLAS2E",
+        "OLAS2N",
+        "OLAS2Q",
+        "RIDA6N",
+        "RIDA7E",
+        "RIDA7Q",
+        "ROTA4E",
+        "ROTA4Q",
+        "TULS2Q",
+        "TULS3E",
+        "TURB6E",
+        "TURB7Q",
+        "VAVO3E",
+        "VAVO3Q"
+      ],
+      "spawn": false
+    }
+  ]
+}
