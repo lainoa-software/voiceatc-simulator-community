@@ -1,8 +1,8 @@
 {
   "asset_name": "runway-configs-2612-full.zip",
-  "commit_sha": "5e0d6889adbfc7b1fc446ce2b52e1d9825fe4b6f",
+  "commit_sha": "19e5511183961d41ba2a03652eed8f53656b88bc",
   "dataset": "runway_configs",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-f/runway-configs-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-g/runway-configs-2612-full.zip",
   "entries": [
     {
       "id": "CYEG",
@@ -3439,9 +3439,9 @@
     }
   ],
   "entry_count": 528,
-  "generated_at": "2026-11-29T17:23:36Z",
-  "published_at": "2026-11-29T17:23:36Z",
-  "release_tag": "daily-2026-11-29-f",
+  "generated_at": "2026-11-29T20:43:35Z",
+  "published_at": "2026-11-29T20:43:35Z",
+  "release_tag": "daily-2026-11-29-g",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "sha256": "e02ce1ac237d1502921b1c25d2e821f816636b620c6ce72f6a4d5bf9397a5e91",
   "size_bytes": 175128
