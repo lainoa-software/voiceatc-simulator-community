@@ -42,9 +42,9 @@ LEVEL_RE = re.compile(r"^(?:[FA]\d{3}|EVEN|ODD)$")
 CODE_RE = re.compile(RULES["code_pattern"])
 
 KEYS = {
-    "definitions_root": {"schema", "units", "positions", "zones"},
-    "layout_root": {"schema", "configurations", "runway_combinations"},
-    "coordination_root": {"schema", "agreements"},
+    "definitions_root": {"units", "positions", "zones"},
+    "layout_root": {"configurations", "runway_combinations"},
+    "coordination_root": {"agreements"},
     "unit": {"id", "call_sign", "part_of", "title", "services", "airport", "unassigned_frequencies"},
     "position": {"call_sign", "unit", "frequency", "roles", "airports"},
     "zone": {"sector", "kind", "airport"},
@@ -72,7 +72,6 @@ class Problem:
             .replace("{value}", self.value)
             .replace("{expected}", self.expected)
             .replace("{allowed}", self.allowed)
-            .replace("{schema}", str(RULES["schema"]))
         )
 
 
@@ -118,6 +117,8 @@ class _Walk:
             self.add("TMA_FIELD_SHAPE", where, "an object")
             return False
         for key in sorted(set(node) - KEYS[kind]):
+            if kind.endswith("_root") and key == "schema":
+                continue
             self.add("TMA_UNKNOWN_KEY", where, key, allowed=", ".join(sorted(KEYS[kind])))
         return True
 
@@ -153,23 +154,6 @@ class _Walk:
             self.add("TMA_LEVEL_INVALID", where, value)
 
 
-def _check_schema(w: _Walk, payload: dict, expected_schema: int) -> bool:
-    if "schema" not in payload:
-        w.add("TMA_SCHEMA_MISSING", "schema")
-        return False
-    schema = payload["schema"]
-    if not _is_whole(schema) or float(schema) < 1.0:
-        w.add("TMA_FIELD_SHAPE", "schema", "a whole number")
-        return False
-    if int(schema) > expected_schema:
-        w.add("TMA_SCHEMA_NEWER", "schema", schema)
-        return False
-    if int(schema) < expected_schema:
-        w.add("TMA_SCHEMA_OLDER", "schema", schema)
-        return False
-    return True
-
-
 def check(
     defs_payload: object,
     layout_payload: object,
@@ -180,12 +164,9 @@ def check(
     coordination_payload: object = None,
     sector_catalog: dict[str, dict] | None = None,
 ) -> list[Problem]:
-    expected_schema = int(RULES.get("schema", 3))
     w = _Walk(bundle_key, sector_ids, str(RULES.get("file_name", "tma_definitions.json")))
     if not isinstance(defs_payload, dict):
         w.add("TMA_JSON_INVALID", "")
-        return w.problems
-    if not _check_schema(w, defs_payload, expected_schema):
         return w.problems
     w.keys(defs_payload, "definitions_root", "")
 
@@ -195,8 +176,7 @@ def check(
         lw.add("TMA_JSON_INVALID", "")
     else:
         layout = layout_payload
-        if _check_schema(lw, layout, expected_schema):
-            lw.keys(layout, "layout_root", "")
+        lw.keys(layout, "layout_root", "")
 
     airports = _derive_airports(layout)
     units = _check_units(w, defs_payload, airports, forbid_center=True, parent_units=acc_units or [])
@@ -225,22 +205,18 @@ def check_acc(
     sector_ids: set[str] | None = None,
     sector_catalog: dict[str, dict] | None = None,
 ) -> list[Problem]:
-    expected_schema = int(RULES.get("schema", 3))
     ids = sector_ids or set()
     w = _Walk(bundle_key, ids, str(RULES.get("acc_file_name", "acc_definitions.json")))
     if not isinstance(defs_payload, dict):
         w.add("TMA_JSON_INVALID", "")
-        return w.problems
-    if not _check_schema(w, defs_payload, expected_schema):
         return w.problems
     w.keys(defs_payload, "definitions_root", "")
     units = _check_units(w, defs_payload, [], forbid_center=False)
     positions = _check_positions(w, defs_payload, units)
     if isinstance(layout_payload, dict) and layout_payload:
         lw = _Walk(bundle_key, ids, str(RULES.get("acc_layout_file_name", "acc_layout.json")))
-        if _check_schema(lw, layout_payload, expected_schema):
-            lw.keys(layout_payload, "layout_root", "")
-            _check_layout(lw, layout_payload, units, positions, sector_catalog or {})
+        lw.keys(layout_payload, "layout_root", "")
+        _check_layout(lw, layout_payload, units, positions, sector_catalog or {})
         w.problems.extend(lw.problems)
     return w.problems
 
@@ -256,8 +232,6 @@ def check_coordination(
     w = _Walk(bundle_key, set(), coord_file)
     if not isinstance(payload, dict):
         w.add("TMA_JSON_INVALID", "")
-        return w.problems
-    if not _check_schema(w, payload, int(RULES.get("schema", 3))):
         return w.problems
     w.keys(payload, "coordination_root", "")
     _check_agreements(w, payload, units, positions or {})
