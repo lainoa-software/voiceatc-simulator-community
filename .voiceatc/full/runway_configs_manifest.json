@@ -1,8 +1,8 @@
 {
   "asset_name": "runway-configs-2612-full.zip",
-  "commit_sha": "d54d67da919712dc3f2e0baf8348e38452ae8a47",
+  "commit_sha": "5e0d6889adbfc7b1fc446ce2b52e1d9825fe4b6f",
   "dataset": "runway_configs",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-e/runway-configs-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-f/runway-configs-2612-full.zip",
   "entries": [
     {
       "id": "CYEG",
@@ -725,6 +725,19 @@
       "requires": ["community.airspace_files"],
       "sha256": "fd4b31bb1eed94f7506ad04e3cc83f4958bd33177d3cc0d319abbb86e0f1f043",
       "size_bytes": 247
+    },
+    {
+      "id": "ESPA",
+      "repo_path": "E/ES/ESAA/ESOS_Z/ESPA_TMA/ESPA/runway_configs.json",
+      "sha256": "5a8da552609551e3c9fc40bbb2abe5e30d347efb121cf4d1aec4fde7c7f7c98d",
+      "size_bytes": 345
+    },
+    {
+      "id": "ESPA",
+      "repo_path": "airac_variants/E/ES/ESAA/ESOS_Z/ESPA_TMA/ESPA/runway_configs.json",
+      "requires": ["community.airspace_files"],
+      "sha256": "257903eab240fd69936e52f9b2cfae6c66d5c959b1cdfdd8712aa64c41de05f6",
+      "size_bytes": 360
     },
     {
       "id": "ESSA",
@@ -3425,11 +3438,11 @@
       "size_bytes": 1165
     }
   ],
-  "entry_count": 526,
-  "generated_at": "2026-11-29T14:21:38Z",
-  "published_at": "2026-11-29T14:21:38Z",
-  "release_tag": "daily-2026-11-29-e",
+  "entry_count": 528,
+  "generated_at": "2026-11-29T17:23:36Z",
+  "published_at": "2026-11-29T17:23:36Z",
+  "release_tag": "daily-2026-11-29-f",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "48185952522eb304a15d432acf27ef794e9bb2154843a762dacb24c4dc0a014e",
-  "size_bytes": 174449
+  "sha256": "e02ce1ac237d1502921b1c25d2e821f816636b620c6ce72f6a4d5bf9397a5e91",
+  "size_bytes": 175128
 }
