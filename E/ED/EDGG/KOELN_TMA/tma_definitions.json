@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "EDDK_APP",
-      "call_sign": "Cologne Bonn approach",
+      "call_sign": "Langen Radar",
       "services": ["approach_radar"]
     }
   ],

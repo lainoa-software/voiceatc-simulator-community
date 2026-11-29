@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "EDDM_APP",
-      "call_sign": "Munich Approach",
+      "call_sign": "München Radar",
       "services": ["approach_radar"],
       "unassigned_frequencies": [
         "118.830",
