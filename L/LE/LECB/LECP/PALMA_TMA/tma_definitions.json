@@ -43,7 +43,21 @@
     {
       "call_sign": "LECPIXX",
       "unit": "LEPAAPP",
-      "frequency": "134.825",
+      "frequency": "118.125",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEIB"]
+    },
+    {
+      "call_sign": "LECPIAE",
+      "unit": "LEPAAPP",
+      "frequency": "134.680",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEIB"]
+    },
+    {
+      "call_sign": "LECPIAW",
+      "unit": "LEPAAPP",
+      "frequency": "134.680",
       "roles": ["feeder", "final", "departure"],
       "airports": ["LEIB"]
     },
