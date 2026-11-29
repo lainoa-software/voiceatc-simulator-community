@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "a85c3fda49f49cb250c2f2c3b2fceca17411aeaf",
+  "commit_sha": "68c36e7f5da6c11c2df486f0a5ebb4bb79d689d4",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-b/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-c/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -2458,8 +2458,8 @@
         "definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "558096d1d2c06ad970c1931e1503450d089e8e9d1a663c91e639200d97faff7a",
-          "size_bytes": 128059
+          "sha256": "cda668618866f1de779633fe06483197f9ecd44029a566aaa963c2b9a320e0c7",
+          "size_bytes": 133026
         },
         "tma_coordination": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_coordination.json",
@@ -2470,14 +2470,14 @@
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "8e0216b78e59a2741bc7516d60bdcc4b5e1efadb8da1d056bb8c91d0fd90816a",
-          "size_bytes": 3351
+          "sha256": "c041db3ed98720750a0aedd09104b7373e2af5822bca8cdcd86e36884f0bf7fa",
+          "size_bytes": 3699
         },
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "97b532d53bc8e9b02cdba72d4cc2c36d584464dcc381b563d488bc48377edd11",
-          "size_bytes": 2437
+          "sha256": "59fff1673b498b6026426c70afd9b040843a749823df54b5473cc0d1f7a9f7fc",
+          "size_bytes": 2777
         }
       },
       "id": "L/LE/LECB/LECP/PALMA_TMA",
@@ -6850,10 +6850,10 @@
     }
   ],
   "entry_count": 304,
-  "generated_at": "2026-11-29T11:41:54Z",
-  "published_at": "2026-11-29T11:41:54Z",
-  "release_tag": "daily-2026-11-29-b",
+  "generated_at": "2026-11-29T11:49:01Z",
+  "published_at": "2026-11-29T11:49:01Z",
+  "release_tag": "daily-2026-11-29-c",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "94cd9ee2b8e1efdb9b6e731a05e2c1bf38dc24dec20db34dc965ff8d6dec0a84",
-  "size_bytes": 1387187
+  "sha256": "e504c0a7c74fe390fd0418eb3c48c6b6cc29bfea3bf4c4480b924521cc403c23",
+  "size_bytes": 1387881
 }
