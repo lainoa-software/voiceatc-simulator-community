@@ -164,6 +164,13 @@
           "status": "ok"
         }
       },
+      "EDNY_LEPA": {
+        "3bf1bdd9": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
       "EFHK_RKSI": {
         "68a6bb4e": {
           "checked_airac": "2612",
@@ -697,6 +704,13 @@
           "status": "ok"
         }
       },
+      "LEMH_LEPA": {
+        "4b344267": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
       "LEMH_LEZL": {
         "a0516adf": {
           "checked_airac": "2612",
@@ -788,6 +802,13 @@
             "point_missing: LIMC->RKSI: point ASURI missing from navdata"
           ],
           "status": "deprecated"
+        }
+      },
+      "LIRF_LEPA": {
+        "c3fcdc0a": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
         }
       },
       "LIRF_RKSI": {
@@ -5032,7 +5053,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T16:01:04Z",
+  "generated_at": "2026-11-29T14:21:38Z",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 1
 }

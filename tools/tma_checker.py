@@ -37,16 +37,17 @@ ICAO_RE = re.compile(r"^[A-Z0-9]{4}$")
 SECTOR_RE = re.compile(r"^[A-Z0-9_]+$")
 ZONE_KINDS: list[str] = list(RULES.get("zone_kinds", []))
 POSITION_ROLES: list[str] = list(RULES.get("position_roles", []))
+MAP_KINDS: tuple[str, ...] = ("tower", "approach", "center")
 FREQ_RE = re.compile(r"^\d{3}\.\d{3}$")
 LEVEL_RE = re.compile(r"^(?:[FA]\d{3}|EVEN|ODD)$")
 CODE_RE = re.compile(RULES["code_pattern"])
 
 KEYS = {
-    "definitions_root": {"schema", "units", "positions", "zones"},
-    "layout_root": {"schema", "configurations", "runway_combinations"},
-    "coordination_root": {"schema", "agreements"},
+    "definitions_root": {"units", "positions", "zones"},
+    "layout_root": {"configurations", "runway_combinations"},
+    "coordination_root": {"agreements"},
     "unit": {"id", "call_sign", "part_of", "title", "services", "airport", "unassigned_frequencies"},
-    "position": {"call_sign", "unit", "frequency", "roles", "airports"},
+    "position": {"call_sign", "unit", "frequency", "roles", "airports", "map_kind"},
     "zone": {"sector", "kind", "airport"},
     "configuration_entry": {"positions", "airports", "valid_for_runways"},
     "runway_combination": {"id", "title", "airports"},
@@ -72,7 +73,6 @@ class Problem:
             .replace("{value}", self.value)
             .replace("{expected}", self.expected)
             .replace("{allowed}", self.allowed)
-            .replace("{schema}", str(RULES["schema"]))
         )
 
 
@@ -118,6 +118,8 @@ class _Walk:
             self.add("TMA_FIELD_SHAPE", where, "an object")
             return False
         for key in sorted(set(node) - KEYS[kind]):
+            if kind.endswith("_root") and key == "schema":
+                continue
             self.add("TMA_UNKNOWN_KEY", where, key, allowed=", ".join(sorted(KEYS[kind])))
         return True
 
@@ -153,23 +155,6 @@ class _Walk:
             self.add("TMA_LEVEL_INVALID", where, value)
 
 
-def _check_schema(w: _Walk, payload: dict, expected_schema: int) -> bool:
-    if "schema" not in payload:
-        w.add("TMA_SCHEMA_MISSING", "schema")
-        return False
-    schema = payload["schema"]
-    if not _is_whole(schema) or float(schema) < 1.0:
-        w.add("TMA_FIELD_SHAPE", "schema", "a whole number")
-        return False
-    if int(schema) > expected_schema:
-        w.add("TMA_SCHEMA_NEWER", "schema", schema)
-        return False
-    if int(schema) < expected_schema:
-        w.add("TMA_SCHEMA_OLDER", "schema", schema)
-        return False
-    return True
-
-
 def check(
     defs_payload: object,
     layout_payload: object,
@@ -180,12 +165,9 @@ def check(
     coordination_payload: object = None,
     sector_catalog: dict[str, dict] | None = None,
 ) -> list[Problem]:
-    expected_schema = int(RULES.get("schema", 3))
     w = _Walk(bundle_key, sector_ids, str(RULES.get("file_name", "tma_definitions.json")))
     if not isinstance(defs_payload, dict):
         w.add("TMA_JSON_INVALID", "")
-        return w.problems
-    if not _check_schema(w, defs_payload, expected_schema):
         return w.problems
     w.keys(defs_payload, "definitions_root", "")
 
@@ -195,8 +177,7 @@ def check(
         lw.add("TMA_JSON_INVALID", "")
     else:
         layout = layout_payload
-        if _check_schema(lw, layout, expected_schema):
-            lw.keys(layout, "layout_root", "")
+        lw.keys(layout, "layout_root", "")
 
     airports = _derive_airports(layout)
     units = _check_units(w, defs_payload, airports, forbid_center=True, parent_units=acc_units or [])
@@ -225,22 +206,18 @@ def check_acc(
     sector_ids: set[str] | None = None,
     sector_catalog: dict[str, dict] | None = None,
 ) -> list[Problem]:
-    expected_schema = int(RULES.get("schema", 3))
     ids = sector_ids or set()
     w = _Walk(bundle_key, ids, str(RULES.get("acc_file_name", "acc_definitions.json")))
     if not isinstance(defs_payload, dict):
         w.add("TMA_JSON_INVALID", "")
-        return w.problems
-    if not _check_schema(w, defs_payload, expected_schema):
         return w.problems
     w.keys(defs_payload, "definitions_root", "")
     units = _check_units(w, defs_payload, [], forbid_center=False)
     positions = _check_positions(w, defs_payload, units)
     if isinstance(layout_payload, dict) and layout_payload:
         lw = _Walk(bundle_key, ids, str(RULES.get("acc_layout_file_name", "acc_layout.json")))
-        if _check_schema(lw, layout_payload, expected_schema):
-            lw.keys(layout_payload, "layout_root", "")
-            _check_layout(lw, layout_payload, units, positions, sector_catalog or {})
+        lw.keys(layout_payload, "layout_root", "")
+        _check_layout(lw, layout_payload, units, positions, sector_catalog or {})
         w.problems.extend(lw.problems)
     return w.problems
 
@@ -256,8 +233,6 @@ def check_coordination(
     w = _Walk(bundle_key, set(), coord_file)
     if not isinstance(payload, dict):
         w.add("TMA_JSON_INVALID", "")
-        return w.problems
-    if not _check_schema(w, payload, int(RULES.get("schema", 3))):
         return w.problems
     w.keys(payload, "coordination_root", "")
     _check_agreements(w, payload, units, positions or {})
@@ -411,9 +386,18 @@ def _check_positions(w: _Walk, payload: dict, units: dict[str, dict]) -> dict[st
             for a_index, code in enumerate(w.array(pos, "airports", where)):
                 if not isinstance(code, str) or not ICAO_RE.search(code):
                     w.add("TMA_AIRPORT_INVALID", f"{where}.airports[{a_index}]", code)
+        _check_map_kind(w, pos, where)
         if cs:
             positions[cs] = {"call_sign": cs, "unit": unit_id, "frequency": freq}
     return positions
+
+
+def _check_map_kind(w: _Walk, node: dict, where: str) -> None:
+    if "map_kind" not in node:
+        return
+    value = node["map_kind"]
+    if not isinstance(value, str) or value not in MAP_KINDS:
+        w.add("TMA_FIELD_SHAPE", f"{where}.map_kind", f"one of: {', '.join(MAP_KINDS)}")
 
 
 def _check_services(w: _Walk, unit: dict, where: str, *, required: bool = True) -> list[str]:
@@ -501,7 +485,7 @@ def _check_layout(
             for cs_var, sids in pos_map.items():
                 cs = str(cs_var)
                 if cs not in positions:
-                    w.add("TMA_UNIT_UNKNOWN", f"{cwhere}.positions.{cs}", cs)
+                    w.add("TMA_POSITION_UNKNOWN", f"{cwhere}.positions.{cs}", cs)
                 if not isinstance(sids, list) or not sids:
                     w.add("TMA_FIELD_SHAPE", f"{cwhere}.positions.{cs}", "a non-empty list of sector ids")
                     continue
@@ -623,7 +607,7 @@ def _check_agreements(
         ends = [w.text(row, key, where) for key in ("from", "to")]
         for key, eid in zip(("from", "to"), ends):
             if eid and eid not in units and eid not in positions:
-                w.add("TMA_UNIT_UNKNOWN", f"{where}.{key}", eid)
+                w.add("TMA_END_UNKNOWN", f"{where}.{key}", eid)
         if ends[0] and ends[0] == ends[1]:
             w.add("TMA_AGREEMENT_SAME_UNIT", where, name)
         fixes = _check_agreement_fixes(w, row, where)
