@@ -1,0 +1,58 @@
+{
+  "schema": 3,
+  "airport": "KJFK",
+  "airac_min": 2607,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "sids": [
+        "SKORR6"
+      ],
+      "configs": [
+        "SOUTH_ARR",
+        "SOUTH_DEP",
+        "NORTH"
+      ],
+      "spawn": false
+    },
+    {
+      "stars": [
+        "PAWLN1"
+      ],
+      "spawn": false
+    }
+  ],
+  "airac_overrides": {
+    "bundled": {
+      "schema": 3,
+      "airport": "KJFK",
+      "airac_min": 2503,
+      "use": [
+        {
+          "kind": "all",
+          "spawn": true
+        },
+        {
+          "sids": [
+            "SKORR5"
+          ],
+          "configs": [
+            "SOUTH_ARR",
+            "SOUTH_DEP",
+            "NORTH"
+          ],
+          "spawn": false
+        },
+        {
+          "stars": [
+            "PWL2"
+          ],
+          "spawn": false
+        }
+      ]
+    }
+  }
+}
