@@ -1,8 +1,8 @@
 {
   "asset_name": "mva-2612-full.zip",
-  "commit_sha": "68c36e7f5da6c11c2df486f0a5ebb4bb79d689d4",
+  "commit_sha": "d74c71daf362e5fd441ab850a2c7a9df3697451a",
   "dataset": "mva",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-c/mva-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-d/mva-2612-full.zip",
   "entries": [
     {
       "id": "EDDB",
@@ -1293,9 +1293,9 @@
     }
   ],
   "entry_count": 198,
-  "generated_at": "2026-11-29T11:49:01Z",
-  "published_at": "2026-11-29T11:49:01Z",
-  "release_tag": "daily-2026-11-29-c",
+  "generated_at": "2026-11-29T14:16:02Z",
+  "published_at": "2026-11-29T14:16:02Z",
+  "release_tag": "daily-2026-11-29-d",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "sha256": "4b421faca9fd164a4560ab9c8238467af6eaf32940e6c8f1f64c44f1e5d91e82",
   "size_bytes": 3441527

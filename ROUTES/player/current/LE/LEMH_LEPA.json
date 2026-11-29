@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "origin": "LEMH",
+  "dest": "LEPA",
+  "routes": [
+    {
+      "id": "4b344267",
+      "route": "LEMH DCT MAMEB DCT LEPA",
+      "created_at": "2026-11-29T14:19:16Z",
+      "creation_airac": "2612"
+    }
+  ]
+}
