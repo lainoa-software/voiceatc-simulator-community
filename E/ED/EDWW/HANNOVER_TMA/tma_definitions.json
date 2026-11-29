@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "EDDV_APP",
-      "call_sign": "Hannover approach",
+      "call_sign": "Bremen Radar",
       "services": ["approach_radar"]
     }
   ],

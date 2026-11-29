@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "EDDH_APP",
-      "call_sign": "Hamburg approach",
+      "call_sign": "Bremen Radar",
       "services": ["approach_radar"]
     }
   ],

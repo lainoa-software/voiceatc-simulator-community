@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "EDDL_APP",
-      "call_sign": "Duesseldorf approach",
+      "call_sign": "Langen Radar",
       "services": ["approach_radar"]
     }
   ],
