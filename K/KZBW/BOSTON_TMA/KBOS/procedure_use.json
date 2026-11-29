@@ -12,6 +12,8 @@
         "WYLYY5"
       ],
       "configs": [
+        "SOUTHWEST",
+        "NORTHEAST",
         "NOISE_ABATE",
         "OVERNIGHT"
       ],
@@ -39,6 +41,8 @@
             "WYLYY5"
           ],
           "configs": [
+            "SOUTHWEST",
+            "NORTHEAST",
             "NOISE_ABATE",
             "OVERNIGHT"
           ],

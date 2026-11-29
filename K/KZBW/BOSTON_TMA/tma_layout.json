@@ -8,7 +8,7 @@
         },
         "airports": ["KBOS"],
         "valid_for_runways": {
-          "KBOS": ["NOISE_ABATE", "OVERNIGHT"]
+          "KBOS": ["SOUTHWEST", "NORTHEAST", "NORTHWEST", "NOISE_ABATE", "OVERNIGHT"]
         }
       }
     }
