@@ -3084,7 +3084,7 @@
       },
       "expect": [
         [
-          "TMA_UNIT_UNKNOWN",
+          "TMA_END_UNKNOWN",
           "agreements[0] \"GIR_ARR\".to"
         ]
       ]
@@ -5559,12 +5559,7 @@
       ],
       "acc_positions": [],
       "coordination": null,
-      "expect": [
-        [
-          "TMA_UNIT_CODE",
-          "positions[0] \"LEBL_CORE\".call_sign"
-        ]
-      ]
+      "expect": []
     },
     {
       "name": "code_afis_whole_airport",
@@ -5812,12 +5807,7 @@
         }
       ],
       "coordination": null,
-      "expect": [
-        [
-          "TMA_UNIT_CODE",
-          "positions[1] \"LEMD_ALL_TWR\".call_sign"
-        ]
-      ]
+      "expect": []
     },
     {
       "name": "code_two_parts",
@@ -5941,10 +5931,348 @@
         }
       ],
       "coordination": null,
+      "expect": []
+    },
+    {
+      "name": "code_spaces",
+      "bundle_key": "BARCELONA_TMA",
+      "sector_ids": [
+        "LEBLALB",
+        "LEBLCORE",
+        "LEGEAPP",
+        "LERSAPP"
+      ],
+      "defs": {
+        "schema": 3,
+        "units": [
+          {
+            "id": "BCN_APP",
+            "call_sign": "Barcelona Approach",
+            "services": [
+              "approach_radar"
+            ]
+          },
+          {
+            "id": "BCN_TWR",
+            "call_sign": "Barcelona Tower",
+            "services": [
+              "tower"
+            ],
+            "airport": "LEBL",
+            "unassigned_frequencies": [
+              "118.105",
+              "118.330"
+            ]
+          },
+          {
+            "id": "GIR_TWR",
+            "call_sign": "Girona Tower",
+            "services": [
+              "tower",
+              "approach_conventional"
+            ],
+            "airport": "LEGE",
+            "unassigned_frequencies": [
+              "120.905"
+            ]
+          },
+          {
+            "id": "REU_TWR",
+            "call_sign": "Reus Tower",
+            "services": [
+              "tower",
+              "approach_conventional"
+            ],
+            "airport": "LERS",
+            "unassigned_frequencies": [
+              "128.880"
+            ]
+          },
+          {
+            "id": "LLE_TWR",
+            "call_sign": "Lleida Tower",
+            "services": [
+              "tower"
+            ],
+            "airport": "LEDA",
+            "unassigned_frequencies": [
+              "121.330"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "call_sign": "ESOS 12679",
+            "unit": "BCN_APP",
+            "frequency": "131.125"
+          }
+        ]
+      },
+      "layout": {
+        "schema": 3,
+        "configurations": {
+          "BCN_APP": {
+            "2CO": {
+              "positions": {
+                "ESOS 12679": [
+                  "LEBLCORE"
+                ]
+              },
+              "airports": [
+                "LEBL",
+                "LEGE",
+                "LERS",
+                "LEDA"
+              ]
+            }
+          }
+        }
+      },
+      "acc_units": [
+        {
+          "id": "BCN_CTR",
+          "call_sign": "Barcelona Control",
+          "services": [
+            "center"
+          ],
+          "unassigned_frequencies": [
+            "132.580"
+          ]
+        }
+      ],
+      "acc_positions": [],
+      "coordination": null,
+      "expect": []
+    },
+    {
+      "name": "code_lowercase",
+      "bundle_key": "BARCELONA_TMA",
+      "sector_ids": [
+        "LEBLALB",
+        "LEBLCORE",
+        "LEGEAPP",
+        "LERSAPP"
+      ],
+      "defs": {
+        "schema": 3,
+        "units": [
+          {
+            "id": "BCN_APP",
+            "call_sign": "Barcelona Approach",
+            "services": [
+              "approach_radar"
+            ]
+          },
+          {
+            "id": "BCN_TWR",
+            "call_sign": "Barcelona Tower",
+            "services": [
+              "tower"
+            ],
+            "airport": "LEBL",
+            "unassigned_frequencies": [
+              "118.105",
+              "118.330"
+            ]
+          },
+          {
+            "id": "GIR_TWR",
+            "call_sign": "Girona Tower",
+            "services": [
+              "tower",
+              "approach_conventional"
+            ],
+            "airport": "LEGE",
+            "unassigned_frequencies": [
+              "120.905"
+            ]
+          },
+          {
+            "id": "REU_TWR",
+            "call_sign": "Reus Tower",
+            "services": [
+              "tower",
+              "approach_conventional"
+            ],
+            "airport": "LERS",
+            "unassigned_frequencies": [
+              "128.880"
+            ]
+          },
+          {
+            "id": "LLE_TWR",
+            "call_sign": "Lleida Tower",
+            "services": [
+              "tower"
+            ],
+            "airport": "LEDA",
+            "unassigned_frequencies": [
+              "121.330"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "call_sign": "esos 12679",
+            "unit": "BCN_APP",
+            "frequency": "131.125"
+          }
+        ]
+      },
+      "layout": {
+        "schema": 3,
+        "configurations": {
+          "BCN_APP": {
+            "2CO": {
+              "positions": {
+                "esos 12679": [
+                  "LEBLCORE"
+                ]
+              },
+              "airports": [
+                "LEBL",
+                "LEGE",
+                "LERS",
+                "LEDA"
+              ]
+            }
+          }
+        }
+      },
+      "acc_units": [
+        {
+          "id": "BCN_CTR",
+          "call_sign": "Barcelona Control",
+          "services": [
+            "center"
+          ],
+          "unassigned_frequencies": [
+            "132.580"
+          ]
+        }
+      ],
+      "acc_positions": [],
+      "coordination": null,
       "expect": [
         [
           "TMA_UNIT_CODE",
-          "positions[0] \"LEMD_ALN_N_APP\".call_sign"
+          "positions[0] \"esos 12679\".call_sign"
+        ]
+      ]
+    },
+    {
+      "name": "layout_position_unknown",
+      "bundle_key": "BARCELONA_TMA",
+      "sector_ids": [
+        "LEBLALB",
+        "LEBLCORE",
+        "LEGEAPP",
+        "LERSAPP"
+      ],
+      "defs": {
+        "schema": 3,
+        "units": [
+          {
+            "id": "BCN_APP",
+            "call_sign": "Barcelona Approach",
+            "services": [
+              "approach_radar"
+            ]
+          },
+          {
+            "id": "BCN_TWR",
+            "call_sign": "Barcelona Tower",
+            "services": [
+              "tower"
+            ],
+            "airport": "LEBL",
+            "unassigned_frequencies": [
+              "118.105",
+              "118.330"
+            ]
+          },
+          {
+            "id": "GIR_TWR",
+            "call_sign": "Girona Tower",
+            "services": [
+              "tower",
+              "approach_conventional"
+            ],
+            "airport": "LEGE",
+            "unassigned_frequencies": [
+              "120.905"
+            ]
+          },
+          {
+            "id": "REU_TWR",
+            "call_sign": "Reus Tower",
+            "services": [
+              "tower",
+              "approach_conventional"
+            ],
+            "airport": "LERS",
+            "unassigned_frequencies": [
+              "128.880"
+            ]
+          },
+          {
+            "id": "LLE_TWR",
+            "call_sign": "Lleida Tower",
+            "services": [
+              "tower"
+            ],
+            "airport": "LEDA",
+            "unassigned_frequencies": [
+              "121.330"
+            ]
+          }
+        ],
+        "positions": [
+          {
+            "call_sign": "LEBL_CORE_APP",
+            "unit": "BCN_APP",
+            "frequency": "131.125"
+          }
+        ]
+      },
+      "layout": {
+        "schema": 3,
+        "configurations": {
+          "BCN_APP": {
+            "2CO": {
+              "positions": {
+                "LEBL_EXTRA_APP": [
+                  "LEBLCORE"
+                ]
+              },
+              "airports": [
+                "LEBL",
+                "LEGE",
+                "LERS",
+                "LEDA"
+              ]
+            }
+          }
+        }
+      },
+      "acc_units": [
+        {
+          "id": "BCN_CTR",
+          "call_sign": "Barcelona Control",
+          "services": [
+            "center"
+          ],
+          "unassigned_frequencies": [
+            "132.580"
+          ]
+        }
+      ],
+      "acc_positions": [],
+      "coordination": null,
+      "expect": [
+        [
+          "TMA_POSITION_UNKNOWN",
+          "configurations.BCN_APP.2CO.positions.LEBL_EXTRA_APP"
         ]
       ]
     },
