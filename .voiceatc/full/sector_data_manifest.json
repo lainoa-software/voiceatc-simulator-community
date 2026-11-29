@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "18f89e26c2499343d6f8a5719d85f4f53e321134",
+  "commit_sha": "a85c3fda49f49cb250c2f2c3b2fceca17411aeaf",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-b/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -2470,8 +2470,8 @@
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "377b082988f1e678daa7dcceb2b805dc57bec2cff8d6ec53b48977bdc4fdaf3a",
-          "size_bytes": 3295
+          "sha256": "8e0216b78e59a2741bc7516d60bdcc4b5e1efadb8da1d056bb8c91d0fd90816a",
+          "size_bytes": 3351
         },
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_layout.json",
@@ -2484,6 +2484,7 @@
       "requires": [
         "community.airspace_files",
         "community.neighbour_centers",
+        "community.position_map_kind",
         "community.seat_airports",
         "community.seat_handoffs",
         "community.setup_follows_player"
@@ -6849,10 +6850,10 @@
     }
   ],
   "entry_count": 304,
-  "generated_at": "2026-11-29T08:42:15Z",
-  "published_at": "2026-11-29T08:42:15Z",
-  "release_tag": "daily-2026-11-29",
+  "generated_at": "2026-11-29T11:41:54Z",
+  "published_at": "2026-11-29T11:41:54Z",
+  "release_tag": "daily-2026-11-29-b",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "1dbad81774f378a7d8e095f03aa5ae8bcaea096466b7be365ad2800f45cfceb2",
-  "size_bytes": 1387163
+  "sha256": "94cd9ee2b8e1efdb9b6e731a05e2c1bf38dc24dec20db34dc965ff8d6dec0a84",
+  "size_bytes": 1387187
 }
