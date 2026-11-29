@@ -1,0 +1,53 @@
+{
+  "schema": 3,
+  "airport": "LEPA",
+  "airac_min": 2610,
+  "initial_climb_ft": 6000,
+  "exceptions": [
+    {
+      "runways": ["24L", "24R"],
+      "sids": ["BAVER", "EPAMA", "MEBUT", "NELUX", "OSGAL"],
+      "initial_climb_ft": 4000
+    },
+    {
+      "runways": ["24L", "24R"],
+      "sids": ["ISTER", "MEROS", "MORSS", "PTC"],
+      "initial_climb_ft": 5000
+    },
+    {
+      "runways": ["06R"],
+      "sids": ["BAVER6B"],
+      "initial_climb_ft": 4000
+    },
+    {
+      "runways": ["06L"],
+      "sids": ["BAVER6G"],
+      "initial_climb_ft": 4000
+    },
+    {
+      "runways": ["06L", "06R"],
+      "sids": ["CDP", "MEBUT", "MORSS", "NELUX", "OSGAL", "TONIS"],
+      "initial_climb_ft": 4000
+    },
+    {
+      "runways": ["06R"],
+      "sids": ["EPAMA5B"],
+      "initial_climb_ft": 10000
+    },
+    {
+      "runways": ["06L"],
+      "sids": ["EPAMA3L"],
+      "initial_climb_ft": 10000
+    },
+    {
+      "runways": ["06R"],
+      "sids": ["ISTER", "MEROS"],
+      "initial_climb_ft": 5000
+    },
+    {
+      "runways": ["06L"],
+      "sids": ["ISTER", "MEROS"],
+      "initial_climb_ft": 4000
+    }
+  ]
+}
