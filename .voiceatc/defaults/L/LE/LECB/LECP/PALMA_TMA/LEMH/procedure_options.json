@@ -1,0 +1,7 @@
+{
+  "airport": "LEMH",
+  "airac_min": 2610,
+  "defaults": {
+    "init_climb": 6000
+  }
+}

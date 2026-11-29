@@ -1,0 +1,19 @@
+{
+  "airport": "LEIB",
+  "airac_min": 2610,
+  "defaults": {
+    "init_climb": 6000
+  },
+  "runways": {
+    "06": {
+      "sids": {
+        "BAVER": {
+          "init_climb": 4000
+        },
+        "INSUB": {
+          "init_climb": 4000
+        }
+      }
+    }
+  }
+}

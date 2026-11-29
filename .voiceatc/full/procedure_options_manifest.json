@@ -165,10 +165,25 @@
       "sha256": "dfbbeac4c2c2dd63bc9e50b1fde60dd149a099ea07a7014fdc9ae66c8ca78b4e",
       "size_bytes": 1793
     },
+    "LEIB": {
+      "repo_path": "L/LE/LECB/LECP/PALMA_TMA/LEIB/initial_climb.json",
+      "sha256": "af822ba9f2cc2b5ede512ac448c479d4229708146b64e30699de2cb2e56f47de",
+      "size_bytes": 213
+    },
     "LEMD": {
       "repo_path": "L/LE/LECM/LECM_R2/MADRID_TMA/LEMD/procedure_use.json",
       "sha256": "e9f3157617d7467dbe0e8b0dd5ff01788dd5c429f1172819d4117e7398e92205",
       "size_bytes": 6165
+    },
+    "LEMH": {
+      "repo_path": "L/LE/LECB/LECP/PALMA_TMA/LEMH/initial_climb.json",
+      "sha256": "e578fe8c54f469fe936e4182ccf7220a4d4df9e2c81c5458cb21a60e191ad57b",
+      "size_bytes": 88
+    },
+    "LEPA": {
+      "repo_path": "L/LE/LECB/LECP/PALMA_TMA/LEPA/initial_climb.json",
+      "sha256": "1e6632be0c80db32268d1f8c3162bf2f512baba0549d5fecc873ab76224d7ef7",
+      "size_bytes": 1118
     },
     "LEZG": {
       "repo_path": "L/LE/LECM/LECM_R2/ZARAGOZA_TMA/LEZG/procedure_use.json",

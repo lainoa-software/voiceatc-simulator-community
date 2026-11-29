@@ -165,10 +165,25 @@
       "sha256": "c87a0b08b48731df057a28c4a85e8429b8f06c51596e7d7354484b7c426b7e15",
       "size_bytes": 1379
     },
+    "LEIB": {
+      "repo_path": ".voiceatc/defaults/L/LE/LECB/LECP/PALMA_TMA/LEIB/procedure_options.json",
+      "sha256": "edb40bc207480f1ad6a156ecee64f4c6aa74bbee157d0f618e494ad0f652f69c",
+      "size_bytes": 268
+    },
     "LEMD": {
       "repo_path": ".voiceatc/defaults/L/LE/LECM/LECM_R2/MADRID_TMA/LEMD/procedure_options.json",
       "sha256": "8dbbbe31cc4a0e047106f3a45b50cf95890ac7f6641c3ce13b606af82253c4d9",
       "size_bytes": 5010
+    },
+    "LEMH": {
+      "repo_path": ".voiceatc/defaults/L/LE/LECB/LECP/PALMA_TMA/LEMH/procedure_options.json",
+      "sha256": "451ab0c15a443638e8aa0c715167d53bdc1cfc269b26d66935ee52809380d806",
+      "size_bytes": 89
+    },
+    "LEPA": {
+      "repo_path": ".voiceatc/defaults/L/LE/LECB/LECP/PALMA_TMA/LEPA/procedure_options.json",
+      "sha256": "e99e52ec5041c735e0e3799d2401525560f6f18d955066cc90e4e00e06041906",
+      "size_bytes": 2524
     },
     "LEZG": {
       "repo_path": ".voiceatc/defaults/L/LE/LECM/LECM_R2/ZARAGOZA_TMA/LEZG/procedure_options.json",

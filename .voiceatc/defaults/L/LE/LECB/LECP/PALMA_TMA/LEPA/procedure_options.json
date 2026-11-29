@@ -1,0 +1,139 @@
+{
+  "airport": "LEPA",
+  "airac_min": 2610,
+  "defaults": {
+    "init_climb": 6000
+  },
+  "runways": {
+    "24L": {
+      "sids": {
+        "BAVER": {
+          "init_climb": 4000
+        },
+        "EPAMA": {
+          "init_climb": 4000
+        },
+        "MEBUT": {
+          "init_climb": 4000
+        },
+        "NELUX": {
+          "init_climb": 4000
+        },
+        "OSGAL": {
+          "init_climb": 4000
+        },
+        "ISTER": {
+          "init_climb": 5000
+        },
+        "MEROS": {
+          "init_climb": 5000
+        },
+        "MORSS": {
+          "init_climb": 5000
+        },
+        "PTC": {
+          "init_climb": 5000
+        }
+      }
+    },
+    "24R": {
+      "sids": {
+        "BAVER": {
+          "init_climb": 4000
+        },
+        "EPAMA": {
+          "init_climb": 4000
+        },
+        "MEBUT": {
+          "init_climb": 4000
+        },
+        "NELUX": {
+          "init_climb": 4000
+        },
+        "OSGAL": {
+          "init_climb": 4000
+        },
+        "ISTER": {
+          "init_climb": 5000
+        },
+        "MEROS": {
+          "init_climb": 5000
+        },
+        "MORSS": {
+          "init_climb": 5000
+        },
+        "PTC": {
+          "init_climb": 5000
+        }
+      }
+    },
+    "06R": {
+      "sids": {
+        "BAVER6B": {
+          "init_climb": 4000
+        },
+        "CDP": {
+          "init_climb": 4000
+        },
+        "MEBUT": {
+          "init_climb": 4000
+        },
+        "MORSS": {
+          "init_climb": 4000
+        },
+        "NELUX": {
+          "init_climb": 4000
+        },
+        "OSGAL": {
+          "init_climb": 4000
+        },
+        "TONIS": {
+          "init_climb": 4000
+        },
+        "EPAMA5B": {
+          "init_climb": 10000
+        },
+        "ISTER": {
+          "init_climb": 5000
+        },
+        "MEROS": {
+          "init_climb": 5000
+        }
+      }
+    },
+    "06L": {
+      "sids": {
+        "BAVER6G": {
+          "init_climb": 4000
+        },
+        "CDP": {
+          "init_climb": 4000
+        },
+        "MEBUT": {
+          "init_climb": 4000
+        },
+        "MORSS": {
+          "init_climb": 4000
+        },
+        "NELUX": {
+          "init_climb": 4000
+        },
+        "OSGAL": {
+          "init_climb": 4000
+        },
+        "TONIS": {
+          "init_climb": 4000
+        },
+        "EPAMA3L": {
+          "init_climb": 10000
+        },
+        "ISTER": {
+          "init_climb": 4000
+        },
+        "MEROS": {
+          "init_climb": 4000
+        }
+      }
+    }
+  }
+}
