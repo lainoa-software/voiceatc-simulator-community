@@ -1,0 +1,38 @@
+{
+  "schema": 3,
+  "configurations": {
+    "ESOS_Y_CTR": {
+      "1": {
+        "positions": {
+          "ESOS_Y_CTR": ["OS1", "OS2", "OS6", "OS7", "OS9"]
+        }
+      },
+      "2": {
+        "positions": {
+          "ESOS_27_CTR": ["OS2", "OS7"],
+          "ESOS_169_CTR": ["OS1", "OS6", "OS9"]
+        }
+      }
+    },
+    "ESOS_Z_CTR": {
+      "1": {
+        "positions":{
+          "ESOS_Z_CTR": ["OS3", "OS4", "OS8", "OSF", "OSN", "OSK"]
+        }
+      },
+      "2": {
+        "positions": {
+          "ESOS_38_CTR": ["OS3", "OS8"],
+          "ESOS_4NFK_CTR": ["OS4", "OSN", "OSF", "OSK"]
+        }
+      }
+    },
+    "ESMM_23W45_CTR": {
+      "1": {
+        "positions": {
+          "ESMM_23W45_CTR": ["MM2", "MM3", "MMW", "MM4", "MM5"]
+        }
+      }
+    }
+  }
+}

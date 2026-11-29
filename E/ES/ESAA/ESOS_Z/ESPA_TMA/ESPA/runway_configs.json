@@ -1,0 +1,24 @@
+{
+  "schema": 3,
+  "airport": "ESPA",
+  "runway_configs": [
+    {
+      "id": "32",
+      "name": "RWY 32",
+      "arr": "32",
+      "dep": "32"
+    },
+    {
+      "id": "14",
+      "name": "14",
+      "arr": "14",
+      "dep": "14"
+    },
+    {
+      "id": "Opposite",
+      "name": "Opposite - preferential",
+      "arr": "32",
+      "dep": "14"
+    }
+  ]
+}
