@@ -51,6 +51,11 @@
       "requires": ["community.airspace_files"]
     },
     {
+      "dataset": "sector_data",
+      "path": "E/ES/ESAA/*",
+      "requires": ["community.free_seat_names"]
+    },
+    {
       "dataset": "routes",
       "path": "ROUTES/full/starless_arrivals.tsv",
       "requires": ["routes.starless_arrivals"]
