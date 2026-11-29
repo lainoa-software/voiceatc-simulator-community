@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "EDDR_APP",
-      "call_sign": "Saarbruecken approach",
+      "call_sign": "Langen Radar",
       "services": ["approach_radar"]
     }
   ],

@@ -2,26 +2,60 @@
   "schema": 3,
   "units": [
     {
-      "id": "ESOW_APP",
-      "call_sign": "Stockholm approach",
+      "id": "ESOS_TMA",
+      "call_sign": "Stockholm Approach",
       "services": ["approach_radar"]
+    },
+    {
+      "id": "ESSA_TWR",
+      "call_sign": "Arlanda Tower",
+      "services": ["tower"],
+      "airport": "ESSA"
+    },
+    {
+      "id": "ESSB_TWR",
+      "call_sign": "Bromma Tower",
+      "services": ["tower"],
+      "airport": "ESSB"
     }
   ],
   "positions": [
     {
-      "call_sign": "ESOW_APP",
-      "unit": "ESOW_APP",
+      "call_sign": "ESOS TMA",
+      "unit": "ESOS_TMA",
       "frequency": "126.655"
     },
     {
-      "call_sign": "ESOW_E_APP",
-      "unit": "ESOW_APP",
+      "call_sign": "ESOS ARR-E",
+      "unit": "ESOS_TMA",
       "frequency": "126.655"
     },
     {
-      "call_sign": "ESOW_S_APP",
-      "unit": "ESOW_APP",
+      "call_sign": "ESOS ARR-W",
+      "unit": "ESOS_TMA",
       "frequency": "123.755"
+    },
+    {
+      "call_sign": "ESSA TWR",
+      "unit": "ESSA_TWR",
+      "frequency": "118.505"
+    },
+    {
+      "call_sign": "ESSB TWR",
+      "unit": "ESSB_TWR",
+      "frequency": "118.105"
+    }
+  ],
+  "zones": [
+    {
+      "airport": "ESSA",
+      "kind": "CTR",
+      "sector": "SA"
+    },
+    {
+      "airport": "ESSB",
+      "kind": "CTR",
+      "sector": "SB"
     }
   ]
 }

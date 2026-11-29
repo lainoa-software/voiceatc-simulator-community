@@ -1,5 +1,5 @@
 {
-  "airport_count": 262,
+  "airport_count": 263,
   "airports": {
     "CYEG": {
       "repo_path": "C/CZ/CZEG/EDMONTON_TMA/CYEG/runway_configs.json",
@@ -275,6 +275,11 @@
       "repo_path": "E/ES/ESAA/ESOS_Y/ESOS_APP/ESOW/runway_configs.json",
       "sha256": "e1f0986b90b407c61160631563946ec234691f26aaac3cca79143fde16edae4d",
       "size_bytes": 232
+    },
+    "ESPA": {
+      "repo_path": "E/ES/ESAA/ESOS_Z/ESPA_TMA/ESPA/runway_configs.json",
+      "sha256": "5a8da552609551e3c9fc40bbb2abe5e30d347efb121cf4d1aec4fde7c7f7c98d",
+      "size_bytes": 345
     },
     "ESSA": {
       "repo_path": "E/ES/ESAA/ESOS_Y/ESOS_APP/ESSA/runway_configs.json",
@@ -1313,12 +1318,12 @@
     }
   },
   "asset_name": "runway-configs-2612.zip",
-  "commit_sha": "d74c71daf362e5fd441ab850a2c7a9df3697451a",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-d/runway-configs-2612.zip",
-  "published_at": "2026-11-29T14:16:02Z",
-  "release_tag": "daily-2026-11-29-d",
+  "commit_sha": "5e0d6889adbfc7b1fc446ce2b52e1d9825fe4b6f",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-f/runway-configs-2612.zip",
+  "published_at": "2026-11-29T17:23:36Z",
+  "release_tag": "daily-2026-11-29-f",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 2,
-  "sha256": "6d6d1bd16b331b23ec6f4112731610bcb9f98ad2a300288f83bcf4a6e9191db4",
-  "size_bytes": 81534
+  "sha256": "9565f1572510ad4e2c89f886b490bdcd46a5ddbd7a04326412802617a662f707",
+  "size_bytes": 81853
 }

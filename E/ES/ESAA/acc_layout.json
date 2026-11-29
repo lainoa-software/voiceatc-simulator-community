@@ -1,0 +1,38 @@
+{
+  "schema": 3,
+  "configurations": {
+    "ESOS_Y": {
+      "1": {
+        "positions": {
+          "ESOS 12679": ["OS1", "OS2", "OS6", "OS7", "OS9"]
+        }
+      },
+      "2": {
+        "positions": {
+          "ESOS 27": ["OS2", "OS7"],
+          "ESOS 169": ["OS1", "OS6", "OS9"]
+        }
+      }
+    },
+    "ESOS_Z": {
+      "1": {
+        "positions": {
+          "ESOS 348NFK": ["OS3", "OS4", "OS8", "OSF", "OSN", "OSK"]
+        }
+      },
+      "2": {
+        "positions": {
+          "ESOS 38": ["OS3", "OS8"],
+          "ESOS 4NFK": ["OS4", "OSN", "OSF", "OSK"]
+        }
+      }
+    },
+    "ESMM_23W45": {
+      "1": {
+        "positions": {
+          "ESMM 23W45": ["MM2", "MM3", "MMW", "MM4", "MM5"]
+        }
+      }
+    }
+  }
+}

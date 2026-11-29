@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "EDDG_APP",
-      "call_sign": "Muenster approach",
+      "call_sign": "Langen Radar",
       "services": ["approach_radar"]
     }
   ],

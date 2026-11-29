@@ -1,6 +1,6 @@
 {
   "asset_name": "sector-data-2612.zip",
-  "bundle_count": 136,
+  "bundle_count": 134,
   "bundles": {
     "C/CZ/CZUL/MONTREAL_TMA": {
       "files": {
@@ -512,44 +512,6 @@
           "repo_path": "E/EN/ENOR/ENOS/OSLO_TMA/sector_influence.json",
           "sha256": "f70bbeaba9e8652d658bf2faeb612563d68a7a57f254716441dda0a06553e597",
           "size_bytes": 108
-        }
-      }
-    },
-    "E/ES/ESAA/ESMM_23W45/ESGG_TMA": {
-      "files": {
-        "configs": {
-          "repo_path": "E/ES/ESAA/ESMM_23W45/ESGG_TMA/sector_configs.json",
-          "sha256": "9a633c7f03d754e786aacf93bad8b211b78db4ce7a7fe2884a707c2d7a8a88b5",
-          "size_bytes": 221
-        },
-        "definitions": {
-          "repo_path": "E/ES/ESAA/ESMM_23W45/ESGG_TMA/sector_definitions.json",
-          "sha256": "b311106400b691cde16fe7515182d7ffb8cdb4b9afa1422013c5a373f1377788",
-          "size_bytes": 1585
-        },
-        "influence": {
-          "repo_path": "E/ES/ESAA/ESMM_23W45/ESGG_TMA/sector_influence.json",
-          "sha256": "d97a0048ab24060721fe6b62042534aa625287049e5f9c763ccaba5189d69569",
-          "size_bytes": 113
-        }
-      }
-    },
-    "E/ES/ESAA/ESOS_Y/ESOS_APP": {
-      "files": {
-        "configs": {
-          "repo_path": "E/ES/ESAA/ESOS_Y/ESOS_APP/sector_configs.json",
-          "sha256": "075e9fa7d13ffa538f19fee0341ada2e5baa21d0423321cb8569a8a5db0ae276",
-          "size_bytes": 1055
-        },
-        "definitions": {
-          "repo_path": "E/ES/ESAA/ESOS_Y/ESOS_APP/sector_definitions.json",
-          "sha256": "9df7ac05aa1c54f9f85365e9d7e0c35e8edf242ba0d49502579dfeba88fae3af",
-          "size_bytes": 5784
-        },
-        "influence": {
-          "repo_path": "E/ES/ESAA/ESOS_Y/ESOS_APP/sector_influence.json",
-          "sha256": "881e41a9708c91999c949b53b942a0eb2e97c9271f272717bef346d3cf71425e",
-          "size_bytes": 264
         }
       }
     },
@@ -2587,12 +2549,12 @@
       }
     }
   },
-  "commit_sha": "d74c71daf362e5fd441ab850a2c7a9df3697451a",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-d/sector-data-2612.zip",
-  "published_at": "2026-11-29T14:16:02Z",
-  "release_tag": "daily-2026-11-29-d",
+  "commit_sha": "5e0d6889adbfc7b1fc446ce2b52e1d9825fe4b6f",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-f/sector-data-2612.zip",
+  "published_at": "2026-11-29T17:23:36Z",
+  "release_tag": "daily-2026-11-29-f",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 2,
-  "sha256": "76276d9242a2d5c1b77f292865f7b120f2c925b9d4f45dece5b037d7cec66ad7",
-  "size_bytes": 580738
+  "sha256": "c078be5b7e09c827470a11d8e9ad8fe48ef7bd2e8b98cb04241b3a62302497b4",
+  "size_bytes": 578153
 }

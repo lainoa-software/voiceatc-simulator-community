@@ -164,6 +164,13 @@
           "status": "ok"
         }
       },
+      "EDNY_LEPA": {
+        "3bf1bdd9": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
       "EFHK_RKSI": {
         "68a6bb4e": {
           "checked_airac": "2612",
@@ -692,6 +699,13 @@
       },
       "LEMG_EDDN": {
         "b1c799cd": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
+      "LEMH_LEPA": {
+        "4b344267": {
           "checked_airac": "2612",
           "reasons": [],
           "status": "ok"
@@ -5039,7 +5053,7 @@
       }
     }
   },
-  "generated_at": "2026-11-29T14:16:02Z",
+  "generated_at": "2026-11-29T17:23:36Z",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 1
 }

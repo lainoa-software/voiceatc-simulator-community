@@ -3,7 +3,7 @@
   "units": [
     {
       "id": "EDAB_APP",
-      "call_sign": "Bautzen approach",
+      "call_sign": "München Radar",
       "services": ["approach_radar"]
     }
   ],
