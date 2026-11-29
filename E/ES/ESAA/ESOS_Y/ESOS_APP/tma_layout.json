@@ -1,17 +1,17 @@
 {
   "schema": 3,
   "configurations": {
-    "ESOS_APP": {
+    "ESOS_TMA": {
       "1": {
         "positions": {
-          "ESOS_TMA": ["E", "S_W"]
+          "ESOS TMA": ["E", "S_W"]
         },
         "airports": ["ESOW", "ESSA", "ESSB"]
       },
       "2": {
         "positions": {
-          "ESOS_ARR-E": ["E"],
-          "ESOS_ARR-W": ["S_W"]
+          "ESOS ARR-E": ["E"],
+          "ESOS ARR-W": ["S_W"]
         },
         "airports": ["ESOW", "ESSA", "ESSB"]
       }
@@ -19,14 +19,14 @@
     "ESSA_TWR": {
       "1": {
         "positions": {
-          "ESSA_TWR": ["SA"]
+          "ESSA TWR": ["SA"]
         }
       }
     },
     "ESSB_TWR": {
       "1": {
         "positions": {
-          "ESSB_TWR": ["SB"]
+          "ESSB TWR": ["SB"]
         }
       }
     }

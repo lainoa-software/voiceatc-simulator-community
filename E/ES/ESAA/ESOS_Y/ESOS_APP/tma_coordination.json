@@ -4,7 +4,7 @@
     {
       "name": "AP_4",
       "from": "ESOS_TMA",
-      "to": "ESOS_Y",
+      "to": "ESOS Z",
       "departs": ["ESSA", "ESSB"],
       "fix": ["RESNA"],
       "level": "F180"
@@ -12,7 +12,7 @@
     {
       "name": "AP_8",
       "from": "ESOS_TMA",
-      "to": "ESOS_Y",
+      "to": "ESOS Z",
       "departs": ["ESSA"],
       "fix": ["KOGAV"],
       "level": "F180"
@@ -20,7 +20,7 @@
     {
       "name": "AP_8",
       "from": "ESOS_TMA",
-      "to": "ESOS_Y",
+      "to": "ESOS Z",
       "departs": ["ESSA", "ESSB"],
       "fix": ["ARS"],
       "level": "F140"
@@ -28,7 +28,7 @@
     {
       "name": "AP_7",
       "from": "ESOS_TMA",
-      "to": "ESOS_Y",
+      "to": "ESOS Y",
       "departs": ["ESSA"],
       "fix": ["PETEV", "NOSLI"],
       "level": "F180"
@@ -36,7 +36,7 @@
     {
       "name": "AP_2",
       "from": "ESOS_TMA",
-      "to": "ESOS_Y",
+      "to": "ESOS Y",
       "departs": ["ESSA"],
       "fix": ["INWIQ"],
       "level": "F180"
@@ -44,14 +44,14 @@
     {
       "name": "AP_6",
       "from": "ESOS_TMA",
-      "to": "ESOS_Y",
+      "to": "ESOS Y",
       "departs": ["ESSA", "ESSB"],
       "fix": ["TOVRI", "BABAP"],
       "level": "F180"
     },
     {
       "name": "2_AP",
-      "from": "ESOS_Y",
+      "from": "ESOS Y",
       "to": "ESOS_TMA",
       "arrives": ["ESSA", "ESSB"],
       "fix": ["NILUG"],
@@ -59,7 +59,7 @@
     },
     {
       "name": "6_AP",
-      "from": "ESOS_Y",
+      "from": "ESOS Y",
       "to": "ESOS_TMA",
       "arrives": ["ESSA"],
       "fix": ["XILAN"],
@@ -67,7 +67,7 @@
     },
     {
       "name": "8_AP",
-      "from": "ESOS_Y",
+      "from": "ESOS Y",
       "to": "ESOS_TMA",
       "arrives": ["ESSA"],
       "fix": ["ELTOK"],
@@ -75,7 +75,7 @@
     },
     {
       "name": "4_AP",
-      "from": "ESOS_Y",
+      "from": "ESOS Z",
       "to": "ESOS_TMA",
       "arrives": ["ESSA"],
       "fix": ["VACRA"],
@@ -84,7 +84,7 @@
     {
       "name": "AP_7",
       "from": "ESOS_TMA",
-      "to": "ESOS_Y",
+      "to": "ESOS Y",
       "departs": ["ESSB"],
       "fix": ["TINKA", "PETEV", "NOSLI"],
       "level": "F100"
@@ -92,14 +92,14 @@
     {
       "name": "AP_2",
       "from": "ESOS_TMA",
-      "to": "ESOS_Y",
+      "to": "ESOS Y",
       "departs": ["ESSB"],
       "fix": ["INWIQ"],
       "level": "F100"
     },
     {
       "name": "4_AP",
-      "from": "ESOS_Y",
+      "from": "ESOS Z",
       "to": "ESOS_TMA",
       "arrives": ["ESSB"],
       "fix": ["VACRA"],
@@ -107,7 +107,7 @@
     },
     {
       "name": "8_AP",
-      "from": "ESOS_Y",
+      "from": "ESOS Z",
       "to": "ESOS_TMA",
       "arrives": ["ESSB"],
       "fix": ["ARS"],
@@ -115,7 +115,7 @@
     },
     {
       "name": "7_AP",
-      "from": "ESOS_Y",
+      "from": "ESOS Y",
       "to": "ESOS_TMA",
       "arrives": ["ESSB"],
       "fix": ["TINKA"],
@@ -123,7 +123,7 @@
     },
     {
       "name": "6_AP",
-      "from": "ESOS_Y",
+      "from": "ESOS Y",
       "to": "ESOS_TMA",
       "arrives": ["ESSB"],
       "fix": ["XILAN"],
