@@ -71,6 +71,7 @@ VARIANTS_FILENAME = "departure_variants.json"
 BUCKETS = ("stars", "sids", "iaps")
 USE_BUCKETS = ("sids", "stars", "approaches", "transitions")
 USE_ROW_KINDS = ("all", "sids", "stars", "approaches", "transitions")
+USE_ROW_KEYS = {"kind", "spawn", "configs", "runways", "aircraft", "join_from", *USE_ROW_KINDS[1:]}
 CLIMB_RULE_KINDS = ("route_contains", "aircraft_type", "utc_window", "fallback")
 CLIMB_PATH_TERMS = ("IF", "TF", "DF", "CF", "CA", "VA", "VM", "FM")
 CLIMB_LEG_TYPES = {
@@ -507,6 +508,13 @@ def validate_use_file(path: Path, root: Path = ROOT) -> dict[str, object]:
                 raise ValueError(f"{path}: use[{idx}] must be an object")
             if "kind" in row and row["kind"] not in USE_ROW_KINDS:
                 raise ValueError(f"{path}: use[{idx}].kind is invalid")
+            unknown = sorted(set(row) - USE_ROW_KEYS)
+            if unknown:
+                raise ValueError(
+                    f"{path}: use[{idx}] has unknown key(s) {', '.join(unknown)}; the game ignores them, so the row "
+                    "matches every procedure of its kind. Name procedures in the bucket itself, e.g. "
+                    '{"sids": ["ABC1D"], "spawn": false}'
+                )
             if "spawn" in row and not isinstance(row["spawn"], bool):
                 raise ValueError(f"{path}: use[{idx}].spawn must be boolean")
         if not tier:
