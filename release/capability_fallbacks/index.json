@@ -21,6 +21,7 @@
   },
   "L/LE/LECB/LECP/PALMA_TMA": {
     "requires": [
+      "community.position_map_kind",
       "community.seat_airports",
       "community.seat_handoffs",
       "community.setup_follows_player"

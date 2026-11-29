@@ -52,7 +52,8 @@
       "unit": "LEPAAPP",
       "frequency": "120.700",
       "roles": ["feeder", "final", "departure"],
-      "airports": ["LEMH"]
+      "airports": ["LEMH"],
+      "map_kind": "center"
     },
     {
       "call_sign": "LECPAPP",
@@ -137,7 +138,8 @@
       "call_sign": "LECPGTX",
       "unit": "LEPAAPP",
       "frequency": "129.255",
-      "roles": ["center"]
+      "roles": ["center"],
+      "map_kind": "center"
     }
   ],
   "zones": [
