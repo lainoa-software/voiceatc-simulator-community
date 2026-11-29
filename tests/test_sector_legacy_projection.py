@@ -470,6 +470,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/ED/EDMM/EDDN_TMA",          # schema-3 config-level airports widen FRK2 to EDQM
             "E/ED/EDWW/BERLIN_TMA",        # schema-2/3 runway-qualified sector IDs replace DBDN1/2, DBDS1/2
             "E/ED/EDWW/HAMBURG_TMA",       # schema-2/3 adds HAMW
+            "E/EG/EGTT/LONDON_TMA",        # the 09 flow works its own EGLLINT09 sector
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",  # schema-3 config-level airports cover HKCTAE/W/HKTMAU
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
             "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA",  # schema-3 config-level airports cover all 7 airports

@@ -13,7 +13,7 @@
       },
       "09": {
         "positions": {
-          "EGLL_INT_APP": ["EGLLINT27"]
+          "EGLL_INT_APP": ["EGLLINT09"]
         },
         "airports": ["EGLL"],
         "valid_for_runways": {
