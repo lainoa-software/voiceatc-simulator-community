@@ -5,10 +5,8 @@
       "3D": {
         "positions": {
           "LECPAPR": ["LECPAPR"],
-          "LECPMXX": ["LECPMXX"],
           "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECMGTM": ["LECPGTM"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },

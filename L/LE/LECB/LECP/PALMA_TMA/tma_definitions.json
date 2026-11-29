@@ -154,6 +154,13 @@
       "frequency": "129.255",
       "roles": ["center"],
       "map_kind": "center"
+    },
+    {
+      "call_sign": "LECMGTM",
+      "unit": "LEPAAPP",
+      "frequency": "121.300",
+      "roles": ["feeder", "final", "departure", "center"],
+      "map_kind": "center"
     }
   ],
   "zones": [
