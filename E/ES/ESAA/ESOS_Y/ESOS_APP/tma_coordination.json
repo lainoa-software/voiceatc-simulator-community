@@ -1,0 +1,133 @@
+{
+  "schema": 3,
+  "agreements": [
+    {
+      "name": "AP_4",
+      "from": "ESOS_TMA",
+      "to": "ESOS_Z",
+      "departs": ["ESSA", "ESSB"],
+      "fix": ["RESNA"],
+      "level": "F180"
+    },
+    {
+      "name": "AP_8",
+      "from": "ESOS_TMA",
+      "to": "ESOS_Z",
+      "departs": ["ESSA"],
+      "fix": ["KOGAV"],
+      "level": "F180"
+    },
+    {
+      "name": "AP_8",
+      "from": "ESOS_TMA",
+      "to": "ESOS_Z",
+      "departs": ["ESSA", "ESSB"],
+      "fix": ["ARS"],
+      "level": "F140"
+    },
+    {
+      "name": "AP_7",
+      "from": "ESOS_TMA",
+      "to": "ESOS_Y",
+      "departs": ["ESSA"],
+      "fix": ["PETEV", "NOSLI"],
+      "level": "F180"
+    },
+    {
+      "name": "AP_2",
+      "from": "ESOS_TMA",
+      "to": "ESOS_Y",
+      "departs": ["ESSA"],
+      "fix": ["INWIQ"],
+      "level": "F180"
+    },
+    {
+      "name": "AP_6",
+      "from": "ESOS_TMA",
+      "to": "ESOS_Y",
+      "departs": ["ESSA", "ESSB"],
+      "fix": ["TOVRI", "BABAP"],
+      "level": "F180"
+    },
+    {
+      "name": "2_AP",
+      "from": "ESOS_Y",
+      "to": "ESOS_TMA",
+      "arrives": ["ESSA", "ESSB"],
+      "fix": ["NILUG"],
+      "level": "F110"
+    },
+    {
+      "name": "6_AP",
+      "from": "ESOS_Y",
+      "to": "ESOS_TMA",
+      "arrives": ["ESSA"],
+      "fix": ["XILAN"],
+      "level": "F120"
+    },
+    {
+      "name": "8_AP",
+      "from": "ESOS_Y",
+      "to": "ESOS_TMA",
+      "arrives": ["ESSA"],
+      "fix": ["ELTOK"],
+      "level": "F110"
+    },
+    {
+      "name": "4_AP",
+      "from": "ESOS_Z",
+      "to": "ESOS_TMA",
+      "arrives": ["ESSA"],
+      "fix": ["VACRA"],
+      "level": "F100"
+    },
+    {
+      "name": "AP_7",
+      "from": "ESOS_TMA",
+      "to": "ESOS_Y",
+      "departs": ["ESSB"],
+      "fix": ["TINKA", "PETEV", "NOSLI"],
+      "level": "F100"
+    },
+    {
+      "name": "AP_2",
+      "from": "ESOS_TMA",
+      "to": "ESOS_Y",
+      "departs": ["ESSB"],
+      "fix": ["INWIQ"],
+      "level": "F100"
+    },
+    {
+      "name": "4_AP",
+      "from": "ESOS_Z",
+      "to": "ESOS_TMA",
+      "arrives": ["ESSB"],
+      "fix": ["VACRA"],
+      "level": "F140"
+    },
+    {
+      "name": "8_AP",
+      "from": "ESOS_Z",
+      "to": "ESOS_TMA",
+      "arrives": ["ESSB"],
+      "fix": ["ARS"],
+      "level": "F090"
+    },
+    {
+      "name": "7_AP",
+      "from": "ESOS_Y",
+      "to": "ESOS_TMA",
+      "arrives": ["ESSB"],
+      "fix": ["TINKA"],
+      "level": "F090"
+    },
+    {
+      "name": "6_AP",
+      "from": "ESOS_Y",
+      "to": "ESOS_TMA",
+      "arrives": ["ESSB"],
+      "fix": ["XILAN"],
+      "level": "F100"
+    }
+  ]
+}

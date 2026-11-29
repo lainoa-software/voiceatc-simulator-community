@@ -1,0 +1,62 @@
+{
+  "schema": 3,
+  "units": [
+    {
+      "id": "ESAA_CTR",
+      "call_sign": "Sweden Control",
+      "services": ["center"]
+    },
+    {
+      "id": "ESOS_Y",
+      "part_of": "ESAA_CTR",
+      "title": "ESOS Y (12679)"
+    },
+    {
+      "id": "ESOS_Z",
+      "part_of": "ESAA_CTR",
+      "title": "ESOS Z (348NFK)"
+    },
+    {
+      "id": "ESMM_23W45",
+      "part_of": "ESAA_CTR",
+      "title": "ESMM 23W45"
+    }
+  ],
+  "positions": [
+    {
+      "call_sign": "ESOS 12679",
+      "unit": "ESOS_Y",
+      "frequency": "118.405"
+    },
+    {
+      "call_sign": "ESMM 23W45",
+      "unit": "ESMM_23W45",
+      "frequency": "127.755"
+    },
+    {
+      "call_sign": "ESOS 348NFK",
+      "unit": "ESOS_Z",
+      "frequency": "131.130"
+    },
+    {
+      "call_sign": "ESOS 27",
+      "unit": "ESOS_Y",
+      "frequency": "133.705"
+    },
+    {
+      "call_sign": "ESOS 169",
+      "unit": "ESOS_Y",
+      "frequency": "118.405"
+    },
+    {
+      "call_sign": "ESOS 38",
+      "unit": "ESOS_Z",
+      "frequency": "131.130"
+    },
+    {
+      "call_sign": "ESOS 4NFK",
+      "unit": "ESOS_Z",
+      "frequency": "124.430"
+    }
+  ]
+}
