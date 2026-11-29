@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "configurations": {
-    "ESOS Y": {
+    "ESOS_Y": {
       "1": {
         "positions": {
           "ESOS 348NFK": ["OS1", "OS2", "OS6", "OS7", "OS9"]
@@ -14,7 +14,7 @@
         }
       }
     },
-    "ESOS Z": {
+    "ESOS_Z": {
       "1": {
         "positions":{
           "ESOS 12679": ["OS3", "OS4", "OS8", "OSF", "OSN", "OSK"]
@@ -27,7 +27,7 @@
         }
       }
     },
-    "ESMM 23W45": {
+    "ESMM_23W45": {
       "1": {
         "positions": {
           "ESMM 23W45": ["MM2", "MM3", "MMW", "MM4", "MM5"]
