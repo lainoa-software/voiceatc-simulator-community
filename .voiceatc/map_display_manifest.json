@@ -1,5 +1,20 @@
 {
   "airports": {
+    "ESOW": {
+      "repo_path": ".voiceatc/defaults/E/ES/ESAA/ESOS_Y/ESOS_APP/ESOW/map_display.json",
+      "sha256": "1350f524e4614fc2dbbffd0d063888c12021ecda09b5fd2551a65aeff8eff132",
+      "size_bytes": 6438
+    },
+    "ESSA": {
+      "repo_path": ".voiceatc/defaults/E/ES/ESAA/ESOS_Y/ESOS_APP/ESSA/map_display.json",
+      "sha256": "49ea8f29d12072276cb808a01a00ffa6b570425d7085e4c36ca4657e1a424403",
+      "size_bytes": 6438
+    },
+    "ESSB": {
+      "repo_path": ".voiceatc/defaults/E/ES/ESAA/ESOS_Y/ESOS_APP/ESSB/map_display.json",
+      "sha256": "0d96bb5214b28c07c16367990673c5cf31baed2226af55b83b9f41ca604330b1",
+      "size_bytes": 6438
+    },
     "LEBL": {
       "repo_path": ".voiceatc/defaults/L/LE/LECB/LECB_W/BARCELONA_TMA/LEBL/map_display.json",
       "sha256": "668ddd0cd28541f66bbb8bd66a7da66be11c63886d127a809c7c7dd9c5226db0",
