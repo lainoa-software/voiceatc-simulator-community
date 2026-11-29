@@ -1,0 +1,16 @@
+{
+  "schema": 3,
+  "airport": "KLAX",
+  "airac_min": 2503,
+  "initial_climb_ft": 5000,
+  "exceptions": [
+    {
+      "configs": ["EAST"],
+      "initial_climb_ft": 3000
+    },
+    {
+      "runways": ["06L", "06R", "07L", "07R"],
+      "initial_climb_ft": 3000
+    }
+  ]
+}

@@ -500,6 +500,8 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",
             "E/ES/ESAA/ESOS_Y/ESOS_APP",
             "K/KZNY/JFK_TMA",          # 33 stepped TRACON volumes replace single flat volume
+            "K/KZFW/DFW_TMA",
+            "K/KZSE/SEATTLE_TMA",
             "L/LE/LECB/LECB_E/PALMA_TMA",
             "L/LE/LECB/LECB_W/BARCELONA_TMA",
             "L/LE/LECB/LECB_W/VALENCIA_TMA",     # 11 stepped LECLSUW volumes replace single volume
