@@ -8,69 +8,47 @@
       "spawn": true
     },
     {
-      "stars": [
-        "DANDD1"
-      ],
+      "stars": ["DANDD1"],
       "spawn": false
     },
     {
-      "stars": [
-        "POWDR1"
-      ],
+      "stars": ["POWDR1"],
       "spawn": false
     },
     {
-      "stars": [
-        "TOMSN9"
-      ],
+      "stars": ["TOMSN9"],
       "spawn": false
     },
     {
-      "stars": [
-        "LANDR3"
-      ],
+      "stars": ["LANDR3"],
       "spawn": false
     },
     {
-      "stars": [
-        "LARKS3"
-      ],
+      "stars": ["LARKS3"],
       "spawn": false
     },
     {
-      "stars": [
-        "QUAIL1"
-      ],
+      "stars": ["QUAIL1"],
       "spawn": false
     },
     {
-      "stars": [
-        "RAMMS8"
-      ],
+      "stars": ["RAMMS8"],
       "spawn": false
     },
     {
-      "sids": [
-        "PIKES3"
-      ],
+      "sids": ["PIKES3"],
       "spawn": false
     },
     {
-      "sids": [
-        "PLAIN2"
-      ],
+      "sids": ["PLAIN2"],
       "spawn": false
     },
     {
-      "sids": [
-        "ROCKI7"
-      ],
+      "sids": ["ROCKI7"],
       "spawn": false
     },
     {
-      "sids": [
-        "YELLO5"
-      ],
+      "sids": ["YELLO5"],
       "spawn": false
     }
   ]

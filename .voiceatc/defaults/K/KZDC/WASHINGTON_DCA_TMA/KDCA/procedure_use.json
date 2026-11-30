@@ -8,11 +8,7 @@
       "spawn": true
     },
     {
-      "stars": [
-        "IRONS7",
-        "NUMMY3",
-        "TIKEE4"
-      ],
+      "stars": ["IRONS7", "NUMMY3", "TIKEE4"],
       "spawn": false
     }
   ]

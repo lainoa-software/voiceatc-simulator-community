@@ -5,153 +5,111 @@
       "name": "LEBB_ARR_DGO",
       "from": "LECM_CTR",
       "to": "LEBBAPP",
-      "arrives": [
-        "LEBB"
-      ],
-      "fix": [
-        "DGO"
-      ],
+      "arrives": ["LEBB"],
+      "fix": ["DGO"],
       "level": "F100"
     },
     {
       "name": "LEBB_ARR_PPN",
       "from": "LECM_CTR",
       "to": "LEBBAPP",
-      "arrives": [
-        "LEBB"
-      ],
-      "fix": [
-        "PPN"
-      ],
+      "arrives": ["LEBB"],
+      "fix": ["PPN"],
       "level": "F100"
     },
     {
       "name": "LEBB_ARR_MAPAX",
       "from": "LECM_CTR",
       "to": "LEBBAPP",
-      "arrives": [
-        "LEBB"
-      ],
-      "fix": [
-        "MAPAX"
-      ],
+      "arrives": ["LEBB"],
+      "fix": ["MAPAX"],
       "level": "F100"
     },
     {
       "name": "LEBB_ARR_DOSUL",
       "from": "LECM_CTR",
       "to": "LEBBAPP",
-      "arrives": [
-        "LEBB"
-      ],
-      "fix": [
-        "DOSUL"
-      ],
+      "arrives": ["LEBB"],
+      "fix": ["DOSUL"],
       "level": "F100"
     },
     {
       "name": "LEBB_ARR_ICASO",
       "from": "LECM_CTR",
       "to": "LEBBAPP",
-      "arrives": [
-        "LEBB"
-      ],
-      "fix": [
-        "ICASO"
-      ],
+      "arrives": ["LEBB"],
+      "fix": ["ICASO"],
       "level": "F065"
     },
     {
       "name": "LEBB_ARR_CEGAM",
       "from": "LECM_CTR",
       "to": "LEBBAPP",
-      "arrives": [
-        "LEBB"
-      ],
-      "fix": [
-        "CEGAM"
-      ],
+      "arrives": ["LEBB"],
+      "fix": ["CEGAM"],
       "level": "F065"
     },
     {
       "name": "LEXJ_ARR",
       "from": "LECM_CTR",
       "to": "LEXJTWR",
-      "arrives": [
-        "LEXJ"
-      ],
+      "arrives": ["LEXJ"],
       "level": "F150"
     },
     {
       "name": "LEVT_ARR",
       "from": "LECM_CTR",
       "to": "LEVTTWR",
-      "arrives": [
-        "LEVT"
-      ],
+      "arrives": ["LEVT"],
       "level": "F100"
     },
     {
       "name": "LERJ_ARR",
       "from": "LECM_CTR",
       "to": "LERJTWR",
-      "arrives": [
-        "LERJ"
-      ],
+      "arrives": ["LERJ"],
       "level": "F080"
     },
     {
       "name": "LEBB_DEP",
       "from": "LEBBAPP",
       "to": "LECM_CTR",
-      "departs": [
-        "LEBB"
-      ],
+      "departs": ["LEBB"],
       "level": "F140"
     },
     {
       "name": "LEXJ_DEP",
       "from": "LEXJTWR",
       "to": "LECM_CTR",
-      "departs": [
-        "LEXJ"
-      ],
+      "departs": ["LEXJ"],
       "level": "F140"
     },
     {
       "name": "LEVT_DEP",
       "from": "LEVTTWR",
       "to": "LECM_CTR",
-      "departs": [
-        "LEVT"
-      ],
+      "departs": ["LEVT"],
       "level": "F090"
     },
     {
       "name": "LESO_DEP",
       "from": "LESOTWR",
       "to": "LECM_CTR",
-      "departs": [
-        "LESO"
-      ],
+      "departs": ["LESO"],
       "level": "F090"
     },
     {
       "name": "LERJ_DEP",
       "from": "LERJTWR",
       "to": "LECM_CTR",
-      "departs": [
-        "LERJ"
-      ],
+      "departs": ["LERJ"],
       "level": "F070"
     },
     {
       "name": "LEPP_DEP",
       "from": "LEPPTWR",
       "to": "LECM_CTR",
-      "departs": [
-        "LEPP"
-      ],
+      "departs": ["LEPP"],
       "level": "F090"
     }
   ]

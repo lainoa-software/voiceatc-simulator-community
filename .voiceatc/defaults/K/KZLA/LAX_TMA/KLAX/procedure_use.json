@@ -8,201 +8,110 @@
       "spawn": true
     },
     {
-      "sids": [
-        "CHATY5"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "sids": ["CHATY5"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "sids": [
-        "GARDY4"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "sids": ["GARDY4"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "sids": [
-        "TRTON3"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "sids": ["TRTON3"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "sids": [
-        "WNNDY3"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "sids": ["WNNDY3"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "sids": [
-        "SXC8"
-      ],
+      "sids": ["SXC8"],
       "spawn": false
     },
     {
-      "sids": [
-        "PRCH3"
-      ],
+      "sids": ["PRCH3"],
       "spawn": false
     },
     {
-      "sids": [
-        "SLI8"
-      ],
+      "sids": ["SLI8"],
       "spawn": false
     },
     {
-      "sids": [
-        "VTU8"
-      ],
+      "sids": ["VTU8"],
       "spawn": false
     },
     {
-      "sids": [
-        "GMN7"
-      ],
+      "sids": ["GMN7"],
       "spawn": false
     },
     {
-      "sids": [
-        "KYLOW1"
-      ],
-      "configs": [
-        "WEST",
-        "EAST"
-      ],
+      "sids": ["KYLOW1"],
+      "configs": ["WEST", "EAST"],
       "spawn": false
     },
     {
-      "sids": [
-        "STHBY1"
-      ],
-      "configs": [
-        "WEST",
-        "EAST"
-      ],
+      "sids": ["STHBY1"],
+      "configs": ["WEST", "EAST"],
       "spawn": false
     },
     {
-      "sids": [
-        "ORCKA5"
-      ],
-      "configs": [
-        "OVER_OCEAN",
-        "NIGHT_INBOARD"
-      ],
+      "sids": ["ORCKA5"],
+      "configs": ["OVER_OCEAN", "NIGHT_INBOARD"],
       "spawn": false
     },
     {
-      "sids": [
-        "LADYJ4"
-      ],
-      "configs": [
-        "OVER_OCEAN",
-        "NIGHT_INBOARD"
-      ],
+      "sids": ["LADYJ4"],
+      "configs": ["OVER_OCEAN", "NIGHT_INBOARD"],
       "spawn": false
     },
     {
-      "stars": [
-        "BIGBR3"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "stars": ["BIGBR3"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "stars": [
-        "BRUEN2"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "stars": ["BRUEN2"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "stars": [
-        "ZUUMA4"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "stars": ["ZUUMA4"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "stars": [
-        "BASET5"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "stars": ["BASET5"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "stars": [
-        "MOOR4"
-      ],
-      "configs": [
-        "WEST",
-        "OVER_OCEAN"
-      ],
+      "stars": ["MOOR4"],
+      "configs": ["WEST", "OVER_OCEAN"],
       "spawn": false
     },
     {
-      "stars": [
-        "MDNYT2"
-      ],
-      "configs": [
-        "WEST",
-        "EAST"
-      ],
+      "stars": ["MDNYT2"],
+      "configs": ["WEST", "EAST"],
       "spawn": false
     },
     {
-      "stars": [
-        "OCEAN3"
-      ],
-      "configs": [
-        "WEST",
-        "EAST"
-      ],
+      "stars": ["OCEAN3"],
+      "configs": ["WEST", "EAST"],
       "spawn": false
     },
     {
-      "stars": [
-        "KIMMO3"
-      ],
+      "stars": ["KIMMO3"],
       "spawn": false
     },
     {
-      "stars": [
-        "LEENA8"
-      ],
+      "stars": ["LEENA8"],
       "spawn": false
     },
     {
-      "stars": [
-        "VISTA3"
-      ],
+      "stars": ["VISTA3"],
       "spawn": false
     }
   ]

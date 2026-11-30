@@ -8,54 +8,28 @@
       "spawn": true
     },
     {
-      "sids": [
-        "ELMAA5"
-      ],
-      "configs": [
-        "NORTH_DAY",
-        "NORTH_NIGHT"
-      ],
+      "sids": ["ELMAA5"],
+      "configs": ["NORTH_DAY", "NORTH_NIGHT"],
       "spawn": false
     },
     {
-      "sids": [
-        "ISBRG1"
-      ],
-      "configs": [
-        "SOUTH_DAY",
-        "SOUTH_NIGHT"
-      ],
+      "sids": ["ISBRG1"],
+      "configs": ["SOUTH_DAY", "SOUTH_NIGHT"],
       "spawn": false
     },
     {
-      "sids": [
-        "JEFPO1"
-      ],
-      "configs": [
-        "SOUTH_DAY",
-        "SOUTH_NIGHT",
-        "NORTH_DAY"
-      ],
+      "sids": ["JEFPO1"],
+      "configs": ["SOUTH_DAY", "SOUTH_NIGHT", "NORTH_DAY"],
       "spawn": false
     },
     {
-      "sids": [
-        "OZWLD2"
-      ],
-      "configs": [
-        "SOUTH_DAY",
-        "SOUTH_NIGHT",
-        "NORTH_DAY"
-      ],
+      "sids": ["OZWLD2"],
+      "configs": ["SOUTH_DAY", "SOUTH_NIGHT", "NORTH_DAY"],
       "spawn": false
     },
     {
-      "sids": [
-        "BANGR9"
-      ],
-      "configs": [
-        "NORTH_NIGHT"
-      ],
+      "sids": ["BANGR9"],
+      "configs": ["NORTH_NIGHT"],
       "spawn": false
     }
   ]

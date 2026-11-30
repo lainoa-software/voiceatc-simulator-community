@@ -8,20 +8,12 @@
       "spawn": true
     },
     {
-      "stars": [
-        "ESSPO5",
-        "JVL1",
-        "SHAIN2"
-      ],
+      "stars": ["ESSPO5", "JVL1", "SHAIN2"],
       "spawn": false
     },
     {
-      "stars": [
-        "ERNNY8"
-      ],
-      "configs": [
-        "WEST_FLOW_TRIPLE"
-      ],
+      "stars": ["ERNNY8"],
+      "configs": ["WEST_FLOW_TRIPLE"],
       "spawn": false
     }
   ]
