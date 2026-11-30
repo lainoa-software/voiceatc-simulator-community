@@ -482,6 +482,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",  # schema-3 config-level airports cover HKCTAE/W/HKTMAU
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
             "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA",  # schema-3 config-level airports cover all 7 airports
+            "K/KZTL/ATLANTA_TMA",                # schema-3 config-level airports cover KATL+KPDK across 1/1_SPLIT
             "L/LE/LECB/LECB_W/BARCELONA_TMA",    # schema-2/3 limits LEBLCORE to served airports
             "L/LE/LECB/LECB_E/PALMA_TMA",        # schema-3 config-level airports cover LEIB/LEMH/LEPA
             "L/LE/LECM/LECM_R2/MADRID_TMA",      # schema-2/3 serves LEMD and includes LEMDALS
@@ -519,6 +520,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "K/KZBW/BOSTON_TMA",       # split Boston approach/departure and Manchester volumes
             "K/KZDC/WASHINGTON_DCA_TMA",  # split Mount Vernon sectors and IAD/BWI volumes
             "K/KZLA/LAX_TMA",          # split Area 2/Del Rey sectors and BUR/ONT/SNA volumes
+            "K/KZTL/ATLANTA_TMA",      # split feeder/final/departure TRACON volumes and satellite PDK added
             "K/KZFW/DFW_TMA",
             "K/KZSE/SEATTLE_TMA",
             "L/LE/LECB/LECB_E/PALMA_TMA",

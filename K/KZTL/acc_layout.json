@@ -1,0 +1,38 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZTL_CTR": {
+      "1": {
+        "positions": {
+          "KZTL_05": [
+            "KZTL05"
+          ],
+          "KZTL_38": [
+            "KZTL38"
+          ],
+          "KZTL_16": [
+            "KZTL16"
+          ],
+          "KZTL_21": [
+            "KZTL21"
+          ],
+          "KZTL_04": [
+            "KZTL04"
+          ],
+          "KZTL_03": [
+            "KZTL03"
+          ],
+          "KZTL_50": [
+            "KZTL50"
+          ],
+          "KZTL_10": [
+            "KZTL10"
+          ],
+          "KZTL_22": [
+            "KZTL22"
+          ]
+        }
+      }
+    }
+  }
+}
