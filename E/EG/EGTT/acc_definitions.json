@@ -8,14 +8,9 @@
       "unassigned_frequencies": [
         "132.605",
         "118.480",
-        "118.825",
         "119.780",
         "120.180",
         "120.475",
-        "120.530",
-        "121.030",
-        "121.230",
-        "121.280",
         "123.905",
         "124.930",
         "126.080",
@@ -45,7 +40,6 @@
         "132.860",
         "132.955",
         "133.080",
-        "133.180",
         "133.525",
         "133.705",
         "133.940",
@@ -70,5 +64,42 @@
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "EGTT_TCNW",
+      "unit": "EGTT_CTR",
+      "frequency": "121.280",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EGTT_TCNE",
+      "unit": "EGTT_CTR",
+      "frequency": "118.825",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EGTT_TCSW",
+      "unit": "EGTT_CTR",
+      "frequency": "133.180",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EGTT_TCSE",
+      "unit": "EGTT_CTR",
+      "frequency": "120.530",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EGTT_TCE",
+      "unit": "EGTT_CTR",
+      "frequency": "121.230",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EGTT_TCM",
+      "unit": "EGTT_CTR",
+      "frequency": "121.030",
+      "roles": ["center"]
+    }
+  ]
 }
