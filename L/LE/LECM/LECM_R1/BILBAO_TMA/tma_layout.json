@@ -4,71 +4,50 @@
     "LEBBAPP": {
       "1": {
         "positions": {
-          "LEBBAPP": [
-            "LEBBAPP"
-          ]
+          "LEBBAPP": ["LEBBAPP"]
         },
-        "airports": [
-          "LEBB",
-          "LEXJ",
-          "LEVT",
-          "LESO",
-          "LERJ",
-          "LEPP"
-        ]
+        "airports": ["LEBB", "LEXJ", "LEVT", "LESO", "LERJ", "LEPP"]
       }
     },
     "LEBBTWR": {
       "1": {
         "positions": {
-          "LEBBTWR": [
-            "LEBBTWR"
-          ]
+          "LEBBTWR": ["LEBBTWR"]
         }
       }
     },
     "LEXJTWR": {
       "1": {
         "positions": {
-          "LEXJAPP": [
-            "LEXJAPP"
-          ]
+          "LEXJTWR": ["LEXJAPP", "LEXJCTR"]
         }
       }
     },
     "LEVTTWR": {
       "1": {
         "positions": {
-          "LEVTAPP": [
-            "LEVTAPP"
-          ]
+          "LEVTTWR": ["LEVTAPP", "LEVTCTR"]
         }
       }
     },
     "LESOTWR": {
       "1": {
         "positions": {
-          "LESOAPP": [
-            "LESOAPP"
-          ]
+          "LESOTWR": ["LESOAPP", "LESOCTR"]
         }
       }
     },
     "LERJTWR": {
       "1": {
         "positions": {
-          "LERJAPP": [
-            "LERJAPP"
-          ]
+          "LERJTWR": ["LERJAPP", "LERJCTR"]
         }
       }
     },
     "LEPPTWR": {
       "1": {
         "positions": {
-          "LEPPAPP": [
-            "LEPPAPP"
-          ]
+          "LEPPTWR": ["LEPPAPP", "LEPPCTR"]
         }
       }
     }
