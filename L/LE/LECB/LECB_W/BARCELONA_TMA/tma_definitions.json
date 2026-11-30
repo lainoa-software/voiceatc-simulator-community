@@ -4,45 +4,31 @@
     {
       "id": "LEBLAPP",
       "call_sign": "Barcelona Approach",
-      "services": [
-        "approach_radar"
-      ]
+      "services": ["approach_radar"]
     },
     {
       "id": "LEBLTWR",
       "call_sign": "Barcelona Tower",
-      "services": [
-        "tower"
-      ],
+      "services": ["tower"],
       "airport": "LEBL",
-      "unassigned_frequencies": [
-        "118.330"
-      ]
+      "unassigned_frequencies": ["118.330"]
     },
     {
       "id": "LEGETWR",
       "call_sign": "Girona Tower",
-      "services": [
-        "tower",
-        "approach_conventional"
-      ],
+      "services": ["tower", "approach_conventional"],
       "airport": "LEGE"
     },
     {
       "id": "LERSTWR",
       "call_sign": "Reus Tower",
-      "services": [
-        "tower",
-        "approach_conventional"
-      ],
+      "services": ["tower", "approach_conventional"],
       "airport": "LERS"
     },
     {
       "id": "LEDATWR",
       "call_sign": "Lleida Tower",
-      "services": [
-        "tower"
-      ],
+      "services": ["tower"],
       "airport": "LEDA"
     }
   ],
@@ -51,63 +37,49 @@
       "call_sign": "LEBLCORE",
       "unit": "LEBLAPP",
       "frequency": "131.125",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "LEBL_F_APP",
       "unit": "LEBLAPP",
       "frequency": "119.105",
-      "roles": [
-        "final"
-      ]
+      "roles": ["final"]
     },
     {
       "call_sign": "LEBL_1_APP",
       "unit": "LEBLAPP",
       "frequency": "131.125",
-      "roles": [
-        "feeder",
-        "departure"
-      ]
+      "roles": ["feeder", "departure"]
     },
     {
       "call_sign": "LEBL_2_APP",
       "unit": "LEBLAPP",
       "frequency": "121.155",
-      "roles": [
-        "feeder",
-        "departure"
-      ]
+      "roles": ["feeder", "departure"]
     },
     {
       "call_sign": "LEBL_3_APP",
       "unit": "LEBLAPP",
       "frequency": "126.505",
-      "roles": [
-        "feeder",
-        "departure"
-      ]
+      "roles": ["feeder", "departure"]
     },
     {
       "call_sign": "LEBL_4_APP",
       "unit": "LEBLAPP",
       "frequency": "127.700",
-      "roles": [
-        "feeder",
-        "departure"
-      ]
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEBL_D_APP",
+      "unit": "LEBLAPP",
+      "frequency": "135.280",
+      "roles": ["feeder", "departure"]
     },
     {
       "call_sign": "LEBLTWR",
       "unit": "LEBLTWR",
       "frequency": "118.105",
-      "roles": [
-        "tower"
-      ]
+      "roles": ["tower"]
     },
     {
       "call_sign": "LEGEAPP",
@@ -123,9 +95,7 @@
       "call_sign": "LEDATWR",
       "unit": "LEDATWR",
       "frequency": "121.330",
-      "roles": [
-        "tower"
-      ]
+      "roles": ["tower"]
     }
   ],
   "zones": [
