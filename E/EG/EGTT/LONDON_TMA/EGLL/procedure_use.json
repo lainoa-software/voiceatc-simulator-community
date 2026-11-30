@@ -21,9 +21,7 @@
       "spawn": false
     },
     {
-      "configs": [
-        "27"
-      ],
+      "configs": ["27"],
       "sids": [
         "BPK5K",
         "BPK6J",
@@ -47,9 +45,7 @@
       "spawn": false
     },
     {
-      "configs": [
-        "09"
-      ],
+      "configs": ["09"],
       "sids": [
         "BPK5K",
         "BPK7F",

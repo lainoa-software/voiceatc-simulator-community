@@ -5,21 +5,15 @@
   "initial_climb_ft": 5000,
   "exceptions": [
     {
-      "sids": [
-        "DEEZZ6"
-      ],
+      "sids": ["DEEZZ6"],
       "initial_climb_ft": 5000
     },
     {
-      "sids": [
-        "JFK5"
-      ],
+      "sids": ["JFK5"],
       "initial_climb_ft": 5000
     },
     {
-      "sids": [
-        "SKORR6"
-      ],
+      "sids": ["SKORR6"],
       "initial_climb_ft": 5000
     }
   ],
@@ -31,21 +25,15 @@
       "initial_climb_ft": 5000,
       "exceptions": [
         {
-          "sids": [
-            "DEEZZ5"
-          ],
+          "sids": ["DEEZZ5"],
           "initial_climb_ft": 5000
         },
         {
-          "sids": [
-            "JFK5"
-          ],
+          "sids": ["JFK5"],
           "initial_climb_ft": 5000
         },
         {
-          "sids": [
-            "SKORR5"
-          ],
+          "sids": ["SKORR5"],
           "initial_climb_ft": 5000
         }
       ]

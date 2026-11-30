@@ -1,0 +1,140 @@
+{
+  "airport": "LSZH",
+  "airac_min": 2503,
+  "sids": {
+    "DEGE2R": {
+      "spawn_enabled": false
+    },
+    "GERS1H": {
+      "spawn_enabled": false
+    },
+    "GERS1N": {
+      "spawn_enabled": false
+    },
+    "GERS2S": {
+      "spawn_enabled": false
+    },
+    "GERS2W": {
+      "spawn_enabled": false
+    },
+    "SAT2E": {
+      "spawn_enabled": false
+    },
+    "SAT2F": {
+      "spawn_enabled": false
+    },
+    "SAT2H": {
+      "spawn_enabled": false
+    },
+    "SAT2S": {
+      "spawn_enabled": false
+    },
+    "SAT2W": {
+      "spawn_enabled": false
+    },
+    "WIL3C": {
+      "spawn_enabled": false
+    },
+    "WIL3Q": {
+      "spawn_enabled": false
+    },
+    "DEGE1J": {
+      "spawn_enabled": false
+    },
+    "DEGE1P": {
+      "spawn_enabled": false
+    },
+    "DEGE1T": {
+      "spawn_enabled": false
+    },
+    "DEGE2X": {
+      "spawn_enabled": false
+    },
+    "DEGE2Y": {
+      "spawn_enabled": false
+    },
+    "VEBI1T": {
+      "spawn_enabled": false
+    },
+    "VEBI1Y": {
+      "spawn_enabled": false
+    },
+    "ZUE3V": {
+      "spawn_enabled": false
+    }
+  },
+  "stars": {
+    "WIL3Z": {
+      "spawn_enabled": false
+    }
+  },
+  "configs": {
+    "DAY": {
+      "stars": {
+        "RILA2A": {
+          "spawn_enabled": false
+        }
+      },
+      "sids": {
+        "DEGE3E": {
+          "spawn_enabled": false
+        },
+        "DEGE3S": {
+          "spawn_enabled": false
+        },
+        "DEGE4H": {
+          "spawn_enabled": false
+        },
+        "DEGE4N": {
+          "spawn_enabled": false
+        },
+        "DEGE5F": {
+          "spawn_enabled": false
+        },
+        "DEGE5L": {
+          "spawn_enabled": false
+        },
+        "GERS1D": {
+          "spawn_enabled": false
+        },
+        "GERS2E": {
+          "spawn_enabled": false
+        },
+        "GERS3C": {
+          "spawn_enabled": false
+        },
+        "VEBI1D": {
+          "spawn_enabled": false
+        },
+        "VEBI2K": {
+          "spawn_enabled": false
+        },
+        "VEBI4E": {
+          "spawn_enabled": false
+        },
+        "VEBI4H": {
+          "spawn_enabled": false
+        },
+        "VEBI4N": {
+          "spawn_enabled": false
+        },
+        "VEBI4S": {
+          "spawn_enabled": false
+        },
+        "ZUE1E": {
+          "spawn_enabled": false
+        },
+        "ZUE5F": {
+          "spawn_enabled": false
+        },
+        "ZUE5L": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 5000,
+    "spawn_enabled": true
+  }
+}

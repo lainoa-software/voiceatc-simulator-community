@@ -1,0 +1,165 @@
+{
+  "airport": "KLAX",
+  "airac_min": 2503,
+  "configs": {
+    "WEST": {
+      "sids": {
+        "CHATY5": {
+          "spawn_enabled": false
+        },
+        "GARDY4": {
+          "spawn_enabled": false
+        },
+        "TRTON3": {
+          "spawn_enabled": false
+        },
+        "WNNDY3": {
+          "spawn_enabled": false
+        },
+        "KYLOW1": {
+          "spawn_enabled": false
+        },
+        "STHBY1": {
+          "spawn_enabled": false
+        }
+      },
+      "stars": {
+        "BIGBR3": {
+          "spawn_enabled": false
+        },
+        "BRUEN2": {
+          "spawn_enabled": false
+        },
+        "ZUUMA4": {
+          "spawn_enabled": false
+        },
+        "BASET5": {
+          "spawn_enabled": false
+        },
+        "MOOR4": {
+          "spawn_enabled": false
+        },
+        "MDNYT2": {
+          "spawn_enabled": false
+        },
+        "OCEAN3": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "OVER_OCEAN": {
+      "sids": {
+        "CHATY5": {
+          "spawn_enabled": false
+        },
+        "GARDY4": {
+          "spawn_enabled": false
+        },
+        "TRTON3": {
+          "spawn_enabled": false
+        },
+        "WNNDY3": {
+          "spawn_enabled": false
+        },
+        "ORCKA5": {
+          "spawn_enabled": false
+        },
+        "LADYJ4": {
+          "spawn_enabled": false
+        }
+      },
+      "stars": {
+        "BIGBR3": {
+          "spawn_enabled": false
+        },
+        "BRUEN2": {
+          "spawn_enabled": false
+        },
+        "ZUUMA4": {
+          "spawn_enabled": false
+        },
+        "BASET5": {
+          "spawn_enabled": false
+        },
+        "MOOR4": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "EAST": {
+      "sids": {
+        "KYLOW1": {
+          "spawn_enabled": false
+        },
+        "STHBY1": {
+          "spawn_enabled": false
+        }
+      },
+      "stars": {
+        "MDNYT2": {
+          "spawn_enabled": false
+        },
+        "OCEAN3": {
+          "spawn_enabled": false
+        }
+      },
+      "init_climb": 3000
+    },
+    "NIGHT_INBOARD": {
+      "sids": {
+        "ORCKA5": {
+          "spawn_enabled": false
+        },
+        "LADYJ4": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "sids": {
+    "SXC8": {
+      "spawn_enabled": false
+    },
+    "PRCH3": {
+      "spawn_enabled": false
+    },
+    "SLI8": {
+      "spawn_enabled": false
+    },
+    "VTU8": {
+      "spawn_enabled": false
+    },
+    "GMN7": {
+      "spawn_enabled": false
+    }
+  },
+  "stars": {
+    "KIMMO3": {
+      "spawn_enabled": false
+    },
+    "LEENA8": {
+      "spawn_enabled": false
+    },
+    "VISTA3": {
+      "spawn_enabled": false
+    }
+  },
+  "defaults": {
+    "init_climb": 5000,
+    "spawn_enabled": true
+  },
+  "runways": {
+    "06L": {
+      "init_climb": 3000
+    },
+    "06R": {
+      "init_climb": 3000
+    },
+    "07L": {
+      "init_climb": 3000
+    },
+    "07R": {
+      "init_climb": 3000
+    }
+  }
+}

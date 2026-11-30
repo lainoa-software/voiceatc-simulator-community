@@ -1,0 +1,20 @@
+{
+  "schema": 3,
+  "airport": "KJFK",
+  "airac_min": 2607,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "sids": ["SKORR6"],
+      "configs": ["SOUTH_ARR", "SOUTH_DEP", "NORTH"],
+      "spawn": false
+    },
+    {
+      "stars": ["PAWLN1"],
+      "spawn": false
+    }
+  ]
+}

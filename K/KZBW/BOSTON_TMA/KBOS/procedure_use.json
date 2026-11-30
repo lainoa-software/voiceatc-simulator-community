@@ -8,21 +8,12 @@
       "spawn": true
     },
     {
-      "sids": [
-        "WYLYY5"
-      ],
-      "configs": [
-        "SOUTHWEST",
-        "NORTHEAST",
-        "NOISE_ABATE",
-        "OVERNIGHT"
-      ],
+      "sids": ["WYLYY5"],
+      "configs": ["SOUTHWEST", "NORTHEAST", "NOISE_ABATE", "OVERNIGHT"],
       "spawn": false
     },
     {
-      "stars": [
-        "WOONS2"
-      ],
+      "stars": ["WOONS2"],
       "spawn": false
     }
   ],
@@ -37,22 +28,12 @@
           "spawn": true
         },
         {
-          "sids": [
-            "WYLYY5"
-          ],
-          "configs": [
-            "SOUTHWEST",
-            "NORTHEAST",
-            "NOISE_ABATE",
-            "OVERNIGHT"
-          ],
+          "sids": ["WYLYY5"],
+          "configs": ["SOUTHWEST", "NORTHEAST", "NOISE_ABATE", "OVERNIGHT"],
           "spawn": false
         },
         {
-          "stars": [
-            "ORW7",
-            "WOONS2"
-          ],
+          "stars": ["ORW7", "WOONS2"],
           "spawn": false
         }
       ]

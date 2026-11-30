@@ -1,0 +1,189 @@
+{
+  "airport": "EDDM",
+  "airac_min": 2503,
+  "sids": {
+    "MIQ8E": {
+      "spawn_enabled": false
+    },
+    "MIQ8S": {
+      "spawn_enabled": false
+    },
+    "MIQ9N": {
+      "spawn_enabled": false
+    },
+    "MIQ9Q": {
+      "spawn_enabled": false
+    },
+    "BIBA3W": {
+      "spawn_enabled": false
+    },
+    "KIRD3W": {
+      "spawn_enabled": false
+    },
+    "ROTA3W": {
+      "spawn_enabled": false
+    },
+    "TULS4W": {
+      "spawn_enabled": false
+    },
+    "TURB7W": {
+      "spawn_enabled": false
+    },
+    "VAVO3W": {
+      "spawn_enabled": false
+    }
+  },
+  "configs": {
+    "26": {
+      "stars": {
+        "BAGS1C": {
+          "spawn_enabled": false
+        },
+        "BETO1A": {
+          "spawn_enabled": false
+        },
+        "LAND2A": {
+          "spawn_enabled": false
+        },
+        "LULA2C": {
+          "spawn_enabled": false
+        },
+        "NAPS4A": {
+          "spawn_enabled": false
+        },
+        "NIRG2C": {
+          "spawn_enabled": false
+        },
+        "RAST1C": {
+          "spawn_enabled": false
+        },
+        "ROKI1A": {
+          "spawn_enabled": false
+        },
+        "VATE1C": {
+          "spawn_enabled": false
+        },
+        "VESU2C": {
+          "spawn_enabled": false
+        }
+      },
+      "sids": {
+        "AKIN1E": {
+          "spawn_enabled": false
+        },
+        "AKIN1Q": {
+          "spawn_enabled": false
+        },
+        "ALG2E": {
+          "spawn_enabled": false
+        },
+        "ALG2Q": {
+          "spawn_enabled": false
+        },
+        "ANKE9E": {
+          "spawn_enabled": false
+        },
+        "ANKE9Q": {
+          "spawn_enabled": false
+        },
+        "BIBA2E": {
+          "spawn_enabled": false
+        },
+        "BIBA2Q": {
+          "spawn_enabled": false
+        },
+        "BIBA4N": {
+          "spawn_enabled": false
+        },
+        "EVIV4E": {
+          "spawn_enabled": false
+        },
+        "EVIV4Q": {
+          "spawn_enabled": false
+        },
+        "GIVM6E": {
+          "spawn_enabled": false
+        },
+        "GIVM6Q": {
+          "spawn_enabled": false
+        },
+        "INPU3E": {
+          "spawn_enabled": false
+        },
+        "INPU3Q": {
+          "spawn_enabled": false
+        },
+        "KIRD2E": {
+          "spawn_enabled": false
+        },
+        "KIRD2Q": {
+          "spawn_enabled": false
+        },
+        "MERS2P": {
+          "spawn_enabled": false
+        },
+        "MERS2T": {
+          "spawn_enabled": false
+        },
+        "MERS4E": {
+          "spawn_enabled": false
+        },
+        "MERS4Q": {
+          "spawn_enabled": false
+        },
+        "OBAX2P": {
+          "spawn_enabled": false
+        },
+        "OBAX2T": {
+          "spawn_enabled": false
+        },
+        "OLAS2E": {
+          "spawn_enabled": false
+        },
+        "OLAS2N": {
+          "spawn_enabled": false
+        },
+        "OLAS2Q": {
+          "spawn_enabled": false
+        },
+        "RIDA6N": {
+          "spawn_enabled": false
+        },
+        "RIDA7E": {
+          "spawn_enabled": false
+        },
+        "RIDA7Q": {
+          "spawn_enabled": false
+        },
+        "ROTA4E": {
+          "spawn_enabled": false
+        },
+        "ROTA4Q": {
+          "spawn_enabled": false
+        },
+        "TULS2Q": {
+          "spawn_enabled": false
+        },
+        "TULS3E": {
+          "spawn_enabled": false
+        },
+        "TURB6E": {
+          "spawn_enabled": false
+        },
+        "TURB7Q": {
+          "spawn_enabled": false
+        },
+        "VAVO3E": {
+          "spawn_enabled": false
+        },
+        "VAVO3Q": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 7000,
+    "spawn_enabled": true
+  }
+}

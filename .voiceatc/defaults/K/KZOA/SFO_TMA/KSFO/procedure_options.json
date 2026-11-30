@@ -1,0 +1,77 @@
+{
+  "airport": "KSFO",
+  "airac_min": 2503,
+  "configs": {
+    "WEST": {
+      "sids": {
+        "CIITY3": {
+          "spawn_enabled": false
+        },
+        "SAHEY4": {
+          "spawn_enabled": false
+        },
+        "NIITE4": {
+          "spawn_enabled": false
+        }
+      },
+      "stars": {
+        "ALWYS3": {
+          "spawn_enabled": false
+        },
+        "STLER4": {
+          "spawn_enabled": false
+        },
+        "WWAVS2": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "SOUTHEAST": {
+      "sids": {
+        "NIITE4": {
+          "spawn_enabled": false
+        }
+      },
+      "stars": {
+        "BDEGA4": {
+          "spawn_enabled": false
+        },
+        "DYAMD5": {
+          "spawn_enabled": false
+        },
+        "YOSEM3": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "sids": {
+    "GAPP7": {
+      "spawn_enabled": false
+    },
+    "MOLEN9": {
+      "spawn_enabled": false
+    },
+    "SFO5": {
+      "spawn_enabled": false
+    }
+  },
+  "stars": {
+    "BSR3": {
+      "spawn_enabled": false
+    },
+    "MOD9": {
+      "spawn_enabled": false
+    },
+    "PYE3": {
+      "spawn_enabled": false
+    },
+    "STINS4": {
+      "spawn_enabled": false
+    }
+  },
+  "defaults": {
+    "init_climb": 5000,
+    "spawn_enabled": true
+  }
+}

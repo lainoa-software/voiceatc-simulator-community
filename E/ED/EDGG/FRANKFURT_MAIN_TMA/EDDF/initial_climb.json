@@ -5,9 +5,7 @@
   "initial_climb_ft": 5000,
   "exceptions": [
     {
-      "runways": [
-        "18"
-      ],
+      "runways": ["18"],
       "initial_climb_ft": 4000
     },
     {

@@ -1,0 +1,84 @@
+{
+  "schema": 3,
+  "airport": "KSFO",
+  "airac_min": 2503,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "sids": ["CIITY3"],
+      "configs": ["WEST"],
+      "spawn": false
+    },
+    {
+      "sids": ["SAHEY4"],
+      "configs": ["WEST"],
+      "spawn": false
+    },
+    {
+      "sids": ["NIITE4"],
+      "configs": ["WEST", "SOUTHEAST"],
+      "spawn": false
+    },
+    {
+      "sids": ["GAPP7"],
+      "spawn": false
+    },
+    {
+      "sids": ["MOLEN9"],
+      "spawn": false
+    },
+    {
+      "sids": ["SFO5"],
+      "spawn": false
+    },
+    {
+      "stars": ["ALWYS3"],
+      "configs": ["WEST"],
+      "spawn": false
+    },
+    {
+      "stars": ["STLER4"],
+      "configs": ["WEST"],
+      "spawn": false
+    },
+    {
+      "stars": ["WWAVS2"],
+      "configs": ["WEST"],
+      "spawn": false
+    },
+    {
+      "stars": ["BDEGA4"],
+      "configs": ["SOUTHEAST"],
+      "spawn": false
+    },
+    {
+      "stars": ["DYAMD5"],
+      "configs": ["SOUTHEAST"],
+      "spawn": false
+    },
+    {
+      "stars": ["YOSEM3"],
+      "configs": ["SOUTHEAST"],
+      "spawn": false
+    },
+    {
+      "stars": ["BSR3"],
+      "spawn": false
+    },
+    {
+      "stars": ["MOD9"],
+      "spawn": false
+    },
+    {
+      "stars": ["PYE3"],
+      "spawn": false
+    },
+    {
+      "stars": ["STINS4"],
+      "spawn": false
+    }
+  ]
+}

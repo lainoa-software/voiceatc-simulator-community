@@ -5,9 +5,7 @@
   "initial_climb_ft": 10000,
   "exceptions": [
     {
-      "sids": [
-        "ATL2"
-      ],
+      "sids": ["ATL2"],
       "initial_climb_ft": 4000
     }
   ]

@@ -8,35 +8,18 @@
       "spawn": true
     },
     {
-      "sids": [
-        "ZELAN4"
-      ],
-      "configs": [
-        "EAST DUAL",
-        "EAST TRIPS"
-      ],
+      "sids": ["ZELAN4"],
+      "configs": ["EAST DUAL", "EAST TRIPS"],
       "spawn": false
     },
     {
-      "stars": [
-        "GNDLF3",
-        "SITTH3"
-      ],
-      "configs": [
-        "WEST DUAL",
-        "WEST TRIPS"
-      ],
+      "stars": ["GNDLF3", "SITTH3"],
+      "configs": ["WEST DUAL", "WEST TRIPS"],
       "spawn": false
     },
     {
-      "stars": [
-        "HOBTT3",
-        "JJEDI4"
-      ],
-      "configs": [
-        "EAST DUAL",
-        "EAST TRIPS"
-      ],
+      "stars": ["HOBTT3", "JJEDI4"],
+      "configs": ["EAST DUAL", "EAST TRIPS"],
       "spawn": false
     }
   ],
@@ -51,35 +34,18 @@
           "spawn": true
         },
         {
-          "sids": [
-            "ZELAN4"
-          ],
-          "configs": [
-            "EAST DUAL",
-            "EAST TRIPS"
-          ],
+          "sids": ["ZELAN4"],
+          "configs": ["EAST DUAL", "EAST TRIPS"],
           "spawn": false
         },
         {
-          "stars": [
-            "GNDLF2",
-            "SITTH2"
-          ],
-          "configs": [
-            "WEST DUAL",
-            "WEST TRIPS"
-          ],
+          "stars": ["GNDLF2", "SITTH2"],
+          "configs": ["WEST DUAL", "WEST TRIPS"],
           "spawn": false
         },
         {
-          "stars": [
-            "HOBTT2",
-            "JJEDI3"
-          ],
-          "configs": [
-            "EAST DUAL",
-            "EAST TRIPS"
-          ],
+          "stars": ["HOBTT2", "JJEDI3"],
+          "configs": ["EAST DUAL", "EAST TRIPS"],
           "spawn": false
         }
       ]

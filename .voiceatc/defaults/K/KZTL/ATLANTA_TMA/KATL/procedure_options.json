@@ -1,0 +1,65 @@
+{
+  "airport": "KATL",
+  "airac_min": 2610,
+  "configs": {
+    "EAST DUAL": {
+      "sids": {
+        "ZELAN4": {
+          "spawn_enabled": false
+        }
+      },
+      "stars": {
+        "HOBTT3": {
+          "spawn_enabled": false
+        },
+        "JJEDI4": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "EAST TRIPS": {
+      "sids": {
+        "ZELAN4": {
+          "spawn_enabled": false
+        }
+      },
+      "stars": {
+        "HOBTT3": {
+          "spawn_enabled": false
+        },
+        "JJEDI4": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "WEST DUAL": {
+      "stars": {
+        "GNDLF3": {
+          "spawn_enabled": false
+        },
+        "SITTH3": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "WEST TRIPS": {
+      "stars": {
+        "GNDLF3": {
+          "spawn_enabled": false
+        },
+        "SITTH3": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 10000,
+    "spawn_enabled": true
+  },
+  "sids": {
+    "ATL2": {
+      "init_climb": 4000
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "airport": "KDFW",
+  "airac_min": 2503,
+  "sids": {
+    "CYOTE4": {
+      "spawn_enabled": false
+    },
+    "JACKY1": {
+      "spawn_enabled": false
+    },
+    "KEENE6": {
+      "spawn_enabled": false
+    },
+    "TEX5": {
+      "spawn_enabled": false
+    },
+    "TGATE4": {
+      "spawn_enabled": false
+    },
+    "DALL4": {
+      "spawn_enabled": false
+    },
+    "GARL6": {
+      "spawn_enabled": false
+    },
+    "JPOOL8": {
+      "spawn_enabled": false
+    },
+    "KING5": {
+      "spawn_enabled": false
+    },
+    "WORTH1": {
+      "spawn_enabled": false
+    }
+  },
+  "configs": {
+    "SOUTH_EAST": {
+      "stars": {
+        "BRDJE5": {
+          "spawn_enabled": false
+        },
+        "CAINE2": {
+          "spawn_enabled": false
+        },
+        "FORNY3": {
+          "spawn_enabled": false
+        },
+        "WHINY4": {
+          "spawn_enabled": false
+        },
+        "SOCKK4": {
+          "spawn_enabled": false
+        },
+        "PAWLZ3": {
+          "spawn_enabled": false
+        },
+        "JOVEM6": {
+          "spawn_enabled": false
+        },
+        "GIBBI2": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "SOUTH_WEST": {
+      "stars": {
+        "BRDJE5": {
+          "spawn_enabled": false
+        },
+        "CAINE2": {
+          "spawn_enabled": false
+        },
+        "FORNY3": {
+          "spawn_enabled": false
+        },
+        "WHINY4": {
+          "spawn_enabled": false
+        },
+        "SOCKK4": {
+          "spawn_enabled": false
+        },
+        "PAWLZ3": {
+          "spawn_enabled": false
+        },
+        "JOVEM6": {
+          "spawn_enabled": false
+        },
+        "GIBBI2": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "NORTH_EAST": {
+      "stars": {
+        "SEEVR4": {
+          "spawn_enabled": false
+        },
+        "DAWGZ2": {
+          "spawn_enabled": false
+        },
+        "BEREE3": {
+          "spawn_enabled": false
+        },
+        "CABBY2": {
+          "spawn_enabled": false
+        },
+        "BOOVE7": {
+          "spawn_enabled": false
+        },
+        "TILLA3": {
+          "spawn_enabled": false
+        },
+        "VKTRY2": {
+          "spawn_enabled": false
+        },
+        "SHAAM2": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "NORTH_WEST": {
+      "stars": {
+        "SEEVR4": {
+          "spawn_enabled": false
+        },
+        "DAWGZ2": {
+          "spawn_enabled": false
+        },
+        "BEREE3": {
+          "spawn_enabled": false
+        },
+        "CABBY2": {
+          "spawn_enabled": false
+        },
+        "BOOVE7": {
+          "spawn_enabled": false
+        },
+        "TILLA3": {
+          "spawn_enabled": false
+        },
+        "VKTRY2": {
+          "spawn_enabled": false
+        },
+        "SHAAM2": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "stars": {
+    "CQY3": {
+      "spawn_enabled": false
+    },
+    "UKW8": {
+      "spawn_enabled": false
+    },
+    "WILBR1": {
+      "spawn_enabled": false
+    },
+    "FINGR1": {
+      "spawn_enabled": false
+    },
+    "YEAGR4": {
+      "spawn_enabled": false
+    }
+  },
+  "defaults": {
+    "init_climb": 10000,
+    "spawn_enabled": true
+  }
+}

@@ -25,9 +25,7 @@
       "spawn": false
     },
     {
-      "configs": [
-        "ARR 18R 18C DEP 24 18L"
-      ],
+      "configs": ["ARR 18R 18C DEP 24 18L"],
       "sids": [
         "AND2SY",
         "ANDI2N",

@@ -5,9 +5,7 @@
   "initial_climb_ft": 5000,
   "exceptions": [
     {
-      "sids": [
-        "LOGAN4"
-      ],
+      "sids": ["LOGAN4"],
       "initial_climb_ft": 3000
     }
   ]

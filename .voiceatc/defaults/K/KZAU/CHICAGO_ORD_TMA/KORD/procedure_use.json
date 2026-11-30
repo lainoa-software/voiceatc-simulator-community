@@ -1,0 +1,20 @@
+{
+  "schema": 3,
+  "airport": "KORD",
+  "airac_min": 2610,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "stars": ["ESSPO5", "JVL1", "SHAIN2"],
+      "spawn": false
+    },
+    {
+      "stars": ["ERNNY8"],
+      "configs": ["WEST_FLOW_TRIPLE"],
+      "spawn": false
+    }
+  ]
+}

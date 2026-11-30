@@ -1,0 +1,289 @@
+{
+  "airport": "EHAM",
+  "airac_min": 2503,
+  "sids": {
+    "ANDI1Q": {
+      "spawn_enabled": false
+    },
+    "ANDI2S": {
+      "spawn_enabled": false
+    },
+    "ARNE1Q": {
+      "spawn_enabled": false
+    },
+    "ARNE3S": {
+      "spawn_enabled": false
+    },
+    "KUDA1Q": {
+      "spawn_enabled": false
+    },
+    "KUDA3S": {
+      "spawn_enabled": false
+    },
+    "LOPI1Q": {
+      "spawn_enabled": false
+    },
+    "LOPI3S": {
+      "spawn_enabled": false
+    },
+    "REND1Q": {
+      "spawn_enabled": false
+    },
+    "REND2S": {
+      "spawn_enabled": false
+    },
+    "SPY1J": {
+      "spawn_enabled": false
+    },
+    "SPY4K": {
+      "spawn_enabled": false
+    }
+  },
+  "configs": {
+    "ARR 18R 18C DEP 24 18L": {
+      "sids": {
+        "AND2SY": {
+          "spawn_enabled": false
+        },
+        "ANDI2N": {
+          "spawn_enabled": false
+        },
+        "ANDI2T": {
+          "spawn_enabled": false
+        },
+        "ANDI3F": {
+          "spawn_enabled": false
+        },
+        "ANDI3G": {
+          "spawn_enabled": false
+        },
+        "ANDI3R": {
+          "spawn_enabled": false
+        },
+        "ANDI3S": {
+          "spawn_enabled": false
+        },
+        "ARN3SY": {
+          "spawn_enabled": false
+        },
+        "ARNE2V": {
+          "spawn_enabled": false
+        },
+        "ARNE2Z": {
+          "spawn_enabled": false
+        },
+        "ARNE3F": {
+          "spawn_enabled": false
+        },
+        "ARNE3N": {
+          "spawn_enabled": false
+        },
+        "ARNE3P": {
+          "spawn_enabled": false
+        },
+        "ARNE3R": {
+          "spawn_enabled": false
+        },
+        "ARNE3T": {
+          "spawn_enabled": false
+        },
+        "ARNE4G": {
+          "spawn_enabled": false
+        },
+        "ARNE4S": {
+          "spawn_enabled": false
+        },
+        "BERG2F": {
+          "spawn_enabled": false
+        },
+        "BERG2G": {
+          "spawn_enabled": false
+        },
+        "BERG2P": {
+          "spawn_enabled": false
+        },
+        "BERG2Z": {
+          "spawn_enabled": false
+        },
+        "BERG3N": {
+          "spawn_enabled": false
+        },
+        "BERG3R": {
+          "spawn_enabled": false
+        },
+        "BERG4E": {
+          "spawn_enabled": false
+        },
+        "BERG5V": {
+          "spawn_enabled": false
+        },
+        "BETU6Y": {
+          "spawn_enabled": false
+        },
+        "DENA7X": {
+          "spawn_enabled": false
+        },
+        "EDUP3X": {
+          "spawn_enabled": false
+        },
+        "ELPA3X": {
+          "spawn_enabled": false
+        },
+        "IDRI2N": {
+          "spawn_enabled": false
+        },
+        "IVLU4W": {
+          "spawn_enabled": false
+        },
+        "KUD3SY": {
+          "spawn_enabled": false
+        },
+        "KUDA2F": {
+          "spawn_enabled": false
+        },
+        "KUDA2G": {
+          "spawn_enabled": false
+        },
+        "KUDA2N": {
+          "spawn_enabled": false
+        },
+        "KUDA2P": {
+          "spawn_enabled": false
+        },
+        "KUDA2R": {
+          "spawn_enabled": false
+        },
+        "KUDA2T": {
+          "spawn_enabled": false
+        },
+        "KUDA2V": {
+          "spawn_enabled": false
+        },
+        "KUDA2Z": {
+          "spawn_enabled": false
+        },
+        "KUDA4S": {
+          "spawn_enabled": false
+        },
+        "LARA2X": {
+          "spawn_enabled": false
+        },
+        "LOP3SY": {
+          "spawn_enabled": false
+        },
+        "LOPI2F": {
+          "spawn_enabled": false
+        },
+        "LOPI2G": {
+          "spawn_enabled": false
+        },
+        "LOPI2N": {
+          "spawn_enabled": false
+        },
+        "LOPI2P": {
+          "spawn_enabled": false
+        },
+        "LOPI2R": {
+          "spawn_enabled": false
+        },
+        "LOPI2Z": {
+          "spawn_enabled": false
+        },
+        "LOPI4S": {
+          "spawn_enabled": false
+        },
+        "LOPI4V": {
+          "spawn_enabled": false
+        },
+        "NOPS3W": {
+          "spawn_enabled": false
+        },
+        "NYKE5W": {
+          "spawn_enabled": false
+        },
+        "OGIN4W": {
+          "spawn_enabled": false
+        },
+        "REN2SY": {
+          "spawn_enabled": false
+        },
+        "REND2F": {
+          "spawn_enabled": false
+        },
+        "REND2G": {
+          "spawn_enabled": false
+        },
+        "REND2N": {
+          "spawn_enabled": false
+        },
+        "REND2P": {
+          "spawn_enabled": false
+        },
+        "REND2R": {
+          "spawn_enabled": false
+        },
+        "REND2T": {
+          "spawn_enabled": false
+        },
+        "REND2V": {
+          "spawn_enabled": false
+        },
+        "REND2Z": {
+          "spawn_enabled": false
+        },
+        "REND3S": {
+          "spawn_enabled": false
+        },
+        "RONS1Z": {
+          "spawn_enabled": false
+        },
+        "ROVE3X": {
+          "spawn_enabled": false
+        },
+        "SPY2P": {
+          "spawn_enabled": false
+        },
+        "SPY4V": {
+          "spawn_enabled": false
+        },
+        "TORG2X": {
+          "spawn_enabled": false
+        },
+        "VALK3G": {
+          "spawn_enabled": false
+        },
+        "VALK5E": {
+          "spawn_enabled": false
+        },
+        "VALK5M": {
+          "spawn_enabled": false
+        },
+        "VOLA2F": {
+          "spawn_enabled": false
+        },
+        "VOLA2P": {
+          "spawn_enabled": false
+        },
+        "VOLA2R": {
+          "spawn_enabled": false
+        },
+        "VOLA2Z": {
+          "spawn_enabled": false
+        },
+        "VOLA3V": {
+          "spawn_enabled": false
+        },
+        "WISP4X": {
+          "spawn_enabled": false
+        },
+        "WOOD3W": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 6000,
+    "spawn_enabled": true
+  }
+}

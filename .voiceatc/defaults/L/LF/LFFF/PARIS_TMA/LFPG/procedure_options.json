@@ -1,0 +1,1406 @@
+{
+  "airport": "LFPG",
+  "airac_min": 2503,
+  "sids": {
+    "AGOP6Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "AGOP7Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "DORD6Z": {
+      "spawn_enabled": false,
+      "init_climb": 3000
+    },
+    "DORD7Z": {
+      "spawn_enabled": false,
+      "init_climb": 3000
+    },
+    "ELCO6Z": {
+      "spawn_enabled": false
+    },
+    "ELCO7Z": {
+      "spawn_enabled": false
+    },
+    "ERIX6Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "ERIX7Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "LATR6Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "LATR7Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "LGL6Z": {
+      "spawn_enabled": false
+    },
+    "LGL7Z": {
+      "spawn_enabled": false
+    },
+    "MONO6Z": {
+      "spawn_enabled": false,
+      "init_climb": 3000
+    },
+    "MONO7Z": {
+      "spawn_enabled": false,
+      "init_climb": 3000
+    },
+    "OKAS6Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "OKAS7Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "OLZO6Z": {
+      "spawn_enabled": false,
+      "init_climb": 3000
+    },
+    "OLZO7Z": {
+      "spawn_enabled": false,
+      "init_climb": 3000
+    },
+    "PILU6Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "PILU7Z": {
+      "spawn_enabled": false,
+      "init_climb": 12000
+    },
+    "PO6B": {
+      "spawn_enabled": false,
+      "init_climb": 8000
+    },
+    "PO6E": {
+      "spawn_enabled": false,
+      "init_climb": 5000
+    },
+    "PO6H": {
+      "spawn_enabled": false,
+      "init_climb": 2000
+    },
+    "PO6L": {
+      "spawn_enabled": false,
+      "init_climb": 4000
+    },
+    "PO7B": {
+      "spawn_enabled": false,
+      "init_climb": 8000
+    },
+    "PO7E": {
+      "spawn_enabled": false,
+      "init_climb": 5000
+    },
+    "PO7H": {
+      "spawn_enabled": false,
+      "init_climb": 2000
+    },
+    "PO7L": {
+      "spawn_enabled": false,
+      "init_climb": 4000
+    },
+    "AGOP6A": {
+      "init_climb": 12000
+    },
+    "AGOP6B": {
+      "init_climb": 12000
+    },
+    "AGOP6D": {
+      "init_climb": 12000
+    },
+    "AGOP6E": {
+      "init_climb": 12000
+    },
+    "AGOP6G": {
+      "init_climb": 12000
+    },
+    "AGOP6H": {
+      "init_climb": 12000
+    },
+    "AGOP6K": {
+      "init_climb": 12000
+    },
+    "AGOP6L": {
+      "init_climb": 12000
+    },
+    "AGOP7A": {
+      "init_climb": 12000
+    },
+    "AGOP7B": {
+      "init_climb": 12000
+    },
+    "AGOP7D": {
+      "init_climb": 12000
+    },
+    "AGOP7E": {
+      "init_climb": 12000
+    },
+    "AGOP7G": {
+      "init_climb": 12000
+    },
+    "AGOP7H": {
+      "init_climb": 12000
+    },
+    "AGOP7K": {
+      "init_climb": 12000
+    },
+    "AGOP7L": {
+      "init_climb": 12000
+    },
+    "ERIX6A": {
+      "init_climb": 12000
+    },
+    "ERIX6B": {
+      "init_climb": 12000
+    },
+    "ERIX6D": {
+      "init_climb": 12000
+    },
+    "ERIX6E": {
+      "init_climb": 12000
+    },
+    "ERIX6G": {
+      "init_climb": 12000
+    },
+    "ERIX6H": {
+      "init_climb": 12000
+    },
+    "ERIX6K": {
+      "init_climb": 12000
+    },
+    "ERIX6L": {
+      "init_climb": 12000
+    },
+    "ERIX7A": {
+      "init_climb": 12000
+    },
+    "ERIX7B": {
+      "init_climb": 12000
+    },
+    "ERIX7D": {
+      "init_climb": 12000
+    },
+    "ERIX7E": {
+      "init_climb": 12000
+    },
+    "ERIX7G": {
+      "init_climb": 12000
+    },
+    "ERIX7H": {
+      "init_climb": 12000
+    },
+    "ERIX7K": {
+      "init_climb": 12000
+    },
+    "ERIX7L": {
+      "init_climb": 12000
+    },
+    "LATR6A": {
+      "init_climb": 12000
+    },
+    "LATR6B": {
+      "init_climb": 12000
+    },
+    "LATR6D": {
+      "init_climb": 12000
+    },
+    "LATR6E": {
+      "init_climb": 12000
+    },
+    "LATR6G": {
+      "init_climb": 12000
+    },
+    "LATR6H": {
+      "init_climb": 12000
+    },
+    "LATR6K": {
+      "init_climb": 12000
+    },
+    "LATR6L": {
+      "init_climb": 12000
+    },
+    "LATR7A": {
+      "init_climb": 12000
+    },
+    "LATR7B": {
+      "init_climb": 12000
+    },
+    "LATR7D": {
+      "init_climb": 12000
+    },
+    "LATR7E": {
+      "init_climb": 12000
+    },
+    "LATR7G": {
+      "init_climb": 12000
+    },
+    "LATR7H": {
+      "init_climb": 12000
+    },
+    "LATR7K": {
+      "init_climb": 12000
+    },
+    "LATR7L": {
+      "init_climb": 12000
+    },
+    "OKAS6A": {
+      "init_climb": 12000
+    },
+    "OKAS6B": {
+      "init_climb": 12000
+    },
+    "OKAS6D": {
+      "init_climb": 12000
+    },
+    "OKAS6E": {
+      "init_climb": 12000
+    },
+    "OKAS6G": {
+      "init_climb": 12000
+    },
+    "OKAS6H": {
+      "init_climb": 12000
+    },
+    "OKAS6K": {
+      "init_climb": 12000
+    },
+    "OKAS6L": {
+      "init_climb": 12000
+    },
+    "OKAS7A": {
+      "init_climb": 12000
+    },
+    "OKAS7B": {
+      "init_climb": 12000
+    },
+    "OKAS7D": {
+      "init_climb": 12000
+    },
+    "OKAS7E": {
+      "init_climb": 12000
+    },
+    "OKAS7G": {
+      "init_climb": 12000
+    },
+    "OKAS7H": {
+      "init_climb": 12000
+    },
+    "OKAS7K": {
+      "init_climb": 12000
+    },
+    "OKAS7L": {
+      "init_climb": 12000
+    },
+    "PILU6A": {
+      "init_climb": 12000
+    },
+    "PILU6B": {
+      "init_climb": 12000
+    },
+    "PILU6D": {
+      "init_climb": 12000
+    },
+    "PILU6E": {
+      "init_climb": 12000
+    },
+    "PILU6G": {
+      "init_climb": 12000
+    },
+    "PILU6H": {
+      "init_climb": 12000
+    },
+    "PILU6K": {
+      "init_climb": 12000
+    },
+    "PILU6L": {
+      "init_climb": 12000
+    },
+    "PILU7A": {
+      "init_climb": 12000
+    },
+    "PILU7B": {
+      "init_climb": 12000
+    },
+    "PILU7D": {
+      "init_climb": 12000
+    },
+    "PILU7E": {
+      "init_climb": 12000
+    },
+    "PILU7G": {
+      "init_climb": 12000
+    },
+    "PILU7H": {
+      "init_climb": 12000
+    },
+    "PILU7K": {
+      "init_climb": 12000
+    },
+    "PILU7L": {
+      "init_climb": 12000
+    },
+    "DORD6A": {
+      "init_climb": 3000
+    },
+    "DORD6B": {
+      "init_climb": 3000
+    },
+    "DORD6D": {
+      "init_climb": 3000
+    },
+    "DORD6E": {
+      "init_climb": 3000
+    },
+    "DORD6G": {
+      "init_climb": 3000
+    },
+    "DORD6H": {
+      "init_climb": 3000
+    },
+    "DORD6K": {
+      "init_climb": 3000
+    },
+    "DORD6L": {
+      "init_climb": 3000
+    },
+    "DORD7A": {
+      "init_climb": 3000
+    },
+    "DORD7B": {
+      "init_climb": 3000
+    },
+    "DORD7D": {
+      "init_climb": 3000
+    },
+    "DORD7E": {
+      "init_climb": 3000
+    },
+    "DORD7G": {
+      "init_climb": 3000
+    },
+    "DORD7H": {
+      "init_climb": 3000
+    },
+    "DORD7K": {
+      "init_climb": 3000
+    },
+    "DORD7L": {
+      "init_climb": 3000
+    },
+    "MONO6A": {
+      "init_climb": 3000
+    },
+    "MONO6B": {
+      "init_climb": 3000
+    },
+    "MONO6D": {
+      "init_climb": 3000
+    },
+    "MONO6E": {
+      "init_climb": 3000
+    },
+    "MONO6G": {
+      "init_climb": 3000
+    },
+    "MONO6H": {
+      "init_climb": 3000
+    },
+    "MONO6K": {
+      "init_climb": 3000
+    },
+    "MONO6L": {
+      "init_climb": 3000
+    },
+    "MONO7A": {
+      "init_climb": 3000
+    },
+    "MONO7B": {
+      "init_climb": 3000
+    },
+    "MONO7D": {
+      "init_climb": 3000
+    },
+    "MONO7E": {
+      "init_climb": 3000
+    },
+    "MONO7G": {
+      "init_climb": 3000
+    },
+    "MONO7H": {
+      "init_climb": 3000
+    },
+    "MONO7K": {
+      "init_climb": 3000
+    },
+    "MONO7L": {
+      "init_climb": 3000
+    },
+    "OLZO6A": {
+      "init_climb": 3000
+    },
+    "OLZO6B": {
+      "init_climb": 3000
+    },
+    "OLZO6D": {
+      "init_climb": 3000
+    },
+    "OLZO6E": {
+      "init_climb": 3000
+    },
+    "OLZO6G": {
+      "init_climb": 3000
+    },
+    "OLZO6H": {
+      "init_climb": 3000
+    },
+    "OLZO6K": {
+      "init_climb": 3000
+    },
+    "OLZO6L": {
+      "init_climb": 3000
+    },
+    "OLZO7A": {
+      "init_climb": 3000
+    },
+    "OLZO7B": {
+      "init_climb": 3000
+    },
+    "OLZO7D": {
+      "init_climb": 3000
+    },
+    "OLZO7E": {
+      "init_climb": 3000
+    },
+    "OLZO7G": {
+      "init_climb": 3000
+    },
+    "OLZO7H": {
+      "init_climb": 3000
+    },
+    "OLZO7K": {
+      "init_climb": 3000
+    },
+    "OLZO7L": {
+      "init_climb": 3000
+    }
+  },
+  "stars": {
+    "BIBA9X": {
+      "spawn_enabled": false
+    },
+    "DJL9X": {
+      "spawn_enabled": false
+    },
+    "ENOR9X": {
+      "spawn_enabled": false
+    },
+    "EPL9X": {
+      "spawn_enabled": false
+    },
+    "KEPE9X": {
+      "spawn_enabled": false
+    },
+    "KOVA9X": {
+      "spawn_enabled": false
+    },
+    "LUKI9X": {
+      "spawn_enabled": false
+    },
+    "MOPI9X": {
+      "spawn_enabled": false
+    },
+    "MOU9X": {
+      "spawn_enabled": false
+    },
+    "PIBA9X": {
+      "spawn_enabled": false
+    },
+    "RLP9X": {
+      "spawn_enabled": false
+    },
+    "ROMG9X": {
+      "spawn_enabled": false
+    },
+    "SABL9X": {
+      "spawn_enabled": false
+    },
+    "TINI9X": {
+      "spawn_enabled": false
+    },
+    "TRO9X": {
+      "spawn_enabled": false
+    },
+    "VEDU9X": {
+      "spawn_enabled": false
+    }
+  },
+  "configs": {
+    "WEST": {
+      "sids": {
+        "AGOP6A": {
+          "spawn_enabled": false
+        },
+        "AGOP6D": {
+          "spawn_enabled": false
+        },
+        "AGOP6E": {
+          "spawn_enabled": false
+        },
+        "AGOP6G": {
+          "spawn_enabled": false
+        },
+        "AGOP6H": {
+          "spawn_enabled": false
+        },
+        "AGOP6K": {
+          "spawn_enabled": false
+        },
+        "AGOP6L": {
+          "spawn_enabled": false
+        },
+        "AGOP7A": {
+          "spawn_enabled": false
+        },
+        "AGOP7D": {
+          "spawn_enabled": false
+        },
+        "AGOP7E": {
+          "spawn_enabled": false
+        },
+        "AGOP7G": {
+          "spawn_enabled": false
+        },
+        "AGOP7H": {
+          "spawn_enabled": false
+        },
+        "AGOP7K": {
+          "spawn_enabled": false
+        },
+        "AGOP7L": {
+          "spawn_enabled": false
+        },
+        "ATRE6B": {
+          "spawn_enabled": false
+        },
+        "ATRE6D": {
+          "spawn_enabled": false
+        },
+        "ATRE6E": {
+          "spawn_enabled": false
+        },
+        "ATRE6G": {
+          "spawn_enabled": false
+        },
+        "ATRE6H": {
+          "spawn_enabled": false
+        },
+        "ATRE6K": {
+          "spawn_enabled": false
+        },
+        "ATRE6L": {
+          "spawn_enabled": false
+        },
+        "ATRE7B": {
+          "spawn_enabled": false
+        },
+        "ATRE7D": {
+          "spawn_enabled": false
+        },
+        "ATRE7E": {
+          "spawn_enabled": false
+        },
+        "ATRE7G": {
+          "spawn_enabled": false
+        },
+        "ATRE7H": {
+          "spawn_enabled": false
+        },
+        "ATRE7K": {
+          "spawn_enabled": false
+        },
+        "ATRE7L": {
+          "spawn_enabled": false
+        },
+        "BAXI6A": {
+          "spawn_enabled": false
+        },
+        "BAXI6D": {
+          "spawn_enabled": false
+        },
+        "BAXI6E": {
+          "spawn_enabled": false
+        },
+        "BAXI6G": {
+          "spawn_enabled": false
+        },
+        "BAXI6H": {
+          "spawn_enabled": false
+        },
+        "BAXI6K": {
+          "spawn_enabled": false
+        },
+        "BAXI6L": {
+          "spawn_enabled": false
+        },
+        "BAXI7A": {
+          "spawn_enabled": false
+        },
+        "BAXI7D": {
+          "spawn_enabled": false
+        },
+        "BAXI7E": {
+          "spawn_enabled": false
+        },
+        "BAXI7G": {
+          "spawn_enabled": false
+        },
+        "BAXI7H": {
+          "spawn_enabled": false
+        },
+        "BAXI7K": {
+          "spawn_enabled": false
+        },
+        "BAXI7L": {
+          "spawn_enabled": false
+        },
+        "BUBL6A": {
+          "spawn_enabled": false
+        },
+        "BUBL6D": {
+          "spawn_enabled": false
+        },
+        "BUBL6E": {
+          "spawn_enabled": false
+        },
+        "BUBL6G": {
+          "spawn_enabled": false
+        },
+        "BUBL6H": {
+          "spawn_enabled": false
+        },
+        "BUBL6K": {
+          "spawn_enabled": false
+        },
+        "BUBL6L": {
+          "spawn_enabled": false
+        },
+        "BUBL7A": {
+          "spawn_enabled": false
+        },
+        "BUBL7D": {
+          "spawn_enabled": false
+        },
+        "BUBL7E": {
+          "spawn_enabled": false
+        },
+        "BUBL7G": {
+          "spawn_enabled": false
+        },
+        "BUBL7H": {
+          "spawn_enabled": false
+        },
+        "BUBL7K": {
+          "spawn_enabled": false
+        },
+        "BUBL7L": {
+          "spawn_enabled": false
+        },
+        "DIKO6B": {
+          "spawn_enabled": false
+        },
+        "DIKO6D": {
+          "spawn_enabled": false
+        },
+        "DIKO6E": {
+          "spawn_enabled": false
+        },
+        "DIKO6G": {
+          "spawn_enabled": false
+        },
+        "DIKO6H": {
+          "spawn_enabled": false
+        },
+        "DIKO6K": {
+          "spawn_enabled": false
+        },
+        "DIKO6L": {
+          "spawn_enabled": false
+        },
+        "DIKO7B": {
+          "spawn_enabled": false
+        },
+        "DIKO7D": {
+          "spawn_enabled": false
+        },
+        "DIKO7E": {
+          "spawn_enabled": false
+        },
+        "DIKO7G": {
+          "spawn_enabled": false
+        },
+        "DIKO7H": {
+          "spawn_enabled": false
+        },
+        "DIKO7K": {
+          "spawn_enabled": false
+        },
+        "DIKO7L": {
+          "spawn_enabled": false
+        },
+        "DORD6A": {
+          "spawn_enabled": false
+        },
+        "DORD6D": {
+          "spawn_enabled": false
+        },
+        "DORD6E": {
+          "spawn_enabled": false
+        },
+        "DORD6G": {
+          "spawn_enabled": false
+        },
+        "DORD6H": {
+          "spawn_enabled": false
+        },
+        "DORD6K": {
+          "spawn_enabled": false
+        },
+        "DORD6L": {
+          "spawn_enabled": false
+        },
+        "DORD7A": {
+          "spawn_enabled": false
+        },
+        "DORD7D": {
+          "spawn_enabled": false
+        },
+        "DORD7E": {
+          "spawn_enabled": false
+        },
+        "DORD7G": {
+          "spawn_enabled": false
+        },
+        "DORD7H": {
+          "spawn_enabled": false
+        },
+        "DORD7K": {
+          "spawn_enabled": false
+        },
+        "DORD7L": {
+          "spawn_enabled": false
+        },
+        "ELCO6B": {
+          "spawn_enabled": false
+        },
+        "ELCO6D": {
+          "spawn_enabled": false
+        },
+        "ELCO6E": {
+          "spawn_enabled": false
+        },
+        "ELCO6G": {
+          "spawn_enabled": false
+        },
+        "ELCO6H": {
+          "spawn_enabled": false
+        },
+        "ELCO6K": {
+          "spawn_enabled": false
+        },
+        "ELCO6L": {
+          "spawn_enabled": false
+        },
+        "ELCO7B": {
+          "spawn_enabled": false
+        },
+        "ELCO7D": {
+          "spawn_enabled": false
+        },
+        "ELCO7E": {
+          "spawn_enabled": false
+        },
+        "ELCO7G": {
+          "spawn_enabled": false
+        },
+        "ELCO7H": {
+          "spawn_enabled": false
+        },
+        "ELCO7K": {
+          "spawn_enabled": false
+        },
+        "ELCO7L": {
+          "spawn_enabled": false
+        },
+        "ERIX6A": {
+          "spawn_enabled": false
+        },
+        "ERIX6D": {
+          "spawn_enabled": false
+        },
+        "ERIX6E": {
+          "spawn_enabled": false
+        },
+        "ERIX6G": {
+          "spawn_enabled": false
+        },
+        "ERIX6H": {
+          "spawn_enabled": false
+        },
+        "ERIX6K": {
+          "spawn_enabled": false
+        },
+        "ERIX6L": {
+          "spawn_enabled": false
+        },
+        "ERIX7A": {
+          "spawn_enabled": false
+        },
+        "ERIX7D": {
+          "spawn_enabled": false
+        },
+        "ERIX7E": {
+          "spawn_enabled": false
+        },
+        "ERIX7G": {
+          "spawn_enabled": false
+        },
+        "ERIX7H": {
+          "spawn_enabled": false
+        },
+        "ERIX7K": {
+          "spawn_enabled": false
+        },
+        "ERIX7L": {
+          "spawn_enabled": false
+        },
+        "LANV6A": {
+          "spawn_enabled": false
+        },
+        "LANV6D": {
+          "spawn_enabled": false
+        },
+        "LANV6E": {
+          "spawn_enabled": false
+        },
+        "LANV6G": {
+          "spawn_enabled": false
+        },
+        "LANV6H": {
+          "spawn_enabled": false
+        },
+        "LANV6K": {
+          "spawn_enabled": false
+        },
+        "LANV6L": {
+          "spawn_enabled": false
+        },
+        "LANV7A": {
+          "spawn_enabled": false
+        },
+        "LANV7D": {
+          "spawn_enabled": false
+        },
+        "LANV7E": {
+          "spawn_enabled": false
+        },
+        "LANV7G": {
+          "spawn_enabled": false
+        },
+        "LANV7H": {
+          "spawn_enabled": false
+        },
+        "LANV7K": {
+          "spawn_enabled": false
+        },
+        "LANV7L": {
+          "spawn_enabled": false
+        },
+        "LATR6D": {
+          "spawn_enabled": false
+        },
+        "LATR6E": {
+          "spawn_enabled": false
+        },
+        "LATR6G": {
+          "spawn_enabled": false
+        },
+        "LATR6H": {
+          "spawn_enabled": false
+        },
+        "LATR6K": {
+          "spawn_enabled": false
+        },
+        "LATR6L": {
+          "spawn_enabled": false
+        },
+        "LATR7D": {
+          "spawn_enabled": false
+        },
+        "LATR7E": {
+          "spawn_enabled": false
+        },
+        "LATR7G": {
+          "spawn_enabled": false
+        },
+        "LATR7H": {
+          "spawn_enabled": false
+        },
+        "LATR7K": {
+          "spawn_enabled": false
+        },
+        "LATR7L": {
+          "spawn_enabled": false
+        },
+        "LGL6A": {
+          "spawn_enabled": false
+        },
+        "LGL6D": {
+          "spawn_enabled": false
+        },
+        "LGL6E": {
+          "spawn_enabled": false
+        },
+        "LGL6G": {
+          "spawn_enabled": false
+        },
+        "LGL6H": {
+          "spawn_enabled": false
+        },
+        "LGL6K": {
+          "spawn_enabled": false
+        },
+        "LGL6L": {
+          "spawn_enabled": false
+        },
+        "LGL7A": {
+          "spawn_enabled": false
+        },
+        "LGL7D": {
+          "spawn_enabled": false
+        },
+        "LGL7E": {
+          "spawn_enabled": false
+        },
+        "LGL7G": {
+          "spawn_enabled": false
+        },
+        "LGL7H": {
+          "spawn_enabled": false
+        },
+        "LGL7K": {
+          "spawn_enabled": false
+        },
+        "LGL7L": {
+          "spawn_enabled": false
+        },
+        "MONO6A": {
+          "spawn_enabled": false
+        },
+        "MONO6D": {
+          "spawn_enabled": false
+        },
+        "MONO6E": {
+          "spawn_enabled": false
+        },
+        "MONO6G": {
+          "spawn_enabled": false
+        },
+        "MONO6H": {
+          "spawn_enabled": false
+        },
+        "MONO6K": {
+          "spawn_enabled": false
+        },
+        "MONO6L": {
+          "spawn_enabled": false
+        },
+        "MONO7A": {
+          "spawn_enabled": false
+        },
+        "MONO7D": {
+          "spawn_enabled": false
+        },
+        "MONO7E": {
+          "spawn_enabled": false
+        },
+        "MONO7G": {
+          "spawn_enabled": false
+        },
+        "MONO7H": {
+          "spawn_enabled": false
+        },
+        "MONO7K": {
+          "spawn_enabled": false
+        },
+        "MONO7L": {
+          "spawn_enabled": false
+        },
+        "NURM6B": {
+          "spawn_enabled": false
+        },
+        "NURM6D": {
+          "spawn_enabled": false
+        },
+        "NURM6E": {
+          "spawn_enabled": false
+        },
+        "NURM6G": {
+          "spawn_enabled": false
+        },
+        "NURM6H": {
+          "spawn_enabled": false
+        },
+        "NURM6K": {
+          "spawn_enabled": false
+        },
+        "NURM6L": {
+          "spawn_enabled": false
+        },
+        "NURM7B": {
+          "spawn_enabled": false
+        },
+        "NURM7D": {
+          "spawn_enabled": false
+        },
+        "NURM7E": {
+          "spawn_enabled": false
+        },
+        "NURM7G": {
+          "spawn_enabled": false
+        },
+        "NURM7H": {
+          "spawn_enabled": false
+        },
+        "NURM7K": {
+          "spawn_enabled": false
+        },
+        "NURM7L": {
+          "spawn_enabled": false
+        },
+        "OKAS6A": {
+          "spawn_enabled": false
+        },
+        "OKAS6D": {
+          "spawn_enabled": false
+        },
+        "OKAS6E": {
+          "spawn_enabled": false
+        },
+        "OKAS6G": {
+          "spawn_enabled": false
+        },
+        "OKAS6H": {
+          "spawn_enabled": false
+        },
+        "OKAS6K": {
+          "spawn_enabled": false
+        },
+        "OKAS6L": {
+          "spawn_enabled": false
+        },
+        "OKAS7A": {
+          "spawn_enabled": false
+        },
+        "OKAS7D": {
+          "spawn_enabled": false
+        },
+        "OKAS7E": {
+          "spawn_enabled": false
+        },
+        "OKAS7G": {
+          "spawn_enabled": false
+        },
+        "OKAS7H": {
+          "spawn_enabled": false
+        },
+        "OKAS7K": {
+          "spawn_enabled": false
+        },
+        "OKAS7L": {
+          "spawn_enabled": false
+        },
+        "OLZO6A": {
+          "spawn_enabled": false
+        },
+        "OLZO6D": {
+          "spawn_enabled": false
+        },
+        "OLZO6E": {
+          "spawn_enabled": false
+        },
+        "OLZO6G": {
+          "spawn_enabled": false
+        },
+        "OLZO6H": {
+          "spawn_enabled": false
+        },
+        "OLZO6K": {
+          "spawn_enabled": false
+        },
+        "OLZO6L": {
+          "spawn_enabled": false
+        },
+        "OLZO7A": {
+          "spawn_enabled": false
+        },
+        "OLZO7D": {
+          "spawn_enabled": false
+        },
+        "OLZO7E": {
+          "spawn_enabled": false
+        },
+        "OLZO7G": {
+          "spawn_enabled": false
+        },
+        "OLZO7H": {
+          "spawn_enabled": false
+        },
+        "OLZO7K": {
+          "spawn_enabled": false
+        },
+        "OLZO7L": {
+          "spawn_enabled": false
+        },
+        "OPAL6B": {
+          "spawn_enabled": false
+        },
+        "OPAL6D": {
+          "spawn_enabled": false
+        },
+        "OPAL6E": {
+          "spawn_enabled": false
+        },
+        "OPAL6G": {
+          "spawn_enabled": false
+        },
+        "OPAL6H": {
+          "spawn_enabled": false
+        },
+        "OPAL6K": {
+          "spawn_enabled": false
+        },
+        "OPAL6L": {
+          "spawn_enabled": false
+        },
+        "OPAL7B": {
+          "spawn_enabled": false
+        },
+        "OPAL7D": {
+          "spawn_enabled": false
+        },
+        "OPAL7E": {
+          "spawn_enabled": false
+        },
+        "OPAL7G": {
+          "spawn_enabled": false
+        },
+        "OPAL7H": {
+          "spawn_enabled": false
+        },
+        "OPAL7K": {
+          "spawn_enabled": false
+        },
+        "OPAL7L": {
+          "spawn_enabled": false
+        },
+        "PILU6A": {
+          "spawn_enabled": false
+        },
+        "PILU6D": {
+          "spawn_enabled": false
+        },
+        "PILU6E": {
+          "spawn_enabled": false
+        },
+        "PILU6G": {
+          "spawn_enabled": false
+        },
+        "PILU6H": {
+          "spawn_enabled": false
+        },
+        "PILU6K": {
+          "spawn_enabled": false
+        },
+        "PILU6L": {
+          "spawn_enabled": false
+        },
+        "PILU7A": {
+          "spawn_enabled": false
+        },
+        "PILU7D": {
+          "spawn_enabled": false
+        },
+        "PILU7E": {
+          "spawn_enabled": false
+        },
+        "PILU7G": {
+          "spawn_enabled": false
+        },
+        "PILU7H": {
+          "spawn_enabled": false
+        },
+        "PILU7K": {
+          "spawn_enabled": false
+        },
+        "PILU7L": {
+          "spawn_enabled": false
+        },
+        "RANU6B": {
+          "spawn_enabled": false
+        },
+        "RANU6D": {
+          "spawn_enabled": false
+        },
+        "RANU6E": {
+          "spawn_enabled": false
+        },
+        "RANU6G": {
+          "spawn_enabled": false
+        },
+        "RANU6H": {
+          "spawn_enabled": false
+        },
+        "RANU6K": {
+          "spawn_enabled": false
+        },
+        "RANU6L": {
+          "spawn_enabled": false
+        },
+        "RANU7B": {
+          "spawn_enabled": false
+        },
+        "RANU7D": {
+          "spawn_enabled": false
+        },
+        "RANU7E": {
+          "spawn_enabled": false
+        },
+        "RANU7G": {
+          "spawn_enabled": false
+        },
+        "RANU7H": {
+          "spawn_enabled": false
+        },
+        "RANU7K": {
+          "spawn_enabled": false
+        },
+        "RANU7L": {
+          "spawn_enabled": false
+        }
+      },
+      "stars": {
+        "BIBA9D": {
+          "spawn_enabled": false
+        },
+        "BIBA9E": {
+          "spawn_enabled": false
+        },
+        "BIBA9V": {
+          "spawn_enabled": false
+        },
+        "DINA9E": {
+          "spawn_enabled": false
+        },
+        "DINA9H": {
+          "spawn_enabled": false
+        },
+        "DJL9E": {
+          "spawn_enabled": false
+        },
+        "DJL9H": {
+          "spawn_enabled": false
+        },
+        "ENOR9E": {
+          "spawn_enabled": false
+        },
+        "EPL9E": {
+          "spawn_enabled": false
+        },
+        "EPL9H": {
+          "spawn_enabled": false
+        },
+        "KEPE9E": {
+          "spawn_enabled": false
+        },
+        "KOVA9E": {
+          "spawn_enabled": false
+        },
+        "LUKI9D": {
+          "spawn_enabled": false
+        },
+        "LUKI9E": {
+          "spawn_enabled": false
+        },
+        "LUKI9V": {
+          "spawn_enabled": false
+        },
+        "MATI9E": {
+          "spawn_enabled": false
+        },
+        "MATI9H": {
+          "spawn_enabled": false
+        },
+        "MOPI9E": {
+          "spawn_enabled": false
+        },
+        "MOPI9H": {
+          "spawn_enabled": false
+        },
+        "MOU9E": {
+          "spawn_enabled": false
+        },
+        "MOU9H": {
+          "spawn_enabled": false
+        },
+        "PIBA9E": {
+          "spawn_enabled": false
+        },
+        "PIBA9H": {
+          "spawn_enabled": false
+        },
+        "RLP9E": {
+          "spawn_enabled": false
+        },
+        "RLP9H": {
+          "spawn_enabled": false
+        },
+        "ROMG9E": {
+          "spawn_enabled": false
+        },
+        "SABL9E": {
+          "spawn_enabled": false
+        },
+        "TINI9E": {
+          "spawn_enabled": false
+        },
+        "TRO9E": {
+          "spawn_enabled": false
+        },
+        "TRO9H": {
+          "spawn_enabled": false
+        },
+        "VEDU9E": {
+          "spawn_enabled": false
+        },
+        "VEDU9H": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 10000,
+    "spawn_enabled": true
+  }
+}

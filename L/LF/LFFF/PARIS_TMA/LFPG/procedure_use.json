@@ -62,9 +62,7 @@
       "spawn": false
     },
     {
-      "configs": [
-        "WEST"
-      ],
+      "configs": ["WEST"],
       "sids": [
         "AGOP6A",
         "AGOP6D",
@@ -320,9 +318,7 @@
       "spawn": false
     },
     {
-      "configs": [
-        "WEST"
-      ],
+      "configs": ["WEST"],
       "stars": [
         "BIBA9D",
         "BIBA9E",
