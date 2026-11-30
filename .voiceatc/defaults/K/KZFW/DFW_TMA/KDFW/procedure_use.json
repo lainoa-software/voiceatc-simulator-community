@@ -8,143 +8,253 @@
       "spawn": true
     },
     {
-      "sids": ["CYOTE4"],
+      "sids": [
+        "CYOTE4"
+      ],
       "spawn": false
     },
     {
-      "sids": ["JACKY1"],
+      "sids": [
+        "JACKY1"
+      ],
       "spawn": false
     },
     {
-      "sids": ["KEENE6"],
+      "sids": [
+        "KEENE6"
+      ],
       "spawn": false
     },
     {
-      "sids": ["TEX5"],
+      "sids": [
+        "TEX5"
+      ],
       "spawn": false
     },
     {
-      "sids": ["TGATE4"],
+      "sids": [
+        "TGATE4"
+      ],
       "spawn": false
     },
     {
-      "sids": ["DALL4"],
+      "sids": [
+        "DALL4"
+      ],
       "spawn": false
     },
     {
-      "sids": ["GARL6"],
+      "sids": [
+        "GARL6"
+      ],
       "spawn": false
     },
     {
-      "sids": ["JPOOL8"],
+      "sids": [
+        "JPOOL8"
+      ],
       "spawn": false
     },
     {
-      "sids": ["KING5"],
+      "sids": [
+        "KING5"
+      ],
       "spawn": false
     },
     {
-      "sids": ["WORTH1"],
+      "sids": [
+        "WORTH1"
+      ],
       "spawn": false
     },
     {
-      "stars": ["BRDJE5"],
-      "configs": ["SOUTH_EAST", "SOUTH_WEST"],
+      "stars": [
+        "BRDJE5"
+      ],
+      "configs": [
+        "SOUTH_EAST",
+        "SOUTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["CAINE2"],
-      "configs": ["SOUTH_EAST", "SOUTH_WEST"],
+      "stars": [
+        "CAINE2"
+      ],
+      "configs": [
+        "SOUTH_EAST",
+        "SOUTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["FORNY3"],
-      "configs": ["SOUTH_EAST", "SOUTH_WEST"],
+      "stars": [
+        "FORNY3"
+      ],
+      "configs": [
+        "SOUTH_EAST",
+        "SOUTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["WHINY4"],
-      "configs": ["SOUTH_EAST", "SOUTH_WEST"],
+      "stars": [
+        "WHINY4"
+      ],
+      "configs": [
+        "SOUTH_EAST",
+        "SOUTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["SOCKK4"],
-      "configs": ["SOUTH_EAST", "SOUTH_WEST"],
+      "stars": [
+        "SOCKK4"
+      ],
+      "configs": [
+        "SOUTH_EAST",
+        "SOUTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["PAWLZ3"],
-      "configs": ["SOUTH_EAST", "SOUTH_WEST"],
+      "stars": [
+        "PAWLZ3"
+      ],
+      "configs": [
+        "SOUTH_EAST",
+        "SOUTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["JOVEM6"],
-      "configs": ["SOUTH_EAST", "SOUTH_WEST"],
+      "stars": [
+        "JOVEM6"
+      ],
+      "configs": [
+        "SOUTH_EAST",
+        "SOUTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["GIBBI2"],
-      "configs": ["SOUTH_EAST", "SOUTH_WEST"],
+      "stars": [
+        "GIBBI2"
+      ],
+      "configs": [
+        "SOUTH_EAST",
+        "SOUTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["SEEVR4"],
-      "configs": ["NORTH_EAST", "NORTH_WEST"],
+      "stars": [
+        "SEEVR4"
+      ],
+      "configs": [
+        "NORTH_EAST",
+        "NORTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["DAWGZ2"],
-      "configs": ["NORTH_EAST", "NORTH_WEST"],
+      "stars": [
+        "DAWGZ2"
+      ],
+      "configs": [
+        "NORTH_EAST",
+        "NORTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["BEREE3"],
-      "configs": ["NORTH_EAST", "NORTH_WEST"],
+      "stars": [
+        "BEREE3"
+      ],
+      "configs": [
+        "NORTH_EAST",
+        "NORTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["CABBY2"],
-      "configs": ["NORTH_EAST", "NORTH_WEST"],
+      "stars": [
+        "CABBY2"
+      ],
+      "configs": [
+        "NORTH_EAST",
+        "NORTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["BOOVE7"],
-      "configs": ["NORTH_EAST", "NORTH_WEST"],
+      "stars": [
+        "BOOVE7"
+      ],
+      "configs": [
+        "NORTH_EAST",
+        "NORTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["TILLA3"],
-      "configs": ["NORTH_EAST", "NORTH_WEST"],
+      "stars": [
+        "TILLA3"
+      ],
+      "configs": [
+        "NORTH_EAST",
+        "NORTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["VKTRY2"],
-      "configs": ["NORTH_EAST", "NORTH_WEST"],
+      "stars": [
+        "VKTRY2"
+      ],
+      "configs": [
+        "NORTH_EAST",
+        "NORTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["SHAAM2"],
-      "configs": ["NORTH_EAST", "NORTH_WEST"],
+      "stars": [
+        "SHAAM2"
+      ],
+      "configs": [
+        "NORTH_EAST",
+        "NORTH_WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["CQY3"],
+      "stars": [
+        "CQY3"
+      ],
       "spawn": false
     },
     {
-      "stars": ["UKW8"],
+      "stars": [
+        "UKW8"
+      ],
       "spawn": false
     },
     {
-      "stars": ["WILBR1"],
+      "stars": [
+        "WILBR1"
+      ],
       "spawn": false
     },
     {
-      "stars": ["FINGR1"],
+      "stars": [
+        "FINGR1"
+      ],
       "spawn": false
     },
     {
-      "stars": ["YEAGR4"],
+      "stars": [
+        "YEAGR4"
+      ],
       "spawn": false
     }
   ]
