@@ -5,33 +5,33 @@
       "3D": {
         "positions": {
           "LECPAPR": ["LECPAPR"],
-          "LECPMXX": ["LECPMXX"],
           "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECMGTM": ["LECPGTM"],
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },
       "4F": {
         "positions": {
+          "LECPGTX": ["LECPGTX"],
           "LECPAPR": ["LECPAPR"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"],
-          "LECPGTX": ["LECPGXX", "LECPTXX"]
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },
       "7G": {
         "positions": {
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX"],
+          "LECPMXX": ["LECPMXX"],
           "LECPAPP": ["LECPAPP"],
           "LECPF1X": ["LECPF1X"],
           "LECPF2X": ["LECPF2X"],
+          "LECPTXX": ["LECPTXX"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },
@@ -42,9 +42,7 @@
           "LECPL1W": ["LECPL1W"],
           "LECPL2W": ["LECPL2W"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
         },
         "airports": ["LEPA"],
         "valid_for_runways": {
@@ -58,9 +56,7 @@
           "LECPL1E": ["LECPL1E"],
           "LECPL2E": ["LECPL2E"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
         },
         "airports": ["LEPA"],
         "valid_for_runways": {
@@ -69,9 +65,16 @@
       },
       "1A": {
         "positions": {
-          "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
+          "LECPALP": ["LECPALP"]
         },
         "airports": ["LEPA"]
+      },
+      "2A": {
+        "positions": {
+          "LECPAPR": ["LECPAPR"],
+          "LECPRUT": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
       }
     },
     "LEMHTWR": {
@@ -91,7 +94,7 @@
     "LEPATWR": {
       "1": {
         "positions": {
-          "LEPATWR": ["LEPATZ"]
+          "LEPATWR": ["LEPACTR"]
         }
       }
     }
