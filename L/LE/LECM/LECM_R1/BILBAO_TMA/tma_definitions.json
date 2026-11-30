@@ -3,15 +3,82 @@
   "units": [
     {
       "id": "LEBBAPP",
-      "call_sign": "Bilbao approach",
+      "call_sign": "Bilbao Approach",
       "services": ["approach_radar"]
+    },
+    {
+      "id": "LEBBTWR",
+      "call_sign": "Bilbao Tower",
+      "services": ["tower"],
+      "airport": "LEBB"
+    },
+    {
+      "id": "LEXJTWR",
+      "call_sign": "Santander Tower",
+      "services": ["tower", "approach_conventional"],
+      "airport": "LEXJ"
+    },
+    {
+      "id": "LEVTTWR",
+      "call_sign": "Vitoria Tower",
+      "services": ["tower", "approach_conventional"],
+      "airport": "LEVT"
+    },
+    {
+      "id": "LESOTWR",
+      "call_sign": "San Sebastian Tower",
+      "services": ["tower", "approach_conventional"],
+      "airport": "LESO"
+    },
+    {
+      "id": "LERJTWR",
+      "call_sign": "Rioja Tower",
+      "services": ["tower", "approach_conventional"],
+      "airport": "LERJ"
+    },
+    {
+      "id": "LEPPTWR",
+      "call_sign": "Pamplona Tower",
+      "services": ["tower", "approach_conventional"],
+      "airport": "LEPP"
     }
   ],
   "positions": [
     {
-      "call_sign": "LEBBTMA",
+      "call_sign": "LEBBAPP",
       "unit": "LEBBAPP",
       "frequency": "127.450"
+    },
+    {
+      "call_sign": "LEBBTWR",
+      "unit": "LEBBTWR",
+      "frequency": "118.500",
+      "roles": ["tower"]
+    },
+    {
+      "call_sign": "LEXJTWR",
+      "unit": "LEXJTWR",
+      "frequency": "118.375"
+    },
+    {
+      "call_sign": "LEVTTWR",
+      "unit": "LEVTTWR",
+      "frequency": "118.450"
+    },
+    {
+      "call_sign": "LESOTWR",
+      "unit": "LESOTWR",
+      "frequency": "119.855"
+    },
+    {
+      "call_sign": "LERJTWR",
+      "unit": "LERJTWR",
+      "frequency": "118.580"
+    },
+    {
+      "call_sign": "LEPPTWR",
+      "unit": "LEPPTWR",
+      "frequency": "118.200"
     }
   ]
 }
