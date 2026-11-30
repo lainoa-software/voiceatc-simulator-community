@@ -173,11 +173,7 @@
           "KLGA_APP": [
             "KLGAAPP"
           ]
-        },
-        "airports": [
-          "KJFK",
-          "KFRG"
-        ]
+        }
       }
     },
     "KEWR_APP": {
@@ -186,11 +182,7 @@
           "KEWR_APP": [
             "KEWRAPP"
           ]
-        },
-        "airports": [
-          "KJFK",
-          "KFRG"
-        ]
+        }
       }
     },
     "KISP_APP": {
@@ -199,11 +191,7 @@
           "KISP_APP": [
             "KISPAPP"
           ]
-        },
-        "airports": [
-          "KJFK",
-          "KFRG"
-        ]
+        }
       }
     }
   }

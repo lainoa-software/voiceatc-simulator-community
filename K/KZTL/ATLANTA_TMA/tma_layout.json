@@ -65,11 +65,7 @@
           "KBHM_APP": [
             "KBHMAPP"
           ]
-        },
-        "airports": [
-          "KATL",
-          "KPDK"
-        ]
+        }
       }
     },
     "KCHA_APP": {
@@ -78,11 +74,7 @@
           "KCHA_APP": [
             "KCHAAPP"
           ]
-        },
-        "airports": [
-          "KATL",
-          "KPDK"
-        ]
+        }
       }
     },
     "KGSP_APP": {
@@ -91,11 +83,7 @@
           "KGSP_APP": [
             "KGSPAPP"
           ]
-        },
-        "airports": [
-          "KATL",
-          "KPDK"
-        ]
+        }
       }
     },
     "KAGS_APP": {
@@ -104,11 +92,7 @@
           "KAGS_APP": [
             "KAGSAPP"
           ]
-        },
-        "airports": [
-          "KATL",
-          "KPDK"
-        ]
+        }
       }
     },
     "KMGM_APP": {
@@ -117,11 +101,7 @@
           "KMGM_APP": [
             "KMGMAPP"
           ]
-        },
-        "airports": [
-          "KATL",
-          "KPDK"
-        ]
+        }
       }
     }
   }

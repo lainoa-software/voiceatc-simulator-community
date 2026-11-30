@@ -173,11 +173,7 @@
           "KBUR_APP": [
             "KBURAPP"
           ]
-        },
-        "airports": [
-          "KLAX",
-          "KLGB"
-        ]
+        }
       }
     },
     "KONT_APP": {
@@ -186,11 +182,7 @@
           "KONT_APP": [
             "KONTAPP"
           ]
-        },
-        "airports": [
-          "KLAX",
-          "KLGB"
-        ]
+        }
       }
     },
     "KSNA_APP": {
@@ -199,11 +191,7 @@
           "KSNA_APP": [
             "KSNAAPP"
           ]
-        },
-        "airports": [
-          "KLAX",
-          "KLGB"
-        ]
+        }
       }
     }
   }

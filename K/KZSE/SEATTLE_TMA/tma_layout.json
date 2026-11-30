@@ -185,11 +185,7 @@
           "KPDX_APP": [
             "KPDXAPP"
           ]
-        },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ]
+        }
       }
     },
     "KNUW_APP": {
@@ -198,11 +194,7 @@
           "KNUW_APP": [
             "KNUWAPP"
           ]
-        },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ]
+        }
       }
     },
     "KGEG_APP": {
@@ -211,11 +203,7 @@
           "KGEG_APP": [
             "KGEGAPP"
           ]
-        },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ]
+        }
       }
     }
   }
