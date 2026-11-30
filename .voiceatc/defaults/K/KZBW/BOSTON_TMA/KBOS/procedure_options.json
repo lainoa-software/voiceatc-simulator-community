@@ -1,0 +1,48 @@
+{
+  "airport": "KBOS",
+  "airac_min": 2610,
+  "configs": {
+    "SOUTHWEST": {
+      "sids": {
+        "WYLYY5": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "NORTHEAST": {
+      "sids": {
+        "WYLYY5": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "NOISE_ABATE": {
+      "sids": {
+        "WYLYY5": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "OVERNIGHT": {
+      "sids": {
+        "WYLYY5": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "stars": {
+    "WOONS2": {
+      "spawn_enabled": false
+    }
+  },
+  "defaults": {
+    "init_climb": 5000,
+    "spawn_enabled": true
+  },
+  "sids": {
+    "LOGAN4": {
+      "init_climb": 3000
+    }
+  }
+}

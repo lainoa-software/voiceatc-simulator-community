@@ -30,6 +30,11 @@
       "sha256": "dc6ae3cc98befe72611a0ba534dba65a1ca0270c7d336546aa4a40fc6fe9c7b1",
       "size_bytes": 429
     },
+    "EDDM": {
+      "repo_path": "E/ED/EDMM/EDDM_TMA/EDDM/procedure_use.json",
+      "sha256": "e2dd99367ab30354e54a43044f0853e8b55f989dbcc9f7d04cf5870411647b40",
+      "size_bytes": 1374
+    },
     "EDDN": {
       "repo_path": "E/ED/EDMM/EDDN_TMA/EDDN/procedure_use.json",
       "sha256": "114cc94e1913ab67f2b576815fffbc37f2c63abbdcbafed422f81fc6a0d7b2ba",
@@ -95,6 +100,16 @@
       "sha256": "dbc4d990543f01adae2a25cbcd98ef339e27f365a872dde52ff200445f31f170",
       "size_bytes": 247
     },
+    "EGLL": {
+      "repo_path": "E/EG/EGTT/LONDON_TMA/EGLL/procedure_use.json",
+      "sha256": "50a6278460525efee1b01b4706aee7d37267974f2a893f402bea82af9f88e98f",
+      "size_bytes": 1123
+    },
+    "EHAM": {
+      "repo_path": "E/EH/EHAA/AMSTERDAM_TMA/EHAM/procedure_use.json",
+      "sha256": "18cb68ec51c2586b84d4a30490a63d3acc4e7b190f70987794bf927c67824f57",
+      "size_bytes": 1924
+    },
     "ENGM": {
       "repo_path": "E/EN/ENOR/ENOS/OSLO_TMA/ENGM/procedure_use.json",
       "sha256": "ee8e142b99332fde022fee944e2fa81a2ea3f823cc527156dbfa72f5f6262983",
@@ -110,6 +125,41 @@
       "sha256": "ab4e570c3472ddb9d0d98e9912aceeba113bdf0ecaae4eb5a777c57197ec5aaa",
       "size_bytes": 129
     },
+    "KATL": {
+      "repo_path": ".voiceatc/defaults/K/KZTL/ATLANTA_TMA/KATL/procedure_use.json",
+      "sha256": "2eda28a6f7ec653f7de107b0907cab491bb10f97c50245c39784a426bfceb76c",
+      "size_bytes": 605
+    },
+    "KBOS": {
+      "repo_path": ".voiceatc/defaults/K/KZBW/BOSTON_TMA/KBOS/procedure_use.json",
+      "sha256": "39ce7a5c5c7eb72be3d292379c4c4bb8e70113d72f6116cf776e9f0c6a6eef62",
+      "size_bytes": 395
+    },
+    "KDCA": {
+      "repo_path": ".voiceatc/defaults/K/KZDC/WASHINGTON_DCA_TMA/KDCA/procedure_use.json",
+      "sha256": "c79c4c74020d303c4c0ba4f219512b45756e868e732fe1bfec4153c88f4e75c3",
+      "size_bytes": 242
+    },
+    "KDEN": {
+      "repo_path": ".voiceatc/defaults/K/KZDV/DENVER_TMA/KDEN/procedure_use.json",
+      "sha256": "a81955cb12e8ae7cbdaca5e7c885a47ab59bd5b0e5a7dbe6df2e6c744d2293bf",
+      "size_bytes": 972
+    },
+    "KDFW": {
+      "repo_path": ".voiceatc/defaults/K/KZFW/DFW_TMA/KDFW/procedure_use.json",
+      "sha256": "ce40eac86080a35cb8db61cbb79d45c2454ff2f4261c4c10a7394d03922c5354",
+      "size_bytes": 3633
+    },
+    "KJFK": {
+      "repo_path": ".voiceatc/defaults/K/KZNY/JFK_TMA/KJFK/procedure_use.json",
+      "sha256": "71d8744c8e1f3a0523621677e1cd29af39146d36276fdf92a67a831f222c8038",
+      "size_bytes": 368
+    },
+    "KLAX": {
+      "repo_path": ".voiceatc/defaults/K/KZLA/LAX_TMA/KLAX/procedure_use.json",
+      "sha256": "0b2df6dae0556f921897b483875440223ab2dca5f526e4e83c3e8b65f797d634",
+      "size_bytes": 2846
+    },
     "KMDW": {
       "repo_path": "K/KZAU/CHICAGO_MDW_TMA/KMDW/procedure_use.json",
       "sha256": "7c517ad3ef0c368794b4979be3cfa31133765a0f2b6cfdbef37a979d6437ba14",
@@ -119,6 +169,21 @@
       "repo_path": "K/KZAU/MILWAUKEE_TMA/KMKE/procedure_use.json",
       "sha256": "62474fd3c9cd8491816376cb80a3864967be09ac769b3cb63ad8746acf31484a",
       "size_bytes": 129
+    },
+    "KORD": {
+      "repo_path": ".voiceatc/defaults/K/KZAU/CHICAGO_ORD_TMA/KORD/procedure_use.json",
+      "sha256": "1d5a8eaeccab8132f5df76a799cc42320d4925b38d967608536fb9b2c12966ce",
+      "size_bytes": 372
+    },
+    "KSEA": {
+      "repo_path": ".voiceatc/defaults/K/KZSE/SEATTLE_TMA/KSEA/procedure_use.json",
+      "sha256": "80330ce0f0e7097c097eb5ee94b9a31605d5c74388d1cdd673bfe1d576ea1bc0",
+      "size_bytes": 885
+    },
+    "KSFO": {
+      "repo_path": ".voiceatc/defaults/K/KZOA/SFO_TMA/KSFO/procedure_use.json",
+      "sha256": "95f0c9b4ab1eaa694b086c316419c508030ad6b22b5a53caf212d3109c7b3707",
+      "size_bytes": 1769
     },
     "LEBL": {
       "repo_path": "L/LE/LECB/LECB_W/BARCELONA_TMA/LEBL/procedure_use.json",
@@ -135,10 +200,25 @@
       "sha256": "043513d276aae8a7ce301ca090e92741390115ce674b1a6f1c7f2ef27d85d335",
       "size_bytes": 1955
     },
+    "LFPG": {
+      "repo_path": "L/LF/LFFF/PARIS_TMA/LFPG/procedure_use.json",
+      "sha256": "078a3334f00330630b1e27155c472e4ce8842bd61e1bd5017d794b766201e1cb",
+      "size_bytes": 6238
+    },
+    "LIRF": {
+      "repo_path": ".voiceatc/defaults/L/LI/LIRR/ROME_TMA/LIRF/procedure_use.json",
+      "sha256": "a9443d1d1615f09ad19266b9c58cbfa1aeb4a13d2c038fa0be8520ad69bcbd6a",
+      "size_bytes": 1826
+    },
     "LOWW": {
       "repo_path": ".voiceatc/defaults/L/LO/LOVV/VIENNA_TMA/LOWW/procedure_use.json",
       "sha256": "89fd8a0122bc16c2c8e1d98ca7a70646c09f987026aeda1ef83bc8fe3ef2e5e3",
       "size_bytes": 8063
+    },
+    "LSZH": {
+      "repo_path": ".voiceatc/defaults/L/LS/LSAS/ZURICH_TMA/LSZH/procedure_use.json",
+      "sha256": "1503ffe933a0ea6c7411a697356dae222c82821ddab3bffb1b23cc9588bf3d11",
+      "size_bytes": 1155
     },
     "LTFM": {
       "repo_path": "L/LT/LTBB/ISTANBUL_TMA/LTFM/procedure_use.json",

@@ -6,17 +6,11 @@
       "call_sign": "Madrid Control",
       "services": ["center"],
       "unassigned_frequencies": [
-        "118.275",
-        "119.630",
         "119.925",
-        "124.875",
         "125.225",
-        "125.750",
         "125.775",
         "126.430",
         "126.550",
-        "126.675",
-        "127.230",
         "127.325",
         "127.550",
         "128.450",
@@ -24,26 +18,16 @@
         "129.455",
         "130.975",
         "131.025",
-        "132.055",
         "132.475",
-        "132.550",
         "132.600",
         "132.675",
-        "132.980",
-        "133.125",
-        "133.205",
         "133.350",
         "133.450",
-        "133.850",
-        "134.355",
         "134.800",
         "135.025",
         "135.175",
         "135.775",
-        "135.955",
-        "136.355",
-        "136.405",
-        "136.525"
+        "136.405"
       ]
     },
     {
@@ -69,9 +53,139 @@
       "frequency": "135.700"
     },
     {
+      "call_sign": "LECMDGI",
+      "unit": "LECM_R1_CTR",
+      "frequency": "134.355"
+    },
+    {
+      "call_sign": "LECMPAI",
+      "unit": "LECM_R1_CTR",
+      "frequency": "132.055"
+    },
+    {
+      "call_sign": "LECMSAB",
+      "unit": "LECM_R1_CTR",
+      "frequency": "135.955"
+    },
+    {
+      "call_sign": "LECMBLI",
+      "unit": "LECM_R1_CTR",
+      "frequency": "125.750"
+    },
+    {
+      "call_sign": "LECMSAI",
+      "unit": "LECM_R1_CTR",
+      "frequency": "135.955"
+    },
+    {
+      "call_sign": "LECMASI",
+      "unit": "LECM_R1_CTR",
+      "frequency": "126.675"
+    },
+    {
+      "call_sign": "LECMBLL",
+      "unit": "LECM_R1_CTR",
+      "frequency": "118.275"
+    },
+    {
+      "call_sign": "LECMBLU",
+      "unit": "LECM_R1_CTR",
+      "frequency": "125.750"
+    },
+    {
+      "call_sign": "LECMDGL",
+      "unit": "LECM_R1_CTR",
+      "frequency": "133.125"
+    },
+    {
+      "call_sign": "LECMDGU",
+      "unit": "LECM_R1_CTR",
+      "frequency": "134.355"
+    },
+    {
+      "call_sign": "LECMPAL",
+      "unit": "LECM_R1_CTR",
+      "frequency": "124.875"
+    },
+    {
+      "call_sign": "LECMPAU",
+      "unit": "LECM_R1_CTR",
+      "frequency": "132.055"
+    },
+    {
+      "call_sign": "LECMSAN",
+      "unit": "LECM_R1_CTR",
+      "frequency": "136.355"
+    },
+    {
       "call_sign": "LECMR2I",
       "unit": "LECM_R2_CTR",
       "frequency": "133.755"
+    },
+    {
+      "call_sign": "LECMTCI",
+      "unit": "LECM_R2_CTR",
+      "frequency": "133.755"
+    },
+    {
+      "call_sign": "LECMTZI",
+      "unit": "LECM_R2_CTR",
+      "frequency": "127.230"
+    },
+    {
+      "call_sign": "LECMZMI",
+      "unit": "LECM_R2_CTR",
+      "frequency": "132.550"
+    },
+    {
+      "call_sign": "LECMCJI",
+      "unit": "LECM_R2_CTR",
+      "frequency": "132.980"
+    },
+    {
+      "call_sign": "LECMTLI",
+      "unit": "LECM_R2_CTR",
+      "frequency": "133.755"
+    },
+    {
+      "call_sign": "LECMCJL",
+      "unit": "LECM_R2_CTR",
+      "frequency": "133.850"
+    },
+    {
+      "call_sign": "LECMCJU",
+      "unit": "LECM_R2_CTR",
+      "frequency": "132.980"
+    },
+    {
+      "call_sign": "LECMTER",
+      "unit": "LECM_R2_CTR",
+      "frequency": "119.630"
+    },
+    {
+      "call_sign": "LECMTLL",
+      "unit": "LECM_R2_CTR",
+      "frequency": "133.205"
+    },
+    {
+      "call_sign": "LECMTLU",
+      "unit": "LECM_R2_CTR",
+      "frequency": "133.755"
+    },
+    {
+      "call_sign": "LECMZGZ",
+      "unit": "LECM_R2_CTR",
+      "frequency": "127.230"
+    },
+    {
+      "call_sign": "LECMZML",
+      "unit": "LECM_R2_CTR",
+      "frequency": "136.525"
+    },
+    {
+      "call_sign": "LECMZUM",
+      "unit": "LECM_R2_CTR",
+      "frequency": "132.550"
     }
   ]
 }

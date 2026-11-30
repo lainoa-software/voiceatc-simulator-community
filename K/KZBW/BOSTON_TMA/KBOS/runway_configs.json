@@ -3,6 +3,24 @@
   "airport": "KBOS",
   "runway_configs": [
     {
+      "id": "SOUTHWEST",
+      "name": "SOUTHWEST FLOW",
+      "arr": "22L 27",
+      "dep": "22R"
+    },
+    {
+      "id": "NORTHEAST",
+      "name": "NORTHEAST FLOW",
+      "arr": "04L 04R",
+      "dep": "09 04R"
+    },
+    {
+      "id": "NORTHWEST",
+      "name": "NORTHWEST FLOW",
+      "arr": "27",
+      "dep": "27 33L"
+    },
+    {
       "id": "NOISE_ABATE",
       "name": "NOISE ABATEMENT PREF",
       "arr": "33L",

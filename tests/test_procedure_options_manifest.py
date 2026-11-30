@@ -137,6 +137,25 @@ class ProcedureOptionsManifestTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "configs.05.stars.DIXAT.A is a digit-free key"):
                 MODULE.build_manifest(root, published_at="2026-04-21T00:00:00Z")
 
+    def _write_use(self, root: Path, use: list) -> Path:
+        path = root / "K" / "KZNY" / "JFK_TMA" / "KJFK" / "procedure_use.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"schema": 3, "airport": "KJFK", "use": use}), encoding="utf-8")
+        return path
+
+    def test_a_use_row_naming_procedures_under_names_is_refused(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            path = self._write_use(Path(tmp_dir), [{"kind": "all", "spawn": True},
+                                                   {"kind": "stars", "names": ["PAWLN1"], "spawn": False}])
+            with self.assertRaisesRegex(ValueError, r"use\[1\] has unknown key\(s\) names"):
+                MODULE.validate_use_file(path, Path(tmp_dir))
+
+    def test_a_use_row_naming_procedures_in_its_bucket_is_accepted(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            path = self._write_use(Path(tmp_dir), [{"kind": "all", "spawn": True},
+                                                   {"stars": ["PAWLN1"], "configs": ["NORTH"], "spawn": False}])
+            self.assertEqual("KJFK", MODULE.validate_use_file(path, Path(tmp_dir))["airport"])
+
     def test_build_manifest_rejects_duplicate_airports(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)

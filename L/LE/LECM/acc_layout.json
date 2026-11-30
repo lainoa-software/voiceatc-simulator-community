@@ -2,16 +2,70 @@
   "schema": 3,
   "configurations": {
     "LECM_R1_CTR": {
-      "1": {
+      "1A": {
         "positions": {
           "LECMR1I": ["LECMR1I"]
+        }
+      },
+      "3A": {
+        "positions": {
+          "LECMDGI": ["LECMDGI"],
+          "LECMPAI": ["LECMPAI"],
+          "LECMSAB": ["LECMSAB"]
+        }
+      },
+      "4A": {
+        "positions": {
+          "LECMBLI": ["LECMBLI"],
+          "LECMDGI": ["LECMDGI"],
+          "LECMPAI": ["LECMPAI"],
+          "LECMSAI": ["LECMSAI"]
+        }
+      },
+      "8A": {
+        "positions": {
+          "LECMASI": ["LECMASI"],
+          "LECMBLL": ["LECMBLL"],
+          "LECMBLU": ["LECMBLU"],
+          "LECMDGL": ["LECMDGL"],
+          "LECMDGU": ["LECMDGU"],
+          "LECMPAL": ["LECMPAL"],
+          "LECMPAU": ["LECMPAU"],
+          "LECMSAN": ["LECMSAN"]
         }
       }
     },
     "LECM_R2_CTR": {
-      "1": {
+      "1A": {
         "positions": {
           "LECMR2I": ["LECMR2I"]
+        }
+      },
+      "3A": {
+        "positions": {
+          "LECMTCI": ["LECMTCI"],
+          "LECMTZI": ["LECMTZI"],
+          "LECMZMI": ["LECMZMI"]
+        }
+      },
+      "4A": {
+        "positions": {
+          "LECMCJI": ["LECMCJI"],
+          "LECMTLI": ["LECMTLI"],
+          "LECMTZI": ["LECMTZI"],
+          "LECMZMI": ["LECMZMI"]
+        }
+      },
+      "8A1": {
+        "positions": {
+          "LECMCJL": ["LECMCJL"],
+          "LECMCJU": ["LECMCJU"],
+          "LECMTER": ["LECMTER"],
+          "LECMTLL": ["LECMTLL"],
+          "LECMTLU": ["LECMTLU"],
+          "LECMZGZ": ["LECMZGZ"],
+          "LECMZML": ["LECMZML"],
+          "LECMZUM": ["LECMZUM"]
         }
       }
     }

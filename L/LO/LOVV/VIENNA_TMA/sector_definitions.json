@@ -21,8 +21,8 @@
   "volumes": [
     {
       "sector_ids": ["VIENNA_TMA_DAY_WEST"],
-      "lower_limit": 1000,
-      "higher_limit": 24500,
+      "lower_limit": 0,
+      "higher_limit": 5500,
       "polygon": [
         [48.8585672222, 14.9725363889],
         [48.8980222222, 15.1163611111],
@@ -74,8 +74,8 @@
     },
     {
       "sector_ids": ["VIENNA_TMA_DAY_WEST"],
-      "lower_limit": 1000,
-      "higher_limit": 24500,
+      "lower_limit": 0,
+      "higher_limit": 5500,
       "polygon": [
         [48.77295, 16.2936111111],
         [48.779475, 16.4803738889],
@@ -137,8 +137,8 @@
     },
     {
       "sector_ids": ["VIENNA_TMA_DAY_WEST"],
-      "lower_limit": 1000,
-      "higher_limit": 24500,
+      "lower_limit": 5500,
+      "higher_limit": 11500,
       "polygon": [
         [48.8585672222, 14.9725363889],
         [48.8980222222, 15.1163611111],
@@ -233,7 +233,7 @@
     },
     {
       "sector_ids": ["VIENNA_TMA_DAY_WEST"],
-      "lower_limit": 1000,
+      "lower_limit": 11500,
       "higher_limit": 24500,
       "polygon": [
         [48.8585672222, 14.9725363889],

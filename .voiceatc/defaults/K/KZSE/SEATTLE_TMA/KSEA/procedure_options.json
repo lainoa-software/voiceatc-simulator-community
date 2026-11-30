@@ -1,0 +1,61 @@
+{
+  "airport": "KSEA",
+  "airac_min": 2503,
+  "configs": {
+    "NORTH_DAY": {
+      "sids": {
+        "ELMAA5": {
+          "spawn_enabled": false
+        },
+        "JEFPO1": {
+          "spawn_enabled": false
+        },
+        "OZWLD2": {
+          "spawn_enabled": false
+        }
+      },
+      "init_climb": 9000
+    },
+    "NORTH_NIGHT": {
+      "sids": {
+        "ELMAA5": {
+          "spawn_enabled": false
+        },
+        "BANGR9": {
+          "spawn_enabled": false
+        }
+      },
+      "init_climb": 9000
+    },
+    "SOUTH_DAY": {
+      "sids": {
+        "ISBRG1": {
+          "spawn_enabled": false
+        },
+        "JEFPO1": {
+          "spawn_enabled": false
+        },
+        "OZWLD2": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "SOUTH_NIGHT": {
+      "sids": {
+        "ISBRG1": {
+          "spawn_enabled": false
+        },
+        "JEFPO1": {
+          "spawn_enabled": false
+        },
+        "OZWLD2": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 7000,
+    "spawn_enabled": true
+  }
+}

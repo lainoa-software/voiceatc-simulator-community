@@ -1,0 +1,28 @@
+{
+  "airport": "KORD",
+  "airac_min": 2610,
+  "stars": {
+    "ESSPO5": {
+      "spawn_enabled": false
+    },
+    "JVL1": {
+      "spawn_enabled": false
+    },
+    "SHAIN2": {
+      "spawn_enabled": false
+    }
+  },
+  "configs": {
+    "WEST_FLOW_TRIPLE": {
+      "stars": {
+        "ERNNY8": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 5000,
+    "spawn_enabled": true
+  }
+}

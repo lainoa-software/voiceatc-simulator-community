@@ -2,6 +2,7 @@
   "schema": 3,
   "airport": "KJFK",
   "airac_min": 2607,
+  "initial_climb_ft": 5000,
   "exceptions": [
     {
       "sids": ["DEEZZ6"],
@@ -15,5 +16,27 @@
       "sids": ["SKORR6"],
       "initial_climb_ft": 5000
     }
-  ]
+  ],
+  "airac_overrides": {
+    "bundled": {
+      "schema": 3,
+      "airport": "KJFK",
+      "airac_min": 2503,
+      "initial_climb_ft": 5000,
+      "exceptions": [
+        {
+          "sids": ["DEEZZ5"],
+          "initial_climb_ft": 5000
+        },
+        {
+          "sids": ["JFK5"],
+          "initial_climb_ft": 5000
+        },
+        {
+          "sids": ["SKORR5"],
+          "initial_climb_ft": 5000
+        }
+      ]
+    }
+  }
 }

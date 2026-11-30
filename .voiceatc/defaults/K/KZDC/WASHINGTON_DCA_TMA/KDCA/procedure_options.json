@@ -1,0 +1,19 @@
+{
+  "airport": "KDCA",
+  "airac_min": 2610,
+  "stars": {
+    "IRONS7": {
+      "spawn_enabled": false
+    },
+    "NUMMY3": {
+      "spawn_enabled": false
+    },
+    "TIKEE4": {
+      "spawn_enabled": false
+    }
+  },
+  "defaults": {
+    "init_climb": 5000,
+    "spawn_enabled": true
+  }
+}

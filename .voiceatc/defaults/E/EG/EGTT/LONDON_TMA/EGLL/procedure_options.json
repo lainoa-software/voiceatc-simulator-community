@@ -1,0 +1,152 @@
+{
+  "airport": "EGLL",
+  "airac_min": 2503,
+  "stars": {
+    "BIG1Z": {
+      "spawn_enabled": false
+    },
+    "LAM1X": {
+      "spawn_enabled": false
+    },
+    "LAM1Y": {
+      "spawn_enabled": false
+    },
+    "LAM1Z": {
+      "spawn_enabled": false
+    },
+    "OCK1Z": {
+      "spawn_enabled": false
+    },
+    "SIRI1Z": {
+      "spawn_enabled": false
+    },
+    "TANE1Z": {
+      "spawn_enabled": false
+    },
+    "TOBI1X": {
+      "spawn_enabled": false
+    }
+  },
+  "configs": {
+    "27": {
+      "sids": {
+        "BPK5K": {
+          "spawn_enabled": false
+        },
+        "BPK6J": {
+          "spawn_enabled": false
+        },
+        "BPK7F": {
+          "spawn_enabled": false
+        },
+        "CPT3F": {
+          "spawn_enabled": false
+        },
+        "CPT4K": {
+          "spawn_enabled": false
+        },
+        "CPT5J": {
+          "spawn_enabled": false
+        },
+        "DET1J": {
+          "spawn_enabled": false
+        },
+        "DET1K": {
+          "spawn_enabled": false
+        },
+        "DET2F": {
+          "spawn_enabled": false
+        },
+        "GASG2J": {
+          "spawn_enabled": false
+        },
+        "GASG2K": {
+          "spawn_enabled": false
+        },
+        "GOGS2F": {
+          "spawn_enabled": false
+        },
+        "MAXI1F": {
+          "spawn_enabled": false
+        },
+        "MODM1J": {
+          "spawn_enabled": false
+        },
+        "MODM1K": {
+          "spawn_enabled": false
+        },
+        "ULTI1J": {
+          "spawn_enabled": false
+        },
+        "ULTI1K": {
+          "spawn_enabled": false
+        },
+        "UMLA1F": {
+          "spawn_enabled": false
+        }
+      }
+    },
+    "09": {
+      "sids": {
+        "BPK5K": {
+          "spawn_enabled": false
+        },
+        "BPK7F": {
+          "spawn_enabled": false
+        },
+        "BPK7G": {
+          "spawn_enabled": false
+        },
+        "CPT3F": {
+          "spawn_enabled": false
+        },
+        "CPT3G": {
+          "spawn_enabled": false
+        },
+        "CPT4K": {
+          "spawn_enabled": false
+        },
+        "DET1K": {
+          "spawn_enabled": false
+        },
+        "DET2F": {
+          "spawn_enabled": false
+        },
+        "DET2G": {
+          "spawn_enabled": false
+        },
+        "GASG2K": {
+          "spawn_enabled": false
+        },
+        "GOGS2F": {
+          "spawn_enabled": false
+        },
+        "GOGS2G": {
+          "spawn_enabled": false
+        },
+        "MAXI1F": {
+          "spawn_enabled": false
+        },
+        "MAXI1G": {
+          "spawn_enabled": false
+        },
+        "MODM1K": {
+          "spawn_enabled": false
+        },
+        "ULTI1K": {
+          "spawn_enabled": false
+        },
+        "UMLA1F": {
+          "spawn_enabled": false
+        },
+        "UMLA1G": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 6000,
+    "spawn_enabled": true
+  }
+}

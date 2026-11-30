@@ -1,0 +1,20 @@
+{
+  "schema": 3,
+  "airport": "KBOS",
+  "airac_min": 2610,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "sids": ["WYLYY5"],
+      "configs": ["SOUTHWEST", "NORTHEAST", "NOISE_ABATE", "OVERNIGHT"],
+      "spawn": false
+    },
+    {
+      "stars": ["WOONS2"],
+      "spawn": false
+    }
+  ]
+}

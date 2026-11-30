@@ -1,0 +1,54 @@
+{
+  "schema": 3,
+  "airport": "KATL",
+  "airac_min": 2610,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "sids": ["ZELAN4"],
+      "configs": ["EAST DUAL", "EAST TRIPS"],
+      "spawn": false
+    },
+    {
+      "stars": ["GNDLF3", "SITTH3"],
+      "configs": ["WEST DUAL", "WEST TRIPS"],
+      "spawn": false
+    },
+    {
+      "stars": ["HOBTT3", "JJEDI4"],
+      "configs": ["EAST DUAL", "EAST TRIPS"],
+      "spawn": false
+    }
+  ],
+  "airac_overrides": {
+    "bundled": {
+      "schema": 3,
+      "airport": "KATL",
+      "airac_min": 2503,
+      "use": [
+        {
+          "kind": "all",
+          "spawn": true
+        },
+        {
+          "sids": ["ZELAN4"],
+          "configs": ["EAST DUAL", "EAST TRIPS"],
+          "spawn": false
+        },
+        {
+          "stars": ["GNDLF2", "SITTH2"],
+          "configs": ["WEST DUAL", "WEST TRIPS"],
+          "spawn": false
+        },
+        {
+          "stars": ["HOBTT2", "JJEDI3"],
+          "configs": ["EAST DUAL", "EAST TRIPS"],
+          "spawn": false
+        }
+      ]
+    }
+  }
+}

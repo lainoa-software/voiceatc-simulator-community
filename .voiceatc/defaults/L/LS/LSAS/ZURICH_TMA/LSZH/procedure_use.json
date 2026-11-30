@@ -1,0 +1,69 @@
+{
+  "schema": 3,
+  "airport": "LSZH",
+  "airac_min": 2503,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "sids": [
+        "DEGE2R",
+        "GERS1H",
+        "GERS1N",
+        "GERS2S",
+        "GERS2W",
+        "SAT2E",
+        "SAT2F",
+        "SAT2H",
+        "SAT2S",
+        "SAT2W",
+        "WIL3C",
+        "WIL3Q",
+        "DEGE1J",
+        "DEGE1P",
+        "DEGE1T",
+        "DEGE2X",
+        "DEGE2Y",
+        "VEBI1T",
+        "VEBI1Y",
+        "ZUE3V"
+      ],
+      "spawn": false
+    },
+    {
+      "stars": ["WIL3Z"],
+      "spawn": false
+    },
+    {
+      "configs": ["DAY"],
+      "stars": ["RILA2A"],
+      "spawn": false
+    },
+    {
+      "configs": ["DAY"],
+      "sids": [
+        "DEGE3E",
+        "DEGE3S",
+        "DEGE4H",
+        "DEGE4N",
+        "DEGE5F",
+        "DEGE5L",
+        "GERS1D",
+        "GERS2E",
+        "GERS3C",
+        "VEBI1D",
+        "VEBI2K",
+        "VEBI4E",
+        "VEBI4H",
+        "VEBI4N",
+        "VEBI4S",
+        "ZUE1E",
+        "ZUE5F",
+        "ZUE5L"
+      ],
+      "spawn": false
+    }
+  ]
+}

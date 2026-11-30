@@ -1,0 +1,258 @@
+{
+  "airport": "LIRF",
+  "airac_min": 2503,
+  "stars": {
+    "ELKA3P": {
+      "spawn_enabled": false
+    },
+    "ESIN3P": {
+      "spawn_enabled": false
+    },
+    "GILI4P": {
+      "spawn_enabled": false
+    },
+    "LAT3P": {
+      "spawn_enabled": false
+    },
+    "MOPU4P": {
+      "spawn_enabled": false
+    },
+    "RITE3P": {
+      "spawn_enabled": false
+    },
+    "VALM3P": {
+      "spawn_enabled": false
+    },
+    "XIBI3P": {
+      "spawn_enabled": false
+    }
+  },
+  "configs": {
+    "SOUTH": {
+      "stars": {
+        "ELKA3C": {
+          "spawn_enabled": false
+        },
+        "ELKA3D": {
+          "spawn_enabled": false
+        },
+        "ELKA3R": {
+          "spawn_enabled": false
+        },
+        "ELKA3T": {
+          "spawn_enabled": false
+        },
+        "ESIN2N": {
+          "spawn_enabled": false
+        },
+        "ESIN2T": {
+          "spawn_enabled": false
+        },
+        "ESIN3C": {
+          "spawn_enabled": false
+        },
+        "ESIN3D": {
+          "spawn_enabled": false
+        },
+        "GILI3C": {
+          "spawn_enabled": false
+        },
+        "GILI3D": {
+          "spawn_enabled": false
+        },
+        "GILI3R": {
+          "spawn_enabled": false
+        },
+        "GILI4T": {
+          "spawn_enabled": false
+        },
+        "LAT3K": {
+          "spawn_enabled": false
+        },
+        "LAT3R": {
+          "spawn_enabled": false
+        },
+        "LAT4C": {
+          "spawn_enabled": false
+        },
+        "LAT4D": {
+          "spawn_enabled": false
+        },
+        "MOPU4C": {
+          "spawn_enabled": false
+        },
+        "MOPU4D": {
+          "spawn_enabled": false
+        },
+        "MOPU4K": {
+          "spawn_enabled": false
+        },
+        "MOPU4R": {
+          "spawn_enabled": false
+        },
+        "RIFI2N": {
+          "spawn_enabled": false
+        },
+        "RIFI3D": {
+          "spawn_enabled": false
+        },
+        "RITE2K": {
+          "spawn_enabled": false
+        },
+        "RITE3D": {
+          "spawn_enabled": false
+        },
+        "RITE3R": {
+          "spawn_enabled": false
+        },
+        "RITE3T": {
+          "spawn_enabled": false
+        },
+        "RITE4C": {
+          "spawn_enabled": false
+        },
+        "VALM2N": {
+          "spawn_enabled": false
+        },
+        "VALM3C": {
+          "spawn_enabled": false
+        },
+        "VALM3D": {
+          "spawn_enabled": false
+        },
+        "VALM3T": {
+          "spawn_enabled": false
+        },
+        "XIBI3C": {
+          "spawn_enabled": false
+        },
+        "XIBI3D": {
+          "spawn_enabled": false
+        },
+        "XIBI3R": {
+          "spawn_enabled": false
+        },
+        "XIBI3T": {
+          "spawn_enabled": false
+        }
+      },
+      "sids": {
+        "EKLO8M": {
+          "spawn_enabled": false
+        },
+        "EKLO9X": {
+          "spawn_enabled": false
+        },
+        "NENI6W": {
+          "spawn_enabled": false
+        },
+        "NENI6Y": {
+          "spawn_enabled": false
+        },
+        "NENI7J": {
+          "spawn_enabled": false
+        },
+        "NENI7M": {
+          "spawn_enabled": false
+        },
+        "NENI8B": {
+          "spawn_enabled": false
+        },
+        "NENI8C": {
+          "spawn_enabled": false
+        },
+        "NENI8K": {
+          "spawn_enabled": false
+        },
+        "NENI8X": {
+          "spawn_enabled": false
+        },
+        "OST1D": {
+          "spawn_enabled": false
+        },
+        "OST1E": {
+          "spawn_enabled": false
+        },
+        "RATI1D": {
+          "spawn_enabled": false
+        },
+        "SOSA6X": {
+          "spawn_enabled": false
+        },
+        "SOSA7Y": {
+          "spawn_enabled": false
+        },
+        "SOSA9B": {
+          "spawn_enabled": false
+        },
+        "SOSA9C": {
+          "spawn_enabled": false
+        },
+        "SOSA9M": {
+          "spawn_enabled": false
+        },
+        "SOSI6W": {
+          "spawn_enabled": false
+        },
+        "SOSI6Z": {
+          "spawn_enabled": false
+        },
+        "SOSI7B": {
+          "spawn_enabled": false
+        },
+        "SOSI7C": {
+          "spawn_enabled": false
+        },
+        "SOSI7Q": {
+          "spawn_enabled": false
+        },
+        "SOSI7X": {
+          "spawn_enabled": false
+        },
+        "SOSI7Y": {
+          "spawn_enabled": false
+        },
+        "SOSI8J": {
+          "spawn_enabled": false
+        },
+        "SOSI8K": {
+          "spawn_enabled": false
+        },
+        "XENO6W": {
+          "spawn_enabled": false
+        },
+        "XENO7B": {
+          "spawn_enabled": false
+        },
+        "XENO7C": {
+          "spawn_enabled": false
+        },
+        "XENO7J": {
+          "spawn_enabled": false
+        },
+        "XENO7K": {
+          "spawn_enabled": false
+        },
+        "XENO7M": {
+          "spawn_enabled": false
+        },
+        "XENO7Y": {
+          "spawn_enabled": false
+        },
+        "XENO8X": {
+          "spawn_enabled": false
+        },
+        "XIBR8B": {
+          "spawn_enabled": false
+        },
+        "XIBR8C": {
+          "spawn_enabled": false
+        }
+      }
+    }
+  },
+  "defaults": {
+    "init_climb": 4000,
+    "spawn_enabled": true
+  }
+}
