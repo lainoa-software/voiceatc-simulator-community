@@ -1,0 +1,41 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZFW_CTR": {
+      "1": {
+        "positions": {
+          "KZFW_37_CTR": [
+            "KZFW37"
+          ],
+          "KZFW_75_CTR": [
+            "KZFW75"
+          ],
+          "KZFW_53_CTR": [
+            "KZFW53"
+          ],
+          "KZFW_96_CTR": [
+            "KZFW96"
+          ],
+          "KZFW_83_CTR": [
+            "KZFW83"
+          ],
+          "KZFW_47_CTR": [
+            "KZFW47"
+          ],
+          "KZFW_46_CTR": [
+            "KZFW46"
+          ],
+          "KZFW_94_CTR": [
+            "KZFW94"
+          ],
+          "KZFW_48_CTR": [
+            "KZFW48"
+          ],
+          "KZFW_42_CTR": [
+            "KZFW42"
+          ]
+        }
+      }
+    }
+  }
+}

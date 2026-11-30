@@ -4,17 +4,15 @@
     {
       "id": "KZFW_CTR",
       "call_sign": "Fort Worth Center",
-      "services": ["center"],
+      "services": [
+        "center"
+      ],
       "unassigned_frequencies": [
-        "135.750",
         "120.275",
         "120.350",
         "120.475",
         "120.775",
         "123.925",
-        "124.525",
-        "124.750",
-        "124.875",
         "125.525",
         "126.150",
         "126.275",
@@ -28,13 +26,11 @@
         "127.150",
         "127.450",
         "127.600",
-        "127.950",
         "128.125",
         "128.200",
         "128.325",
         "128.400",
         "128.525",
-        "132.025",
         "132.075",
         "132.200",
         "132.275",
@@ -42,17 +38,13 @@
         "132.450",
         "132.600",
         "132.850",
-        "132.925",
-        "132.975",
         "133.100",
-        "133.300",
         "133.375",
         "133.500",
         "133.550",
         "133.700",
         "134.025",
         "134.250",
-        "134.475",
         "135.175",
         "135.250",
         "135.275",
@@ -62,5 +54,56 @@
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "KZFW_37_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "124.875"
+    },
+    {
+      "call_sign": "KZFW_75_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "127.950"
+    },
+    {
+      "call_sign": "KZFW_53_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "124.750"
+    },
+    {
+      "call_sign": "KZFW_96_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "133.300"
+    },
+    {
+      "call_sign": "KZFW_83_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "132.025"
+    },
+    {
+      "call_sign": "KZFW_47_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "124.525"
+    },
+    {
+      "call_sign": "KZFW_46_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "135.750"
+    },
+    {
+      "call_sign": "KZFW_94_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "132.925"
+    },
+    {
+      "call_sign": "KZFW_48_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "132.975"
+    },
+    {
+      "call_sign": "KZFW_42_CTR",
+      "unit": "KZFW_CTR",
+      "frequency": "134.475"
+    }
+  ]
 }

@@ -483,6 +483,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
             "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA",  # schema-3 config-level airports cover all 7 airports
             "K/KZAU/CHICAGO_ORD_TMA",            # schema-3 split configs add *_SPLIT positions for KORD
+            "K/KZFW/DFW_TMA",                    # schema-3 split configs add *_SPLIT positions for KDFW
             "K/KZTL/ATLANTA_TMA",                # schema-3 config-level airports cover KATL+KPDK across 1/1_SPLIT
             "L/LE/LECB/LECB_W/BARCELONA_TMA",    # schema-2/3 limits LEBLCORE to served airports
             "L/LE/LECB/LECB_E/PALMA_TMA",        # schema-3 config-level airports cover LEIB/LEMH/LEPA
