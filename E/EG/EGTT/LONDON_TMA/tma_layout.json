@@ -24,7 +24,7 @@
         "positions": {
           "EGLL_N_APP": ["EGLLN27"],
           "EGLL_S_APP": ["EGLLS27"],
-          "EGLL_F_APP": ["EGLLF27", "EGLLCTR"]
+          "EGLL_F_APP": ["EGLLF27"]
         },
         "airports": ["EGLL"],
         "valid_for_runways": {
@@ -35,7 +35,7 @@
         "positions": {
           "EGLL_N_APP": ["EGLLN09"],
           "EGLL_S_APP": ["EGLLS09"],
-          "EGLL_F_APP": ["EGLLF09", "EGLLCTR"]
+          "EGLL_F_APP": ["EGLLF09"]
         },
         "airports": ["EGLL"],
         "valid_for_runways": {
@@ -46,7 +46,7 @@
     "EGLL_TWR": {
       "1": {
         "positions": {
-          "EGLL_TWR": ["EGLLATZ"]
+          "EGLL_TWR": ["EGLLATZ", "EGLLCTR"]
         }
       }
     },

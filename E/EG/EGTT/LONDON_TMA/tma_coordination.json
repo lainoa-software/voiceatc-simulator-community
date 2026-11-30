@@ -35,12 +35,44 @@
     },
     {
       "name": "EGLL_DEP_CPT_09",
-      "from": "EGLL_APP",
+      "from": "EGLL_TWR",
       "to": "EGTT_TCSW",
       "departs": ["EGLL"],
       "fix": ["CPT"],
       "level": "F080",
       "runways": ["09L", "09R"]
+    },
+    {
+      "name": "EGLL_DEP_TCSW",
+      "from": "EGLL_TWR",
+      "to": "EGTT_TCSW",
+      "departs": ["EGLL"],
+      "fix": ["MODMI", "GOGSI", "GASGU", "SAM"],
+      "level": "A060"
+    },
+    {
+      "name": "EGLL_DEP_TCSE",
+      "from": "EGLL_TWR",
+      "to": "EGTT_TCSE",
+      "departs": ["EGLL"],
+      "fix": ["DET", "DVR"],
+      "level": "A060"
+    },
+    {
+      "name": "EGLL_DEP_TCNE",
+      "from": "EGLL_TWR",
+      "to": "EGTT_TCNE",
+      "departs": ["EGLL"],
+      "fix": ["BPK", "CLN"],
+      "level": "A060"
+    },
+    {
+      "name": "EGLL_DEP_TCNW",
+      "from": "EGLL_TWR",
+      "to": "EGTT_TCNW",
+      "departs": ["EGLL"],
+      "fix": ["ULTIB", "UMLAT", "MAXIT", "WOBUN", "BUZAD"],
+      "level": "A060"
     },
     {
       "name": "EGLL_ARR_N_FIN",
