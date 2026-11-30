@@ -7,51 +7,51 @@
     },
     "KDFWFE": {
       "name": "FEED E",
-      "title": "KDFW_FE_APP"
+      "title": "DFW Feeder East"
     },
     "KDFWFW": {
       "name": "FEED W",
-      "title": "KDFW_FW_APP"
+      "title": "DFW Feeder West"
     },
     "KDFWARS": {
       "name": "FIN E S",
-      "title": "KDFW_AR1_APP"
+      "title": "DFW Final (AR1)"
     },
     "KDFWAWS": {
       "name": "FIN W S",
-      "title": "KDFW_AR3_APP"
+      "title": "DFW Final (AR3)"
     },
     "KDFWARN": {
       "name": "FIN E N",
-      "title": "KDFW_AR1_APP"
+      "title": "DFW Final (AR1)"
     },
     "KDFWAWN": {
       "name": "FIN W N",
-      "title": "KDFW_AR3_APP"
+      "title": "DFW Final (AR3)"
     },
     "KDFWDR1": {
       "name": "DEP W/S",
-      "title": "KDFW_DR1_APP"
+      "title": "DFW Departure (DR1)"
     },
     "KDFWDR2": {
       "name": "DEP N/E",
-      "title": "KDFW_DR2_APP"
+      "title": "DFW Departure (DR2)"
     },
     "KACTAPP": {
       "name": "KACT",
-      "title": "KACTAPP"
+      "title": "Waco Approach"
     },
     "KGGGAPP": {
       "name": "KGGG",
-      "title": "KGGGAPP"
+      "title": "Longview Approach"
     },
     "KSPSAPP": {
       "name": "KSPS",
-      "title": "KSPSAPP"
+      "title": "Wichita Falls Approach"
     },
     "KGRKAPP": {
       "name": "KGRK",
-      "title": "KGRKAPP"
+      "title": "Gray Approach"
     }
   },
   "volumes": [

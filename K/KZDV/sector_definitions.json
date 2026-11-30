@@ -3,27 +3,27 @@
   "sectors": {
     "KZDV21": {
       "name": "Cheyenne Low (21)",
-      "title": "KZDV_21_CTR"
+      "title": "Denver Center 21"
     },
     "KZDV06": {
       "name": "Kremmling Low (06)",
-      "title": "KZDV_06_CTR"
+      "title": "Denver Center 06"
     },
     "KZDV41": {
       "name": "Pueblo Low (41)",
-      "title": "KZDV_41_CTR"
+      "title": "Denver Center 41"
     },
     "KZDV07": {
       "name": "Goodland Low (07)",
-      "title": "KZDV_07_CTR"
+      "title": "Denver Center 07"
     },
     "KZDV16": {
       "name": "North High (16)",
-      "title": "KZDV_16_CTR"
+      "title": "Denver Center 16"
     },
     "KZDV61": {
       "name": "South High (61)",
-      "title": "KZDV_61_CTR"
+      "title": "Denver Center 61"
     }
   },
   "volumes": [

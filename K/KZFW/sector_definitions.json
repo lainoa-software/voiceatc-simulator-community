@@ -3,43 +3,43 @@
   "sectors": {
     "KZFW37": {
       "name": "Bonham (37)",
-      "title": "KZFW_37_CTR"
+      "title": "Fort Worth Center 37"
     },
     "KZFW75": {
       "name": "Bowie (75)",
-      "title": "KZFW_75_CTR"
+      "title": "Fort Worth Center 75"
     },
     "KZFW53": {
       "name": "Acton (53)",
-      "title": "KZFW_53_CTR"
+      "title": "Fort Worth Center 53"
     },
     "KZFW96": {
       "name": "Waco (96)",
-      "title": "KZFW_96_CTR"
+      "title": "Fort Worth Center 96"
     },
     "KZFW83": {
       "name": "Cedar Creek (83)",
-      "title": "KZFW_83_CTR"
+      "title": "Fort Worth Center 83"
     },
     "KZFW47": {
       "name": "Northeast High (47)",
-      "title": "KZFW_47_CTR"
+      "title": "Fort Worth Center 47"
     },
     "KZFW46": {
       "name": "Northwest High (46)",
-      "title": "KZFW_46_CTR"
+      "title": "Fort Worth Center 46"
     },
     "KZFW94": {
       "name": "Southwest High (94)",
-      "title": "KZFW_94_CTR"
+      "title": "Fort Worth Center 94"
     },
     "KZFW48": {
       "name": "South High (48)",
-      "title": "KZFW_48_CTR"
+      "title": "Fort Worth Center 48"
     },
     "KZFW42": {
       "name": "Southeast High (42)",
-      "title": "KZFW_42_CTR"
+      "title": "Fort Worth Center 42"
     }
   },
   "volumes": [

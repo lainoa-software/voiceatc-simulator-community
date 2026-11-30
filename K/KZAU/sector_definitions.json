@@ -3,79 +3,79 @@
   "sectors": {
     "KZAU25": {
       "name": "PMM (25)",
-      "title": "KZAU_25_CTR"
+      "title": "Chicago Center 25"
     },
     "KZAU26": {
       "name": "KUBBS (26)",
-      "title": "KZAU_26_CTR"
+      "title": "Chicago Center 26"
     },
     "KZAU35": {
       "name": "BEARZ (35)",
-      "title": "KZAU_35_CTR"
+      "title": "Chicago Center 35"
     },
     "KZAU36": {
       "name": "FWA (36)",
-      "title": "KZAU_36_CTR"
+      "title": "Chicago Center 36"
     },
     "KZAU44": {
       "name": "EON (44)",
-      "title": "KZAU_44_CTR"
+      "title": "Chicago Center 44"
     },
     "KZAU46": {
       "name": "BVT (46)",
-      "title": "KZAU_46_CTR"
+      "title": "Chicago Center 46"
     },
     "KZAU51": {
       "name": "PLANO (51)",
-      "title": "KZAU_51_CTR"
+      "title": "Chicago Center 51"
     },
     "KZAU52": {
       "name": "BDF (52)",
-      "title": "KZAU_52_CTR"
+      "title": "Chicago Center 52"
     },
     "KZAU55": {
       "name": "BRL (55)",
-      "title": "KZAU_55_CTR"
+      "title": "Chicago Center 55"
     },
     "KZAU60": {
       "name": "BAE (60)",
-      "title": "KZAU_60_CTR"
+      "title": "Chicago Center 60"
     },
     "KZAU62": {
       "name": "HARLY (62)",
-      "title": "KZAU_62_CTR"
+      "title": "Chicago Center 62"
     },
     "KZAU63": {
       "name": "DBQ (63)",
-      "title": "KZAU_63_CTR"
+      "title": "Chicago Center 63"
     },
     "KZAU64": {
       "name": "LNR (64)",
-      "title": "KZAU_64_CTR"
+      "title": "Chicago Center 64"
     },
     "KZAU74": {
       "name": "FARMM (74)",
-      "title": "KZAU_74_CTR"
+      "title": "Chicago Center 74"
     },
     "KZAU75": {
       "name": "COTON (75)",
-      "title": "KZAU_75_CTR"
+      "title": "Chicago Center 75"
     },
     "KZAU77": {
       "name": "MALTA (77)",
-      "title": "KZAU_77_CTR"
+      "title": "Chicago Center 77"
     },
     "KZAU81": {
       "name": "CRIBB (81)",
-      "title": "KZAU_81_CTR"
+      "title": "Chicago Center 81"
     },
     "KZAU89": {
       "name": "GIJ (89)",
-      "title": "KZAU_89_CTR"
+      "title": "Chicago Center 89"
     },
     "KZAU94": {
       "name": "IOW (94)",
-      "title": "KZAU_94_CTR"
+      "title": "Chicago Center 94"
     }
   },
   "volumes": [

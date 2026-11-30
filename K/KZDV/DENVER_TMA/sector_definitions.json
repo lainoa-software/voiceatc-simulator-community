@@ -7,63 +7,63 @@
     },
     "KDENAR1": {
       "name": "QUICKSAND SW",
-      "title": "KDEN_AR1_APP"
+      "title": "Denver Feeder (AR1)"
     },
     "KDENAR2": {
       "name": "HONCHO NW",
-      "title": "KDEN_AR2_APP"
+      "title": "Denver Feeder (AR2)"
     },
     "KDENAR3": {
       "name": "TECATE NE",
-      "title": "KDEN_AR3_APP"
+      "title": "Denver Feeder (AR3)"
     },
     "KDENAR4": {
       "name": "RUSH SE",
-      "title": "KDEN_AR4_APP"
+      "title": "Denver Feeder (AR4)"
     },
     "KDENFR1N": {
       "name": "FIN W NFLOW",
-      "title": "KDEN_FR1_APP"
+      "title": "Denver Final (FR1)"
     },
     "KDENFR2N": {
       "name": "FIN E NFLOW",
-      "title": "KDEN_FR2_APP"
+      "title": "Denver Final (FR2)"
     },
     "KDENFR1S": {
       "name": "FIN W SFLOW",
-      "title": "KDEN_FR1_APP"
+      "title": "Denver Final (FR1)"
     },
     "KDENFR2S": {
       "name": "FIN E SFLOW",
-      "title": "KDEN_FR2_APP"
+      "title": "Denver Final (FR2)"
     },
     "KDENFR2X": {
       "name": "FIN E NIGHT",
-      "title": "KDEN_FR2_APP"
+      "title": "Denver Final (FR2)"
     },
     "KDENDR1": {
       "name": "DEP W",
-      "title": "KDEN_DR1_APP"
+      "title": "Denver Departure (DR1)"
     },
     "KDENDR2": {
       "name": "DEP N",
-      "title": "KDEN_DR2_APP"
+      "title": "Denver Departure (DR2)"
     },
     "KDENDR3": {
       "name": "DEP E",
-      "title": "KDEN_DR3_APP"
+      "title": "Denver Departure (DR3)"
     },
     "KDENDR4": {
       "name": "DEP S",
-      "title": "KDEN_DR4_APP"
+      "title": "Denver Departure (DR4)"
     },
     "KCOSAPP": {
       "name": "KCOS",
-      "title": "KCOSAPP"
+      "title": "Colorado Springs Approach"
     },
     "KCYSAPP": {
       "name": "KCYS",
-      "title": "KCYSAPP"
+      "title": "Cheyenne Approach"
     }
   },
   "volumes": [

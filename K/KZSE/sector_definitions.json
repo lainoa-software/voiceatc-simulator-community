@@ -3,111 +3,111 @@
   "sectors": {
     "KZSE01": {
       "name": "Sector 01",
-      "title": "KZSE_01_CTR"
+      "title": "Seattle Center 01"
     },
     "KZSE02": {
       "name": "Sector 02",
-      "title": "KZSE_02_CTR"
+      "title": "Seattle Center 02"
     },
     "KZSE03": {
       "name": "Sector 03",
-      "title": "KZSE_03_CTR"
+      "title": "Seattle Center 03"
     },
     "KZSE04": {
       "name": "Sector 04",
-      "title": "KZSE_04_CTR"
+      "title": "Seattle Center 04"
     },
     "KZSE05": {
       "name": "Sector 05",
-      "title": "KZSE_05_CTR"
+      "title": "Seattle Center 05"
     },
     "KZSE06": {
       "name": "Sector 06",
-      "title": "KZSE_06_CTR"
+      "title": "Seattle Center 06"
     },
     "KZSE07": {
       "name": "Sector 07",
-      "title": "KZSE_07_CTR"
+      "title": "Seattle Center 07"
     },
     "KZSE08": {
       "name": "Sector 08",
-      "title": "KZSE_08_CTR"
+      "title": "Seattle Center 08"
     },
     "KZSE09": {
       "name": "Sector 09",
-      "title": "KZSE_09_CTR"
+      "title": "Seattle Center 09"
     },
     "KZSE10": {
       "name": "Sector 10",
-      "title": "KZSE_10_CTR"
+      "title": "Seattle Center 10"
     },
     "KZSE11": {
       "name": "Sector 11",
-      "title": "KZSE_11_CTR"
+      "title": "Seattle Center 11"
     },
     "KZSE12": {
       "name": "Sector 12",
-      "title": "KZSE_12_CTR"
+      "title": "Seattle Center 12"
     },
     "KZSE13": {
       "name": "Sector 13",
-      "title": "KZSE_13_CTR"
+      "title": "Seattle Center 13"
     },
     "KZSE14": {
       "name": "Sector 14",
-      "title": "KZSE_14_CTR"
+      "title": "Seattle Center 14"
     },
     "KZSE15": {
       "name": "Sector 15",
-      "title": "KZSE_15_CTR"
+      "title": "Seattle Center 15"
     },
     "KZSE16": {
       "name": "Sector 16",
-      "title": "KZSE_16_CTR"
+      "title": "Seattle Center 16"
     },
     "KZSE18": {
       "name": "Sector 18",
-      "title": "KZSE_18_CTR"
+      "title": "Seattle Center 18"
     },
     "KZSE30": {
       "name": "Sector 30",
-      "title": "KZSE_30_CTR"
+      "title": "Seattle Center 30"
     },
     "KZSE31": {
       "name": "Sector 31",
-      "title": "KZSE_31_CTR"
+      "title": "Seattle Center 31"
     },
     "KZSE32": {
       "name": "Sector 32",
-      "title": "KZSE_32_CTR"
+      "title": "Seattle Center 32"
     },
     "KZSE34": {
       "name": "Sector 34",
-      "title": "KZSE_34_CTR"
+      "title": "Seattle Center 34"
     },
     "KZSE35": {
       "name": "Sector 35",
-      "title": "KZSE_35_CTR"
+      "title": "Seattle Center 35"
     },
     "KZSE36": {
       "name": "Sector 36",
-      "title": "KZSE_36_CTR"
+      "title": "Seattle Center 36"
     },
     "KZSE42": {
       "name": "Sector 42",
-      "title": "KZSE_42_CTR"
+      "title": "Seattle Center 42"
     },
     "KZSE46": {
       "name": "Sector 46",
-      "title": "KZSE_46_CTR"
+      "title": "Seattle Center 46"
     },
     "KZSE47": {
       "name": "Sector 47",
-      "title": "KZSE_47_CTR"
+      "title": "Seattle Center 47"
     },
     "KZSE48": {
       "name": "Sector 48",
-      "title": "KZSE_48_CTR"
+      "title": "Seattle Center 48"
     }
   },
   "volumes": [
