@@ -4,13 +4,9 @@
     "KBOS_APP": {
       "1": {
         "positions": {
-          "KBOS_APP": [
-            "BOS"
-          ]
+          "KBOS_APP": ["BOS"]
         },
-        "airports": [
-          "KBOS"
-        ],
+        "airports": ["KBOS"],
         "valid_for_runways": {
           "KBOS": [
             "SOUTHWEST",
@@ -21,24 +17,14 @@
           ]
         }
       },
-      "1_SPLIT": {
+      "4": {
         "positions": {
-          "KBOS_N_APP": [
-            "KBOSNOR"
-          ],
-          "KBOS_S_APP": [
-            "KBOSSOU"
-          ],
-          "KBOS_F_APP": [
-            "KBOSFIN"
-          ],
-          "KBOS_DEP": [
-            "KBOSDEP"
-          ]
+          "KBOS_N_APP": ["KBOSNOR"],
+          "KBOS_S_APP": ["KBOSSOU"],
+          "KBOS_F_APP": ["KBOSFIN"],
+          "KBOS_DEP": ["KBOSDEP"]
         },
-        "airports": [
-          "KBOS"
-        ],
+        "airports": ["KBOS"],
         "valid_for_runways": {
           "KBOS": [
             "SOUTHWEST",
@@ -53,9 +39,7 @@
     "KMHT_APP": {
       "1": {
         "positions": {
-          "KMHT_APP": [
-            "KMHTAPP"
-          ]
+          "KMHT_APP": ["KMHTAPP"]
         }
       }
     }

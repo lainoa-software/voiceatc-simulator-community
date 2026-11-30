@@ -2,112 +2,64 @@
   "schema": 3,
   "configurations": {
     "LFPG_APP": {
-      "WEST": {
+      "1W": {
         "positions": {
-          "LFPG_APP": [
-            "CDGAPP"
-          ]
+          "LFPG_APP": ["CDGAPP"]
         },
-        "airports": [
-          "LFPG"
-        ],
+        "airports": ["LFPG"],
         "valid_for_runways": {
-          "LFPG": [
-            "WEST"
-          ]
+          "LFPG": ["WEST"]
         }
       },
-      "EAST": {
+      "1E": {
         "positions": {
-          "LFPG_APP": [
-            "CDGAPP"
-          ]
+          "LFPG_APP": ["CDGAPP"]
         },
-        "airports": [
-          "LFPG"
-        ],
+        "airports": ["LFPG"],
         "valid_for_runways": {
-          "LFPG": [
-            "EAST"
-          ]
+          "LFPG": ["EAST"]
         }
       },
-      "WEST_SPLIT": {
+      "6W": {
         "positions": {
-          "LFPG_N_APP": [
-            "LFPGAPPN"
-          ],
-          "LFPG_S_APP": [
-            "LFPGAPPS"
-          ],
-          "LFPG_FN_APP": [
-            "LFPGFINN"
-          ],
-          "LFPG_FS_APP": [
-            "LFPGFINS"
-          ],
-          "LFPG_DN_APP": [
-            "LFPGDEPN"
-          ],
-          "LFPG_DS_APP": [
-            "LFPGDEPS"
-          ]
+          "LFPG_N_APP": ["LFPGAPPN"],
+          "LFPG_S_APP": ["LFPGAPPS"],
+          "LFPG_FN_APP": ["LFPGFINN"],
+          "LFPG_FS_APP": ["LFPGFINS"],
+          "LFPG_DN_APP": ["LFPGDEPN"],
+          "LFPG_DS_APP": ["LFPGDEPS"]
         },
-        "airports": [
-          "LFPG"
-        ],
+        "airports": ["LFPG"],
         "valid_for_runways": {
-          "LFPG": [
-            "WEST"
-          ]
+          "LFPG": ["WEST"]
         }
       },
-      "EAST_SPLIT": {
+      "6E": {
         "positions": {
-          "LFPG_N_APP": [
-            "LFPGAPPN"
-          ],
-          "LFPG_S_APP": [
-            "LFPGAPPS"
-          ],
-          "LFPG_FN_APP": [
-            "LFPGFINN"
-          ],
-          "LFPG_FS_APP": [
-            "LFPGFINS"
-          ],
-          "LFPG_DN_APP": [
-            "LFPGDEPN"
-          ],
-          "LFPG_DS_APP": [
-            "LFPGDEPS"
-          ]
+          "LFPG_N_APP": ["LFPGAPPN"],
+          "LFPG_S_APP": ["LFPGAPPS"],
+          "LFPG_FN_APP": ["LFPGFINN"],
+          "LFPG_FS_APP": ["LFPGFINS"],
+          "LFPG_DN_APP": ["LFPGDEPN"],
+          "LFPG_DS_APP": ["LFPGDEPS"]
         },
-        "airports": [
-          "LFPG"
-        ],
+        "airports": ["LFPG"],
         "valid_for_runways": {
-          "LFPG": [
-            "EAST"
-          ]
+          "LFPG": ["EAST"]
         }
       }
     },
     "LFPG_TWR": {
       "1": {
         "positions": {
-          "LFPG_TWR": [
-            "LFPGCTR"
-          ]
+          "LFPG_TWR": ["LFPGCTR"]
         }
       }
     },
     "LFPO_APP": {
       "1": {
         "positions": {
-          "LFPO_APP": [
-            "LFPOAPP"
-          ]
+          "LFPO_APP": ["LFPOAPP"]
         }
       }
     }

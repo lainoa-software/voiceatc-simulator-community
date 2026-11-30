@@ -2,207 +2,113 @@
   "schema": 3,
   "configurations": {
     "KSEA_APP": {
-      "1SOUTH_DAY": {
+      "1SD": {
         "positions": {
-          "KSEA_APP": [
-            "KSEAAPP"
-          ]
+          "KSEA_APP": ["KSEAAPP"]
         },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ],
+        "airports": ["KSEA", "KBFI"],
         "valid_for_runways": {
-          "KSEA": [
-            "SOUTH_DAY"
-          ]
+          "KSEA": ["SOUTH_DAY"]
         }
       },
-      "1SOUTH_DAY_SPLIT": {
+      "5SD": {
         "positions": {
-          "KSEA_ARR_W_APP": [
-            "KSEAARRW"
-          ],
-          "KSEA_ARR_E_APP": [
-            "KSEAARRE"
-          ],
-          "KSEA_DEP_W_APP": [
-            "KSEADEPW"
-          ],
-          "KSEA_DEP_E_APP": [
-            "KSEADEPE"
-          ],
-          "KSEA_F_APP": [
-            "KSEAFS"
-          ]
+          "KSEA_ARR_W_APP": ["KSEAARRW"],
+          "KSEA_ARR_E_APP": ["KSEAARRE"],
+          "KSEA_DEP_W_APP": ["KSEADEPW"],
+          "KSEA_DEP_E_APP": ["KSEADEPE"],
+          "KSEA_F_APP": ["KSEAFS"]
         },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ],
+        "airports": ["KSEA", "KBFI"],
         "valid_for_runways": {
-          "KSEA": [
-            "SOUTH_DAY"
-          ]
+          "KSEA": ["SOUTH_DAY"]
         }
       },
-      "1SOUTH_NIGHT": {
+      "1SN": {
         "positions": {
-          "KSEA_APP": [
-            "KSEAAPP"
-          ]
+          "KSEA_APP": ["KSEAAPP"]
         },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ],
+        "airports": ["KSEA", "KBFI"],
         "valid_for_runways": {
-          "KSEA": [
-            "SOUTH_NIGHT"
-          ]
+          "KSEA": ["SOUTH_NIGHT"]
         }
       },
-      "1SOUTH_NIGHT_SPLIT": {
+      "5SN": {
         "positions": {
-          "KSEA_ARR_W_APP": [
-            "KSEAARRW"
-          ],
-          "KSEA_ARR_E_APP": [
-            "KSEAARRE"
-          ],
-          "KSEA_DEP_W_APP": [
-            "KSEADEPW"
-          ],
-          "KSEA_DEP_E_APP": [
-            "KSEADEPE"
-          ],
-          "KSEA_F_APP": [
-            "KSEAFS"
-          ]
+          "KSEA_ARR_W_APP": ["KSEAARRW"],
+          "KSEA_ARR_E_APP": ["KSEAARRE"],
+          "KSEA_DEP_W_APP": ["KSEADEPW"],
+          "KSEA_DEP_E_APP": ["KSEADEPE"],
+          "KSEA_F_APP": ["KSEAFS"]
         },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ],
+        "airports": ["KSEA", "KBFI"],
         "valid_for_runways": {
-          "KSEA": [
-            "SOUTH_NIGHT"
-          ]
+          "KSEA": ["SOUTH_NIGHT"]
         }
       },
-      "1NORTH_DAY": {
+      "1ND": {
         "positions": {
-          "KSEA_APP": [
-            "KSEAAPP"
-          ]
+          "KSEA_APP": ["KSEAAPP"]
         },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ],
+        "airports": ["KSEA", "KBFI"],
         "valid_for_runways": {
-          "KSEA": [
-            "NORTH_DAY"
-          ]
+          "KSEA": ["NORTH_DAY"]
         }
       },
-      "1NORTH_DAY_SPLIT": {
+      "5ND": {
         "positions": {
-          "KSEA_ARR_W_APP": [
-            "KSEAARRW"
-          ],
-          "KSEA_ARR_E_APP": [
-            "KSEAARRE"
-          ],
-          "KSEA_DEP_W_APP": [
-            "KSEADEPW"
-          ],
-          "KSEA_DEP_E_APP": [
-            "KSEADEPE"
-          ],
-          "KSEA_F_APP": [
-            "KSEAFN"
-          ]
+          "KSEA_ARR_W_APP": ["KSEAARRW"],
+          "KSEA_ARR_E_APP": ["KSEAARRE"],
+          "KSEA_DEP_W_APP": ["KSEADEPW"],
+          "KSEA_DEP_E_APP": ["KSEADEPE"],
+          "KSEA_F_APP": ["KSEAFN"]
         },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ],
+        "airports": ["KSEA", "KBFI"],
         "valid_for_runways": {
-          "KSEA": [
-            "NORTH_DAY"
-          ]
+          "KSEA": ["NORTH_DAY"]
         }
       },
-      "1NORTH_NIGHT": {
+      "1NN": {
         "positions": {
-          "KSEA_APP": [
-            "KSEAAPP"
-          ]
+          "KSEA_APP": ["KSEAAPP"]
         },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ],
+        "airports": ["KSEA", "KBFI"],
         "valid_for_runways": {
-          "KSEA": [
-            "NORTH_NIGHT"
-          ]
+          "KSEA": ["NORTH_NIGHT"]
         }
       },
-      "1NORTH_NIGHT_SPLIT": {
+      "5NN": {
         "positions": {
-          "KSEA_ARR_W_APP": [
-            "KSEAARRW"
-          ],
-          "KSEA_ARR_E_APP": [
-            "KSEAARRE"
-          ],
-          "KSEA_DEP_W_APP": [
-            "KSEADEPW"
-          ],
-          "KSEA_DEP_E_APP": [
-            "KSEADEPE"
-          ],
-          "KSEA_F_APP": [
-            "KSEAFN"
-          ]
+          "KSEA_ARR_W_APP": ["KSEAARRW"],
+          "KSEA_ARR_E_APP": ["KSEAARRE"],
+          "KSEA_DEP_W_APP": ["KSEADEPW"],
+          "KSEA_DEP_E_APP": ["KSEADEPE"],
+          "KSEA_F_APP": ["KSEAFN"]
         },
-        "airports": [
-          "KSEA",
-          "KBFI"
-        ],
+        "airports": ["KSEA", "KBFI"],
         "valid_for_runways": {
-          "KSEA": [
-            "NORTH_NIGHT"
-          ]
+          "KSEA": ["NORTH_NIGHT"]
         }
       }
     },
     "KPDX_APP": {
       "1": {
         "positions": {
-          "KPDX_APP": [
-            "KPDXAPP"
-          ]
+          "KPDX_APP": ["KPDXAPP"]
         }
       }
     },
     "KNUW_APP": {
       "1": {
         "positions": {
-          "KNUW_APP": [
-            "KNUWAPP"
-          ]
+          "KNUW_APP": ["KNUWAPP"]
         }
       }
     },
     "KGEG_APP": {
       "1": {
         "positions": {
-          "KGEG_APP": [
-            "KGEGAPP"
-          ]
+          "KGEG_APP": ["KGEGAPP"]
         }
       }
     }

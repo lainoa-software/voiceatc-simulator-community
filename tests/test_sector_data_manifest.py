@@ -267,7 +267,7 @@ class SectorDataManifestTests(unittest.TestCase):
                 f"Expected {point_name} to remain outside the combined JFK envelope",
             )
 
-        south_arr = tma_layout["configurations"]["KJFK_APP"]["SOUTH_ARR"]
+        south_arr = tma_layout["configurations"]["KJFK_APP"]["1SA"]
         self.assertEqual(["KJFKAPP"], south_arr["positions"]["KJFK_APP"])
         self.assertEqual({"KJFK", "KFRG"}, set(south_arr["airports"]))
 

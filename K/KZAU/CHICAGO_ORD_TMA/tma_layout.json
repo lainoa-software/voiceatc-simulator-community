@@ -2,598 +2,294 @@
   "schema": 3,
   "configurations": {
     "KORD_APP": {
-      "WEST_FLOW_DUAL": {
+      "1WFD": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "WEST_FLOW_DUAL"
-          ]
+          "KORD": ["WEST_FLOW_DUAL"]
         }
       },
-      "WEST_FLOW_DUAL_SPLIT": {
+      "10WFD": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_F_APP": [
-            "KORDFW"
-          ],
-          "KORD_Z_APP": [
-            "KORDZW"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_F_APP": ["KORDFW"],
+          "KORD_Z_APP": ["KORDZW"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "WEST_FLOW_DUAL"
-          ]
+          "KORD": ["WEST_FLOW_DUAL"]
         }
       },
-      "WEST_FLOW_TRIPLE": {
+      "1WFT": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "WEST_FLOW_TRIPLE"
-          ]
+          "KORD": ["WEST_FLOW_TRIPLE"]
         }
       },
-      "WEST_FLOW_TRIPLE_SPLIT": {
+      "11WFT": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_F_APP": [
-            "KORDF3W"
-          ],
-          "KORD_H_APP": [
-            "KORDH3W"
-          ],
-          "KORD_Z_APP": [
-            "KORDZ3W"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_F_APP": ["KORDF3W"],
+          "KORD_H_APP": ["KORDH3W"],
+          "KORD_Z_APP": ["KORDZ3W"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "WEST_FLOW_TRIPLE"
-          ]
+          "KORD": ["WEST_FLOW_TRIPLE"]
         }
       },
-      "WEST_FLOW_NOISE_ABATEMENT": {
+      "1WFNA": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "WEST_FLOW_NOISE_ABATEMENT"
-          ]
+          "KORD": ["WEST_FLOW_NOISE_ABATEMENT"]
         }
       },
-      "WEST_FLOW_NOISE_ABATEMENT_SPLIT": {
+      "9WFNA": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_Z_APP": [
-            "KORDZW1"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_Z_APP": ["KORDZW1"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "WEST_FLOW_NOISE_ABATEMENT"
-          ]
+          "KORD": ["WEST_FLOW_NOISE_ABATEMENT"]
         }
       },
-      "EAST_FLOW_DUAL_1": {
+      "1EFD1": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_DUAL_1"
-          ]
+          "KORD": ["EAST_FLOW_DUAL_1"]
         }
       },
-      "EAST_FLOW_DUAL_1_SPLIT": {
+      "10EFD1": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_F_APP": [
-            "KORDFE"
-          ],
-          "KORD_Z_APP": [
-            "KORDZE"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_F_APP": ["KORDFE"],
+          "KORD_Z_APP": ["KORDZE"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_DUAL_1"
-          ]
+          "KORD": ["EAST_FLOW_DUAL_1"]
         }
       },
-      "EAST_FLOW_DUAL_2": {
+      "1EFD2": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_DUAL_2"
-          ]
+          "KORD": ["EAST_FLOW_DUAL_2"]
         }
       },
-      "EAST_FLOW_DUAL_2_SPLIT": {
+      "10EFD2": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_F_APP": [
-            "KORDFE"
-          ],
-          "KORD_Z_APP": [
-            "KORDZE"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_F_APP": ["KORDFE"],
+          "KORD_Z_APP": ["KORDZE"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_DUAL_2"
-          ]
+          "KORD": ["EAST_FLOW_DUAL_2"]
         }
       },
-      "EAST_FLOW_TRIPLE_1": {
+      "1EFT1": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_TRIPLE_1"
-          ]
+          "KORD": ["EAST_FLOW_TRIPLE_1"]
         }
       },
-      "EAST_FLOW_TRIPLE_1_SPLIT": {
+      "11EFT1": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_F_APP": [
-            "KORDF31"
-          ],
-          "KORD_H_APP": [
-            "KORDH31"
-          ],
-          "KORD_Z_APP": [
-            "KORDZ31"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_F_APP": ["KORDF31"],
+          "KORD_H_APP": ["KORDH31"],
+          "KORD_Z_APP": ["KORDZ31"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_TRIPLE_1"
-          ]
+          "KORD": ["EAST_FLOW_TRIPLE_1"]
         }
       },
-      "EAST_FLOW_TRIPLE_2": {
+      "1EFT2": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_TRIPLE_2"
-          ]
+          "KORD": ["EAST_FLOW_TRIPLE_2"]
         }
       },
-      "EAST_FLOW_TRIPLE_2_SPLIT": {
+      "11EFT2": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_F_APP": [
-            "KORDF32"
-          ],
-          "KORD_H_APP": [
-            "KORDH32"
-          ],
-          "KORD_Z_APP": [
-            "KORDZ32"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_F_APP": ["KORDF32"],
+          "KORD_H_APP": ["KORDH32"],
+          "KORD_Z_APP": ["KORDZ32"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_TRIPLE_2"
-          ]
+          "KORD": ["EAST_FLOW_TRIPLE_2"]
         }
       },
-      "EAST_FLOW_NOISE_ABATEMENT": {
+      "1EFNA": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_NOISE_ABATEMENT"
-          ]
+          "KORD": ["EAST_FLOW_NOISE_ABATEMENT"]
         }
       },
-      "EAST_FLOW_NOISE_ABATEMENT_SPLIT": {
+      "9EFNA": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_Z_APP": [
-            "KORDZE1"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_Z_APP": ["KORDZE1"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "EAST_FLOW_NOISE_ABATEMENT"
-          ]
+          "KORD": ["EAST_FLOW_NOISE_ABATEMENT"]
         }
       },
-      "4S": {
+      "1-4S": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "4S"
-          ]
+          "KORD": ["4S"]
         }
       },
-      "4S_SPLIT": {
+      "9-4S": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_Z_APP": [
-            "KORDZ4S"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_Z_APP": ["KORDZ4S"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "4S"
-          ]
+          "KORD": ["4S"]
         }
       },
-      "22S": {
+      "1-22S": {
         "positions": {
-          "KORD_APP": [
-            "KORDAPP"
-          ]
+          "KORD_APP": ["KORDAPP"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "22S"
-          ]
+          "KORD": ["22S"]
         }
       },
-      "22S_SPLIT": {
+      "9-22S": {
         "positions": {
-          "KORD_FARMM_APP": [
-            "KORDFARM"
-          ],
-          "KORD_KUBBS_APP": [
-            "KORDKUBB"
-          ],
-          "KORD_PLANO_APP": [
-            "KORDPLAN"
-          ],
-          "KORD_OKK_APP": [
-            "KORDOKK"
-          ],
-          "KORD_N_DEP": [
-            "KORDNDEP"
-          ],
-          "KORD_S_DEP": [
-            "KORDSDEP"
-          ],
-          "KORD_W_DEP": [
-            "KORDWDEP"
-          ],
-          "KORD_E_DEP": [
-            "KORDEDEP"
-          ],
-          "KORD_Z_APP": [
-            "KORDZ22"
-          ]
+          "KORD_FARMM_APP": ["KORDFARM"],
+          "KORD_KUBBS_APP": ["KORDKUBB"],
+          "KORD_PLANO_APP": ["KORDPLAN"],
+          "KORD_OKK_APP": ["KORDOKK"],
+          "KORD_N_DEP": ["KORDNDEP"],
+          "KORD_S_DEP": ["KORDSDEP"],
+          "KORD_W_DEP": ["KORDWDEP"],
+          "KORD_E_DEP": ["KORDEDEP"],
+          "KORD_Z_APP": ["KORDZ22"]
         },
-        "airports": [
-          "KORD"
-        ],
+        "airports": ["KORD"],
         "valid_for_runways": {
-          "KORD": [
-            "22S"
-          ]
+          "KORD": ["22S"]
         }
       }
     },
     "KRFD_APP": {
       "1": {
         "positions": {
-          "KRFD_APP": [
-            "KRFDAPP"
-          ]
+          "KRFD_APP": ["KRFDAPP"]
         }
       }
     },
     "KSBN_APP": {
       "1": {
         "positions": {
-          "KSBN_APP": [
-            "KSBNAPP"
-          ]
+          "KSBN_APP": ["KSBNAPP"]
         }
       }
     },
     "KAZO_APP": {
       "1": {
         "positions": {
-          "KAZO_APP": [
-            "KAZOAPP"
-          ]
+          "KAZO_APP": ["KAZOAPP"]
         }
       }
     }

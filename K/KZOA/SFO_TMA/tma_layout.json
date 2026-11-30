@@ -2,157 +2,87 @@
   "schema": 3,
   "configurations": {
     "KSFO_APP": {
-      "1WEST": {
+      "1W": {
         "positions": {
-          "KSFO_APP": [
-            "KSFOAPP"
-          ]
+          "KSFO_APP": ["KSFOAPP"]
         },
-        "airports": [
-          "KSFO"
-        ],
+        "airports": ["KSFO"],
         "valid_for_runways": {
-          "KSFO": [
-            "WEST"
-          ]
+          "KSFO": ["WEST"]
         }
       },
-      "1WEST_SPLIT": {
+      "6W": {
         "positions": {
-          "KSFO_B_APP": [
-            "KSFOBLDR"
-          ],
-          "KSFO_N_APP": [
-            "KSFONILE"
-          ],
-          "KSFO_Z_APP": [
-            "KSFOCEDR"
-          ],
-          "KSFO_F_APP": [
-            "KSFOFOST"
-          ],
-          "KSFO_W_APP": [
-            "KSFOWOOD"
-          ],
-          "KSFO_D_APP": [
-            "KSFOSUTR"
-          ]
+          "KSFO_B_APP": ["KSFOBLDR"],
+          "KSFO_N_APP": ["KSFONILE"],
+          "KSFO_Z_APP": ["KSFOCEDR"],
+          "KSFO_F_APP": ["KSFOFOST"],
+          "KSFO_W_APP": ["KSFOWOOD"],
+          "KSFO_D_APP": ["KSFOSUTR"]
         },
-        "airports": [
-          "KSFO"
-        ],
+        "airports": ["KSFO"],
         "valid_for_runways": {
-          "KSFO": [
-            "WEST"
-          ]
+          "KSFO": ["WEST"]
         }
       },
-      "1SOUTHEAST": {
+      "1SE": {
         "positions": {
-          "KSFO_APP": [
-            "KSFOAPP"
-          ]
+          "KSFO_APP": ["KSFOAPP"]
         },
-        "airports": [
-          "KSFO"
-        ],
+        "airports": ["KSFO"],
         "valid_for_runways": {
-          "KSFO": [
-            "SOUTHEAST"
-          ]
+          "KSFO": ["SOUTHEAST"]
         }
       },
-      "1SOUTHEAST_SPLIT": {
+      "6SE": {
         "positions": {
-          "KSFO_B_APP": [
-            "KSFOBLDR"
-          ],
-          "KSFO_N_APP": [
-            "KSFONILE"
-          ],
-          "KSFO_Z_APP": [
-            "KSFOCEDR"
-          ],
-          "KSFO_F_APP": [
-            "KSFOFOST"
-          ],
-          "KSFO_W_APP": [
-            "KSFOWOOD"
-          ],
-          "KSFO_D_APP": [
-            "KSFOSUTR"
-          ]
+          "KSFO_B_APP": ["KSFOBLDR"],
+          "KSFO_N_APP": ["KSFONILE"],
+          "KSFO_Z_APP": ["KSFOCEDR"],
+          "KSFO_F_APP": ["KSFOFOST"],
+          "KSFO_W_APP": ["KSFOWOOD"],
+          "KSFO_D_APP": ["KSFOSUTR"]
         },
-        "airports": [
-          "KSFO"
-        ],
+        "airports": ["KSFO"],
         "valid_for_runways": {
-          "KSFO": [
-            "SOUTHEAST"
-          ]
+          "KSFO": ["SOUTHEAST"]
         }
       },
-      "1NIGHT_10": {
+      "1N10": {
         "positions": {
-          "KSFO_APP": [
-            "KSFOAPP"
-          ]
+          "KSFO_APP": ["KSFOAPP"]
         },
-        "airports": [
-          "KSFO"
-        ],
+        "airports": ["KSFO"],
         "valid_for_runways": {
-          "KSFO": [
-            "NIGHT_10"
-          ]
+          "KSFO": ["NIGHT_10"]
         }
       },
-      "1NIGHT_10_SPLIT": {
+      "6N10": {
         "positions": {
-          "KSFO_B_APP": [
-            "KSFOBLDR"
-          ],
-          "KSFO_N_APP": [
-            "KSFONILE"
-          ],
-          "KSFO_Z_APP": [
-            "KSFOCEDR"
-          ],
-          "KSFO_F_APP": [
-            "KSFOFOST"
-          ],
-          "KSFO_W_APP": [
-            "KSFOWOOD"
-          ],
-          "KSFO_D_APP": [
-            "KSFOSUTR"
-          ]
+          "KSFO_B_APP": ["KSFOBLDR"],
+          "KSFO_N_APP": ["KSFONILE"],
+          "KSFO_Z_APP": ["KSFOCEDR"],
+          "KSFO_F_APP": ["KSFOFOST"],
+          "KSFO_W_APP": ["KSFOWOOD"],
+          "KSFO_D_APP": ["KSFOSUTR"]
         },
-        "airports": [
-          "KSFO"
-        ],
+        "airports": ["KSFO"],
         "valid_for_runways": {
-          "KSFO": [
-            "NIGHT_10"
-          ]
+          "KSFO": ["NIGHT_10"]
         }
       }
     },
     "KOAK_APP": {
       "1": {
         "positions": {
-          "KOAK_APP": [
-            "KOAKAPP"
-          ]
+          "KOAK_APP": ["KOAKAPP"]
         }
       }
     },
     "KSJC_APP": {
       "1": {
         "positions": {
-          "KSJC_APP": [
-            "KSJCAPP"
-          ]
+          "KSJC_APP": ["KSJCAPP"]
         }
       }
     }
