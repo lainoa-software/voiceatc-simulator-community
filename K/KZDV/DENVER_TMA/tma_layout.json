@@ -4,29 +4,191 @@
     "KDEN_APP": {
       "NORTH_FLOW": {
         "positions": {
-          "KDEN_APP": ["KDENAPP"]
+          "KDEN_APP": [
+            "KDENAPP"
+          ]
         },
-        "airports": ["KDEN"],
+        "airports": [
+          "KDEN"
+        ],
         "valid_for_runways": {
-          "KDEN": ["NORTH_FLOW"]
+          "KDEN": [
+            "NORTH_FLOW"
+          ]
+        }
+      },
+      "NORTH_FLOW_SPLIT": {
+        "positions": {
+          "KDEN_AR1_APP": [
+            "KDENAR1"
+          ],
+          "KDEN_AR2_APP": [
+            "KDENAR2"
+          ],
+          "KDEN_AR3_APP": [
+            "KDENAR3"
+          ],
+          "KDEN_AR4_APP": [
+            "KDENAR4"
+          ],
+          "KDEN_DR1_APP": [
+            "KDENDR1"
+          ],
+          "KDEN_DR2_APP": [
+            "KDENDR2"
+          ],
+          "KDEN_DR3_APP": [
+            "KDENDR3"
+          ],
+          "KDEN_DR4_APP": [
+            "KDENDR4"
+          ],
+          "KDEN_FR1_APP": [
+            "KDENFR1N"
+          ],
+          "KDEN_FR2_APP": [
+            "KDENFR2N"
+          ]
+        },
+        "airports": [
+          "KDEN"
+        ],
+        "valid_for_runways": {
+          "KDEN": [
+            "NORTH_FLOW"
+          ]
         }
       },
       "SOUTH_FLOW": {
         "positions": {
-          "KDEN_APP": ["KDENAPP"]
+          "KDEN_APP": [
+            "KDENAPP"
+          ]
         },
-        "airports": ["KDEN"],
+        "airports": [
+          "KDEN"
+        ],
         "valid_for_runways": {
-          "KDEN": ["SOUTH_FLOW"]
+          "KDEN": [
+            "SOUTH_FLOW"
+          ]
+        }
+      },
+      "SOUTH_FLOW_SPLIT": {
+        "positions": {
+          "KDEN_AR1_APP": [
+            "KDENAR1"
+          ],
+          "KDEN_AR2_APP": [
+            "KDENAR2"
+          ],
+          "KDEN_AR3_APP": [
+            "KDENAR3"
+          ],
+          "KDEN_AR4_APP": [
+            "KDENAR4"
+          ],
+          "KDEN_DR1_APP": [
+            "KDENDR1"
+          ],
+          "KDEN_DR2_APP": [
+            "KDENDR2"
+          ],
+          "KDEN_DR3_APP": [
+            "KDENDR3"
+          ],
+          "KDEN_DR4_APP": [
+            "KDENDR4"
+          ],
+          "KDEN_FR1_APP": [
+            "KDENFR1S"
+          ],
+          "KDEN_FR2_APP": [
+            "KDENFR2S"
+          ]
+        },
+        "airports": [
+          "KDEN"
+        ],
+        "valid_for_runways": {
+          "KDEN": [
+            "SOUTH_FLOW"
+          ]
         }
       },
       "NIGHT_NORTH": {
         "positions": {
-          "KDEN_APP": ["KDENAPP"]
+          "KDEN_APP": [
+            "KDENAPP"
+          ]
         },
-        "airports": ["KDEN"],
+        "airports": [
+          "KDEN"
+        ],
         "valid_for_runways": {
-          "KDEN": ["NIGHT_NORTH"]
+          "KDEN": [
+            "NIGHT_NORTH"
+          ]
+        }
+      },
+      "NIGHT_NORTH_SPLIT": {
+        "positions": {
+          "KDEN_AR1_APP": [
+            "KDENAR1"
+          ],
+          "KDEN_AR2_APP": [
+            "KDENAR2"
+          ],
+          "KDEN_AR3_APP": [
+            "KDENAR3"
+          ],
+          "KDEN_AR4_APP": [
+            "KDENAR4"
+          ],
+          "KDEN_DR1_APP": [
+            "KDENDR1"
+          ],
+          "KDEN_DR2_APP": [
+            "KDENDR2"
+          ],
+          "KDEN_DR3_APP": [
+            "KDENDR3"
+          ],
+          "KDEN_DR4_APP": [
+            "KDENDR4"
+          ],
+          "KDEN_FR1_APP": [
+            "KDENFR1N"
+          ],
+          "KDEN_FR2_APP": [
+            "KDENFR2X"
+          ]
+        },
+        "airports": [
+          "KDEN"
+        ],
+        "valid_for_runways": {
+          "KDEN": [
+            "NIGHT_NORTH"
+          ]
+        }
+      }
+    },
+    "KCOS_APP": {
+      "1": {
+        "positions": {
+          "KCOS_APP": [
+            "KCOSAPP"
+          ]
+        }
+      }
+    },
+    "KCYS_APP": {
+      "1": {
+        "positions": {
+          "KCYS_APP": [
+            "KCYSAPP"
+          ]
         }
       }
     }

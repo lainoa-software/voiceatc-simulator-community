@@ -483,6 +483,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
             "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA",  # schema-3 config-level airports cover all 7 airports
             "K/KZAU/CHICAGO_ORD_TMA",            # schema-3 split configs add *_SPLIT positions for KORD
+            "K/KZDV/DENVER_TMA",                 # schema-3 split configs add *_SPLIT positions for KDEN
             "K/KZFW/DFW_TMA",                    # schema-3 split configs add *_SPLIT positions for KDFW
             "K/KZTL/ATLANTA_TMA",                # schema-3 config-level airports cover KATL+KPDK across 1/1_SPLIT
             "L/LE/LECB/LECB_W/BARCELONA_TMA",    # schema-2/3 limits LEBLCORE to served airports
@@ -523,6 +524,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "K/KZDC/WASHINGTON_DCA_TMA",  # split Mount Vernon sectors and IAD/BWI volumes
             "K/KZLA/LAX_TMA",          # split Area 2/Del Rey sectors and BUR/ONT/SNA volumes
             "K/KZAU/CHICAGO_ORD_TMA",  # split corner feeders, finals, and departure TRACON volumes
+            "K/KZDV/DENVER_TMA",       # split corner feeders, dual finals, and cardinal departure volumes
             "K/KZTL/ATLANTA_TMA",      # split feeder/final/departure TRACON volumes and satellite PDK added
             "K/KZFW/DFW_TMA",
             "K/KZSE/SEATTLE_TMA",
