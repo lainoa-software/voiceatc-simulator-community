@@ -478,6 +478,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "K/KZOA/SFO_TMA",              # split Area B/D seats and neighbour approach units
             "K/KZBW/BOSTON_TMA",           # split north/south/final/departure seats and KMHT neighbour
             "K/KZDC/WASHINGTON_DCA_TMA",   # split feeder/final/departure seats and IAD/BWI neighbours
+            "K/KZLA/LAX_TMA",              # split Feeder/Zuma/Downey/Manhattan seats and BUR/ONT/SNA neighbours
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",  # schema-3 config-level airports cover HKCTAE/W/HKTMAU
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
             "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA",  # schema-3 config-level airports cover all 7 airports
@@ -517,6 +518,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "K/KZOA/SFO_TMA",          # split Area B/D sectors and neighbour approach volumes
             "K/KZBW/BOSTON_TMA",       # split Boston approach/departure and Manchester volumes
             "K/KZDC/WASHINGTON_DCA_TMA",  # split Mount Vernon sectors and IAD/BWI volumes
+            "K/KZLA/LAX_TMA",          # split Area 2/Del Rey sectors and BUR/ONT/SNA volumes
             "K/KZFW/DFW_TMA",
             "K/KZSE/SEATTLE_TMA",
             "L/LE/LECB/LECB_E/PALMA_TMA",
