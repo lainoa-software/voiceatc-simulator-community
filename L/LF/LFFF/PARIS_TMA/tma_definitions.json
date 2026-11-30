@@ -4,12 +4,11 @@
     {
       "id": "LFPG_APP",
       "call_sign": "De Gaulle Approach",
-      "services": ["approach_radar"],
+      "services": [
+        "approach_radar"
+      ],
       "unassigned_frequencies": [
-        "118.155",
         "119.855",
-        "121.155",
-        "126.430",
         "126.580",
         "136.280"
       ]
@@ -17,10 +16,11 @@
     {
       "id": "LFPG_TWR",
       "call_sign": "De Gaulle Tower",
-      "services": ["tower"],
+      "services": [
+        "tower"
+      ],
       "airport": "LFPG",
       "unassigned_frequencies": [
-        "119.255",
         "118.655",
         "119.630",
         "120.655",
@@ -32,20 +32,99 @@
     {
       "id": "LFPO_APP",
       "call_sign": "Orly Approach",
-      "services": ["approach_radar"],
-      "unassigned_frequencies": ["124.455", "118.855", "120.855"]
+      "services": [
+        "approach_radar"
+      ],
+      "unassigned_frequencies": [
+        "124.455",
+        "118.855",
+        "120.855"
+      ]
     }
   ],
   "positions": [
     {
       "call_sign": "LFPG_APP",
       "unit": "LFPG_APP",
-      "frequency": "125.830"
+      "frequency": "125.830",
+      "roles": [
+        "feeder",
+        "final",
+        "departure"
+      ]
+    },
+    {
+      "call_sign": "LFPG_N_APP",
+      "unit": "LFPG_APP",
+      "frequency": "121.155",
+      "roles": [
+        "feeder"
+      ]
+    },
+    {
+      "call_sign": "LFPG_S_APP",
+      "unit": "LFPG_APP",
+      "frequency": "125.830",
+      "roles": [
+        "feeder"
+      ]
+    },
+    {
+      "call_sign": "LFPG_FN_APP",
+      "unit": "LFPG_APP",
+      "frequency": "126.430",
+      "roles": [
+        "final"
+      ]
+    },
+    {
+      "call_sign": "LFPG_FS_APP",
+      "unit": "LFPG_APP",
+      "frequency": "118.155",
+      "roles": [
+        "final"
+      ]
+    },
+    {
+      "call_sign": "LFPG_DN_APP",
+      "unit": "LFPG_APP",
+      "frequency": "124.355",
+      "roles": [
+        "departure"
+      ]
+    },
+    {
+      "call_sign": "LFPG_DS_APP",
+      "unit": "LFPG_APP",
+      "frequency": "133.380",
+      "roles": [
+        "departure"
+      ]
+    },
+    {
+      "call_sign": "LFPG_TWR",
+      "unit": "LFPG_TWR",
+      "frequency": "119.255",
+      "roles": [
+        "tower"
+      ]
     },
     {
       "call_sign": "LFPO_APP",
       "unit": "LFPO_APP",
-      "frequency": "123.880"
+      "frequency": "123.880",
+      "roles": [
+        "feeder",
+        "final",
+        "departure"
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "sector": "LFPGCTR",
+      "kind": "CTR",
+      "airport": "LFPG"
     }
   ]
 }

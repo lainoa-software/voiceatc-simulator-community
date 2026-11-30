@@ -1,0 +1,29 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZBW_CTR": {
+      "1": {
+        "positions": {
+          "KZBW_46": [
+            "KZBW46"
+          ],
+          "KZBW_37": [
+            "KZBW37"
+          ],
+          "KZBW_16": [
+            "KZBW16"
+          ],
+          "KZBW_18": [
+            "KZBW18"
+          ],
+          "KZBW_34": [
+            "KZBW34"
+          ],
+          "KZBW_36": [
+            "KZBW36"
+          ]
+        }
+      }
+    }
+  }
+}

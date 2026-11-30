@@ -2,7 +2,7 @@
   "schema": 3,
   "configurations": {
     "KLAX_APP": {
-      "1WEST": {
+      "1W": {
         "positions": {
           "KLAX_APP": ["KLAXAPP"]
         },
@@ -11,7 +11,19 @@
           "KLAX": ["WEST"]
         }
       },
-      "1EAST": {
+      "4W": {
+        "positions": {
+          "KLAX_F_APP": ["KLAXFED"],
+          "KLAX_Z_APP": ["KLAXZUM"],
+          "KLAX_D_APP": ["KLAXFIN"],
+          "KLAX_S_DEP": ["KLAXDEP"]
+        },
+        "airports": ["KLAX", "KLGB"],
+        "valid_for_runways": {
+          "KLAX": ["WEST"]
+        }
+      },
+      "1E": {
         "positions": {
           "KLAX_APP": ["KLAXAPP"]
         },
@@ -20,7 +32,19 @@
           "KLAX": ["EAST"]
         }
       },
-      "1OVER_OCEAN": {
+      "4E": {
+        "positions": {
+          "KLAX_F_APP": ["KLAXFED"],
+          "KLAX_Z_APP": ["KLAXZUM"],
+          "KLAX_D_APP": ["KLAXFIN"],
+          "KLAX_S_DEP": ["KLAXDEP"]
+        },
+        "airports": ["KLAX", "KLGB"],
+        "valid_for_runways": {
+          "KLAX": ["EAST"]
+        }
+      },
+      "1OO": {
         "positions": {
           "KLAX_APP": ["KLAXAPP"]
         },
@@ -29,13 +53,58 @@
           "KLAX": ["OVER_OCEAN"]
         }
       },
-      "1NIGHT_INBOARD": {
+      "4OO": {
+        "positions": {
+          "KLAX_F_APP": ["KLAXFED"],
+          "KLAX_Z_APP": ["KLAXZUM"],
+          "KLAX_D_APP": ["KLAXFIN"],
+          "KLAX_S_DEP": ["KLAXDEP"]
+        },
+        "airports": ["KLAX", "KLGB"],
+        "valid_for_runways": {
+          "KLAX": ["OVER_OCEAN"]
+        }
+      },
+      "1NI": {
         "positions": {
           "KLAX_APP": ["KLAXAPP"]
         },
         "airports": ["KLAX", "KLGB"],
         "valid_for_runways": {
           "KLAX": ["NIGHT_INBOARD"]
+        }
+      },
+      "4NI": {
+        "positions": {
+          "KLAX_F_APP": ["KLAXFED"],
+          "KLAX_Z_APP": ["KLAXZUM"],
+          "KLAX_D_APP": ["KLAXFIN"],
+          "KLAX_S_DEP": ["KLAXDEP"]
+        },
+        "airports": ["KLAX", "KLGB"],
+        "valid_for_runways": {
+          "KLAX": ["NIGHT_INBOARD"]
+        }
+      }
+    },
+    "KBUR_APP": {
+      "1": {
+        "positions": {
+          "KBUR_APP": ["KBURAPP"]
+        }
+      }
+    },
+    "KONT_APP": {
+      "1": {
+        "positions": {
+          "KONT_APP": ["KONTAPP"]
+        }
+      }
+    },
+    "KSNA_APP": {
+      "1": {
+        "positions": {
+          "KSNA_APP": ["KSNAAPP"]
         }
       }
     }

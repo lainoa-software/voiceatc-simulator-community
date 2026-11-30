@@ -4,38 +4,150 @@
     {
       "id": "KZSE_CTR",
       "call_sign": "Seattle Center",
-      "services": ["center"],
+      "services": [
+        "center"
+      ],
       "unassigned_frequencies": [
-        "135.450",
-        "118.550",
-        "118.625",
         "119.225",
-        "119.650",
-        "120.300",
-        "121.350",
-        "123.950",
-        "124.200",
-        "124.750",
-        "124.850",
-        "125.100",
-        "125.800",
-        "126.100",
-        "126.150",
-        "126.600",
-        "127.050",
-        "127.550",
-        "127.600",
-        "128.150",
-        "128.300",
-        "128.450",
-        "132.075",
-        "132.600",
-        "134.900",
-        "134.950",
-        "135.150",
-        "135.350"
+        "124.750"
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "KZSE_01_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "120.300"
+    },
+    {
+      "call_sign": "KZSE_02_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "128.300"
+    },
+    {
+      "call_sign": "KZSE_03_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "125.100"
+    },
+    {
+      "call_sign": "KZSE_04_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "124.200"
+    },
+    {
+      "call_sign": "KZSE_05_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "128.150"
+    },
+    {
+      "call_sign": "KZSE_06_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "125.800"
+    },
+    {
+      "call_sign": "KZSE_07_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "128.450"
+    },
+    {
+      "call_sign": "KZSE_08_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "123.950"
+    },
+    {
+      "call_sign": "KZSE_09_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "132.600"
+    },
+    {
+      "call_sign": "KZSE_10_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "127.600"
+    },
+    {
+      "call_sign": "KZSE_11_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "119.650"
+    },
+    {
+      "call_sign": "KZSE_12_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "134.950"
+    },
+    {
+      "call_sign": "KZSE_13_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "135.350"
+    },
+    {
+      "call_sign": "KZSE_14_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "134.900"
+    },
+    {
+      "call_sign": "KZSE_15_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "135.150"
+    },
+    {
+      "call_sign": "KZSE_16_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "135.450"
+    },
+    {
+      "call_sign": "KZSE_18_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "126.100"
+    },
+    {
+      "call_sign": "KZSE_30_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "124.850"
+    },
+    {
+      "call_sign": "KZSE_31_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "127.050"
+    },
+    {
+      "call_sign": "KZSE_32_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "126.600"
+    },
+    {
+      "call_sign": "KZSE_34_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "119.650"
+    },
+    {
+      "call_sign": "KZSE_35_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "126.150"
+    },
+    {
+      "call_sign": "KZSE_36_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "127.550"
+    },
+    {
+      "call_sign": "KZSE_42_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "132.075"
+    },
+    {
+      "call_sign": "KZSE_46_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "121.350"
+    },
+    {
+      "call_sign": "KZSE_47_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "118.550"
+    },
+    {
+      "call_sign": "KZSE_48_CTR",
+      "unit": "KZSE_CTR",
+      "frequency": "118.625"
+    }
+  ]
 }

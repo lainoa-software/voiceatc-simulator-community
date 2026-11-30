@@ -1,0 +1,26 @@
+{
+  "schema": 3,
+  "configurations": {
+    "LSAS_CTR": {
+      "1": {
+        "positions": {
+          "LSAS_SZE_CTR": [
+            "LSASSZE"
+          ],
+          "LSAS_SZN_CTR": [
+            "LSASSZN"
+          ],
+          "LSAS_SZS_CTR": [
+            "LSASSZS"
+          ],
+          "LSAS_SZW_CTR": [
+            "LSASSZW"
+          ],
+          "LSAS_SC_CTR": [
+            "LSASSC"
+          ]
+        }
+      }
+    }
+  }
+}

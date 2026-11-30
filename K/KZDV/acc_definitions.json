@@ -4,9 +4,10 @@
     {
       "id": "KZDV_CTR",
       "call_sign": "Denver Center",
-      "services": ["center"],
+      "services": [
+        "center"
+      ],
       "unassigned_frequencies": [
-        "120.575",
         "118.225",
         "118.475",
         "118.575",
@@ -17,12 +18,10 @@
         "124.775",
         "125.350",
         "125.675",
-        "125.900",
         "125.925",
         "126.325",
         "126.500",
         "126.725",
-        "126.875",
         "127.025",
         "127.075",
         "127.100",
@@ -30,8 +29,6 @@
         "127.650",
         "127.950",
         "128.325",
-        "128.375",
-        "128.650",
         "132.100",
         "132.175",
         "132.225",
@@ -43,7 +40,6 @@
         "133.425",
         "133.525",
         "133.675",
-        "133.950",
         "134.500",
         "134.575",
         "134.950",
@@ -54,5 +50,36 @@
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "KZDV_21_CTR",
+      "unit": "KZDV_CTR",
+      "frequency": "125.900"
+    },
+    {
+      "call_sign": "KZDV_06_CTR",
+      "unit": "KZDV_CTR",
+      "frequency": "128.650"
+    },
+    {
+      "call_sign": "KZDV_41_CTR",
+      "unit": "KZDV_CTR",
+      "frequency": "128.375"
+    },
+    {
+      "call_sign": "KZDV_07_CTR",
+      "unit": "KZDV_CTR",
+      "frequency": "133.950"
+    },
+    {
+      "call_sign": "KZDV_16_CTR",
+      "unit": "KZDV_CTR",
+      "frequency": "120.575"
+    },
+    {
+      "call_sign": "KZDV_61_CTR",
+      "unit": "KZDV_CTR",
+      "frequency": "126.875"
+    }
+  ]
 }

@@ -467,19 +467,34 @@ class SectorLegacyProjectionTests(unittest.TestCase):
 
         # Named intentional schema-3 / patch-0006 differences for sector_influence.json (all other 120 match exactly):
         intentional_influence_diffs = {
+            "E/ED/EDGG/FRANKFURT_MAIN_TMA",  # adds split DFAN/DFAS and neighbours EDDS_APP/EDDL_APP
             "E/ED/EDMM/EDDM_TMA",          # schema-3 config-level airports widen DMN*/DMS*
             "E/ED/EDMM/EDDN_TMA",          # schema-3 config-level airports widen FRK2 to EDQM
             "E/ED/EDWW/BERLIN_TMA",        # schema-2/3 runway-qualified sector IDs replace DBDN1/2, DBDS1/2
             "E/ED/EDWW/HAMBURG_TMA",       # schema-2/3 adds HAMW
+            "E/EH/EHAA/AMSTERDAM_TMA",     # adds split FD1/FD2/AR1/AR2 and neighbour EHLE_APP
             "E/EG/EGTT/LONDON_TMA",        # the 09 flow works its own EGLLINT09 sector
+            "K/KZNY/JFK_TMA",              # split feeder/final/departure and neighbour approach units
+            "K/KZOA/SFO_TMA",              # split Area B/D seats and neighbour approach units
+            "K/KZBW/BOSTON_TMA",           # split north/south/final/departure seats and KMHT neighbour
+            "K/KZDC/WASHINGTON_DCA_TMA",   # split feeder/final/departure seats and IAD/BWI neighbours
+            "K/KZLA/LAX_TMA",              # split Feeder/Zuma/Downey/Manhattan seats and BUR/ONT/SNA neighbours
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",  # schema-3 config-level airports cover HKCTAE/W/HKTMAU
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
             "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA",  # schema-3 config-level airports cover all 7 airports
+            "K/KZAU/CHICAGO_ORD_TMA",            # schema-3 split configs add *_SPLIT positions for KORD
+            "K/KZDV/DENVER_TMA",                 # schema-3 split configs add *_SPLIT positions for KDEN
+            "K/KZFW/DFW_TMA",                    # schema-3 split configs add *_SPLIT positions for KDFW
+            "K/KZSE/SEATTLE_TMA",                # schema-3 split configs add *_SPLIT positions for KSEA
+            "K/KZTL/ATLANTA_TMA",                # schema-3 config-level airports cover KATL+KPDK across 1/1_SPLIT
             "L/LE/LECB/LECB_W/BARCELONA_TMA",    # schema-2/3 limits LEBLCORE to served airports
             "L/LE/LECB/LECB_E/PALMA_TMA",        # schema-3 config-level airports cover LEIB/LEMH/LEPA
             "L/LE/LECM/LECM_R2/MADRID_TMA",      # schema-2/3 serves LEMD and includes LEMDALS
             "L/LE/LECM/LECS/SEVILLA_TMA",        # schema-3 config-level airports widen LECSASN to LEJR
             "L/LF/LFFF/PARIS_TMA",               # schema-2/3 includes LFPOAPP
+            "L/LI/LIRR/ROME_TMA",                # split director/feeder/departure seats
+            "L/LO/LOVV/VIENNA_TMA",              # split sectorized director/feeder seats
+            "L/LS/LSAS/ZURICH_TMA",              # split feeder/final/departure seats
             "L/LT/LTBB/ISTANBUL_TMA",            # schema-2/3 includes SAD/SCF/SED/SWD splits
             "V/VA/VABF/MUMBAI_TMA",              # schema-2/3 moves VABF_*_CTR centres to ACC
             "V/VT/VTBB/Bangkok_TMA",             # schema-3 config-level airports cover VTBD+VTBS
@@ -497,19 +512,31 @@ class SectorLegacyProjectionTests(unittest.TestCase):
 
         # Normalized sector_definitions comparison under force_generate=True (all other 127 match):
         intentional_sd_diffs = {
+            "E/ED/EDGG/FRANKFURT_MAIN_TMA",  # adds split North/South 07/25 approach sectors
             "E/ED/EDGG/MUENSTER_OSNABRUECK_TMA",
             "E/ED/EDMM/EDDM_TMA",  # Munich returns to Korbinian Schmidt's outline (#337 replaced it)
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",
+            "E/EH/EHAA/AMSTERDAM_TMA",  # adds split arrival/approach sectors and EHAMCTR; EHAA ACC moves to FIR
             "E/ES/ESAA/ESOS_Y/ESOS_APP",
             "E/EG/EGTT/LONDON_TMA",  # the Heathrow seats work the director area; TMA 1 above goes to the LTMA
             "K/KZNY/JFK_TMA",          # 33 stepped TRACON volumes replace single flat volume
+            "K/KZOA/SFO_TMA",          # split Area B/D sectors and neighbour approach volumes
+            "K/KZBW/BOSTON_TMA",       # split Boston approach/departure and Manchester volumes
+            "K/KZDC/WASHINGTON_DCA_TMA",  # split Mount Vernon sectors and IAD/BWI volumes
+            "K/KZLA/LAX_TMA",          # split Area 2/Del Rey sectors and BUR/ONT/SNA volumes
+            "K/KZAU/CHICAGO_ORD_TMA",  # split corner feeders, finals, and departure TRACON volumes
+            "K/KZDV/DENVER_TMA",       # split corner feeders, dual finals, and cardinal departure volumes
+            "K/KZTL/ATLANTA_TMA",      # split feeder/final/departure TRACON volumes and satellite PDK added
             "K/KZFW/DFW_TMA",
             "K/KZSE/SEATTLE_TMA",
             "L/LE/LECB/LECB_E/PALMA_TMA",
             "L/LE/LECB/LECB_W/BARCELONA_TMA",
             "L/LE/LECB/LECB_W/VALENCIA_TMA",     # 11 stepped LECLSUW volumes replace single volume
             "L/LE/LECM/LECM_R2/MADRID_TMA",
+            "L/LF/LFFF/PARIS_TMA",  # adds split arrival/final/departure sectors and LFPGCTR; LFFF ACC moves to FIR
+            "L/LI/LIRR/ROME_TMA",    # split director/feeder/departure volumes and LIRF/LIRA tower zones
             "L/LO/LOVV/VIENNA_TMA",  # Vienna returns to Willek10's outline (#337 replaced it)
+            "L/LS/LSAS/ZURICH_TMA",  # split arrival/departure/final volumes and LSZH tower zone
             "L/LT/LTBB/ISTANBUL_TMA",
         }
 

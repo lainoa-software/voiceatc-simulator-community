@@ -4,24 +4,20 @@
     {
       "id": "KZAU_CTR",
       "call_sign": "Chicago Center",
-      "services": ["center"],
+      "services": [
+        "center"
+      ],
       "unassigned_frequencies": [
-        "120.350",
         "118.150",
         "118.225",
-        "118.550",
-        "118.750",
         "119.225",
         "119.850",
         "119.950",
-        "120.125",
         "120.225",
         "120.975",
         "121.050",
-        "121.275",
         "121.375",
         "123.750",
-        "123.825",
         "123.850",
         "124.550",
         "124.725",
@@ -31,42 +27,27 @@
         "125.100",
         "125.225",
         "125.375",
-        "125.575",
         "125.625",
         "125.975",
-        "126.125",
         "126.275",
-        "126.325",
         "126.425",
-        "126.475",
-        "126.875",
         "127.050",
         "127.325",
         "127.550",
         "127.625",
-        "127.775",
-        "128.400",
         "128.500",
         "128.525",
         "128.650",
         "132.100",
-        "132.225",
         "132.275",
         "132.500",
         "132.625",
         "132.800",
         "132.950",
-        "133.200",
-        "133.300",
-        "133.350",
         "133.625",
-        "133.950",
         "134.025",
         "134.200",
         "134.325",
-        "134.825",
-        "134.875",
-        "135.150",
         "135.450",
         "135.550",
         "135.600",
@@ -76,5 +57,101 @@
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "KZAU_25_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "126.125"
+    },
+    {
+      "call_sign": "KZAU_26_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "133.200"
+    },
+    {
+      "call_sign": "KZAU_35_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "134.875"
+    },
+    {
+      "call_sign": "KZAU_36_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "126.325"
+    },
+    {
+      "call_sign": "KZAU_44_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "120.125"
+    },
+    {
+      "call_sign": "KZAU_46_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "121.275"
+    },
+    {
+      "call_sign": "KZAU_51_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "135.150"
+    },
+    {
+      "call_sign": "KZAU_52_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "132.225"
+    },
+    {
+      "call_sign": "KZAU_55_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "118.750"
+    },
+    {
+      "call_sign": "KZAU_60_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "126.875"
+    },
+    {
+      "call_sign": "KZAU_62_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "123.825"
+    },
+    {
+      "call_sign": "KZAU_63_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "133.950"
+    },
+    {
+      "call_sign": "KZAU_64_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "133.300"
+    },
+    {
+      "call_sign": "KZAU_74_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "133.350"
+    },
+    {
+      "call_sign": "KZAU_75_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "127.775"
+    },
+    {
+      "call_sign": "KZAU_77_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "134.825"
+    },
+    {
+      "call_sign": "KZAU_81_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "120.350"
+    },
+    {
+      "call_sign": "KZAU_89_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "126.475"
+    },
+    {
+      "call_sign": "KZAU_94_CTR",
+      "unit": "KZAU_CTR",
+      "frequency": "125.575"
+    }
+  ]
 }

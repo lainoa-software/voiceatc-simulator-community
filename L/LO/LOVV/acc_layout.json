@@ -1,0 +1,26 @@
+{
+  "schema": 3,
+  "configurations": {
+    "LOVV_CTR": {
+      "1": {
+        "positions": {
+          "LOVV_E_CTR": [
+            "LOVVE"
+          ],
+          "LOVV_EU_CTR": [
+            "LOVVEU"
+          ],
+          "LOVV_N_CTR": [
+            "LOVVN"
+          ],
+          "LOVV_B_CTR": [
+            "LOVVB"
+          ],
+          "LOVV_S_CTR": [
+            "LOVVS"
+          ]
+        }
+      }
+    }
+  }
+}

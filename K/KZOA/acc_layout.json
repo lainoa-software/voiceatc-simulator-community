@@ -1,0 +1,77 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZOA_CTR": {
+      "1": {
+        "positions": {
+          "KZOA_10": [
+            "KZOA10"
+          ],
+          "KZOA_11": [
+            "KZOA11"
+          ],
+          "KZOA_13": [
+            "KZOA13"
+          ],
+          "KZOA_14": [
+            "KZOA14"
+          ],
+          "KZOA_15": [
+            "KZOA15"
+          ],
+          "KZOA_16": [
+            "KZOA16"
+          ],
+          "KZOA_22": [
+            "KZOA22"
+          ],
+          "KZOA_29": [
+            "KZOA29"
+          ],
+          "KZOA_30": [
+            "KZOA30"
+          ],
+          "KZOA_31": [
+            "KZOA31"
+          ],
+          "KZOA_32": [
+            "KZOA32"
+          ],
+          "KZOA_33": [
+            "KZOA33"
+          ],
+          "KZOA_34": [
+            "KZOA34"
+          ],
+          "KZOA_35": [
+            "KZOA35"
+          ],
+          "KZOA_36": [
+            "KZOA36"
+          ],
+          "KZOA_40": [
+            "KZOA40"
+          ],
+          "KZOA_41": [
+            "KZOA41"
+          ],
+          "KZOA_42": [
+            "KZOA42"
+          ],
+          "KZOA_43": [
+            "KZOA43"
+          ],
+          "KZOA_44": [
+            "KZOA44"
+          ],
+          "KZOA_45": [
+            "KZOA45"
+          ],
+          "KZOA_46": [
+            "KZOA46"
+          ]
+        }
+      }
+    }
+  }
+}

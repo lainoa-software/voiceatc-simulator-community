@@ -302,6 +302,34 @@
       "to": "LEBLAPP",
       "departs": ["LERS"],
       "level": "A050"
+    },
+    {
+      "name": "LEBL_ARR_1_FIN",
+      "from": "LEBL_1_APP",
+      "to": "LEBL_F_APP",
+      "arrives": ["LEBL"],
+      "level": "A050"
+    },
+    {
+      "name": "LEBL_ARR_2_FIN",
+      "from": "LEBL_2_APP",
+      "to": "LEBL_F_APP",
+      "arrives": ["LEBL"],
+      "level": "A050"
+    },
+    {
+      "name": "LEBL_ARR_3_FIN",
+      "from": "LEBL_3_APP",
+      "to": "LEBL_F_APP",
+      "arrives": ["LEBL"],
+      "level": "A050"
+    },
+    {
+      "name": "LEBL_ARR_4_FIN",
+      "from": "LEBL_4_APP",
+      "to": "LEBL_F_APP",
+      "arrives": ["LEBL"],
+      "level": "A050"
     }
   ]
 }

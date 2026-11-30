@@ -2,7 +2,7 @@
   "schema": 3,
   "configurations": {
     "KDFW_APP": {
-      "SOUTH_EAST": {
+      "1SE": {
         "positions": {
           "KDFW_APP": ["KDFWAPP"]
         },
@@ -11,7 +11,20 @@
           "KDFW": ["SOUTH_EAST"]
         }
       },
-      "SOUTH_WEST": {
+      "5SE": {
+        "positions": {
+          "KDFW_FE_APP": ["KDFWFE"],
+          "KDFW_FW_APP": ["KDFWFW"],
+          "KDFW_AR1_APP": ["KDFWARS"],
+          "KDFW_DR1_APP": ["KDFWDR1"],
+          "KDFW_DR2_APP": ["KDFWDR2"]
+        },
+        "airports": ["KDFW"],
+        "valid_for_runways": {
+          "KDFW": ["SOUTH_EAST"]
+        }
+      },
+      "1SW": {
         "positions": {
           "KDFW_APP": ["KDFWAPP"]
         },
@@ -20,7 +33,20 @@
           "KDFW": ["SOUTH_WEST"]
         }
       },
-      "NORTH_EAST": {
+      "5SW": {
+        "positions": {
+          "KDFW_FE_APP": ["KDFWFE"],
+          "KDFW_FW_APP": ["KDFWFW"],
+          "KDFW_AR3_APP": ["KDFWAWS"],
+          "KDFW_DR1_APP": ["KDFWDR1"],
+          "KDFW_DR2_APP": ["KDFWDR2"]
+        },
+        "airports": ["KDFW"],
+        "valid_for_runways": {
+          "KDFW": ["SOUTH_WEST"]
+        }
+      },
+      "1NE": {
         "positions": {
           "KDFW_APP": ["KDFWAPP"]
         },
@@ -29,13 +55,67 @@
           "KDFW": ["NORTH_EAST"]
         }
       },
-      "NORTH_WEST": {
+      "5NE": {
+        "positions": {
+          "KDFW_FE_APP": ["KDFWFE"],
+          "KDFW_FW_APP": ["KDFWFW"],
+          "KDFW_AR1_APP": ["KDFWARN"],
+          "KDFW_DR1_APP": ["KDFWDR1"],
+          "KDFW_DR2_APP": ["KDFWDR2"]
+        },
+        "airports": ["KDFW"],
+        "valid_for_runways": {
+          "KDFW": ["NORTH_EAST"]
+        }
+      },
+      "1NW": {
         "positions": {
           "KDFW_APP": ["KDFWAPP"]
         },
         "airports": ["KDFW"],
         "valid_for_runways": {
           "KDFW": ["NORTH_WEST"]
+        }
+      },
+      "5NW": {
+        "positions": {
+          "KDFW_FE_APP": ["KDFWFE"],
+          "KDFW_FW_APP": ["KDFWFW"],
+          "KDFW_AR3_APP": ["KDFWAWN"],
+          "KDFW_DR1_APP": ["KDFWDR1"],
+          "KDFW_DR2_APP": ["KDFWDR2"]
+        },
+        "airports": ["KDFW"],
+        "valid_for_runways": {
+          "KDFW": ["NORTH_WEST"]
+        }
+      }
+    },
+    "KACT_APP": {
+      "1": {
+        "positions": {
+          "KACT_APP": ["KACTAPP"]
+        }
+      }
+    },
+    "KGGG_APP": {
+      "1": {
+        "positions": {
+          "KGGG_APP": ["KGGGAPP"]
+        }
+      }
+    },
+    "KSPS_APP": {
+      "1": {
+        "positions": {
+          "KSPS_APP": ["KSPSAPP"]
+        }
+      }
+    },
+    "KGRK_APP": {
+      "1": {
+        "positions": {
+          "KGRK_APP": ["KGRKAPP"]
         }
       }
     }

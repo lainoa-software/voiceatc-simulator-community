@@ -246,7 +246,7 @@ def _schema3_layouts(
                 apt = str(owner_unit.get("airport", "")).strip().upper()
                 if apt:
                     cfg_airports = [apt]
-                elif len(served) == 1:
+                else:
                     cfg_airports = list(served)
             positions_out: list[dict] = []
             zone_positions_out: list[dict] = []

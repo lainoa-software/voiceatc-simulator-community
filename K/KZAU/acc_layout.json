@@ -1,0 +1,68 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZAU_CTR": {
+      "1": {
+        "positions": {
+          "KZAU_25_CTR": [
+            "KZAU25"
+          ],
+          "KZAU_26_CTR": [
+            "KZAU26"
+          ],
+          "KZAU_35_CTR": [
+            "KZAU35"
+          ],
+          "KZAU_36_CTR": [
+            "KZAU36"
+          ],
+          "KZAU_44_CTR": [
+            "KZAU44"
+          ],
+          "KZAU_46_CTR": [
+            "KZAU46"
+          ],
+          "KZAU_51_CTR": [
+            "KZAU51"
+          ],
+          "KZAU_52_CTR": [
+            "KZAU52"
+          ],
+          "KZAU_55_CTR": [
+            "KZAU55"
+          ],
+          "KZAU_60_CTR": [
+            "KZAU60"
+          ],
+          "KZAU_62_CTR": [
+            "KZAU62"
+          ],
+          "KZAU_63_CTR": [
+            "KZAU63"
+          ],
+          "KZAU_64_CTR": [
+            "KZAU64"
+          ],
+          "KZAU_74_CTR": [
+            "KZAU74"
+          ],
+          "KZAU_75_CTR": [
+            "KZAU75"
+          ],
+          "KZAU_77_CTR": [
+            "KZAU77"
+          ],
+          "KZAU_81_CTR": [
+            "KZAU81"
+          ],
+          "KZAU_89_CTR": [
+            "KZAU89"
+          ],
+          "KZAU_94_CTR": [
+            "KZAU94"
+          ]
+        }
+      }
+    }
+  }
+}
