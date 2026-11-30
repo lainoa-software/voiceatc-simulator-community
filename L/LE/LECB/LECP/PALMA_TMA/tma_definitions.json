@@ -170,6 +170,93 @@
       "roles": ["feeder", "final", "departure"],
       "airports": ["LEIB", "LEMH"],
       "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPAPM",
+      "unit": "LEPAAPP",
+      "frequency": "119.155",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEPA", "LEMH"]
+    },
+    {
+      "call_sign": "LECPF12",
+      "unit": "LEPAAPP",
+      "frequency": "118.955",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LECPF2M",
+      "unit": "LEPAAPP",
+      "frequency": "119.405",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEPA", "LEMH"]
+    },
+    {
+      "call_sign": "LECPGIX",
+      "unit": "LEPAAPP",
+      "frequency": "121.300",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEIB"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPGTI",
+      "unit": "LEPAAPP",
+      "frequency": "129.255",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEIB"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPGIRE",
+      "unit": "LEPAAPP",
+      "frequency": "121.300",
+      "roles": ["center"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPGIRW",
+      "unit": "LEPAAPP",
+      "frequency": "121.300",
+      "roles": ["center"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPTMX",
+      "unit": "LEPAAPP",
+      "frequency": "129.255",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEMH"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPIRE",
+      "unit": "LEPAAPP",
+      "frequency": "118.125",
+      "roles": ["center"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPIRW",
+      "unit": "LEPAAPP",
+      "frequency": "118.125",
+      "roles": ["center"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPMAX",
+      "unit": "LEPAAPP",
+      "frequency": "120.700",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEMH"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPMRX",
+      "unit": "LEPAAPP",
+      "frequency": "120.700",
+      "roles": ["center"],
+      "map_kind": "center"
     }
   ],
   "zones": [
