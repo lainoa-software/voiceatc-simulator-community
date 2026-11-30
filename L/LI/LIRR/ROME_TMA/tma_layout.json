@@ -4,11 +4,129 @@
     "LIRF_APP": {
       "1": {
         "positions": {
-          "LIRF_APP": ["LIRFAPP"]
+          "LIRF_APP": [
+            "LIRFAPP"
+          ]
         },
-        "airports": ["LIRF", "LIRA"],
+        "airports": [
+          "LIRF",
+          "LIRA"
+        ],
         "valid_for_runways": {
-          "LIRF": ["SOUTH", "NORTH"]
+          "LIRF": [
+            "SOUTH",
+            "NORTH"
+          ]
+        }
+      },
+      "SOUTH_SPLIT": {
+        "positions": {
+          "LIRF_E_APP": [
+            "LIRFE_SOUTH"
+          ],
+          "LIRF_W_APP": [
+            "LIRFW_SOUTH"
+          ],
+          "LIRF_DEP": [
+            "LIRFD_SOUTH"
+          ],
+          "LIRF_FE_APP": [
+            "LIRFFE_SOUTH"
+          ],
+          "LIRF_FW_APP": [
+            "LIRFFW_SOUTH"
+          ]
+        },
+        "airports": [
+          "LIRF",
+          "LIRA"
+        ],
+        "valid_for_runways": {
+          "LIRF": [
+            "SOUTH"
+          ]
+        }
+      },
+      "NORTH_SPLIT": {
+        "positions": {
+          "LIRF_E_APP": [
+            "LIRFE_NORTH"
+          ],
+          "LIRF_W_APP": [
+            "LIRFW_NORTH"
+          ],
+          "LIRF_DEP": [
+            "LIRFD_NORTH"
+          ],
+          "LIRF_FE_APP": [
+            "LIRFFE_NORTH"
+          ],
+          "LIRF_FW_APP": [
+            "LIRFFW_NORTH"
+          ]
+        },
+        "airports": [
+          "LIRF",
+          "LIRA"
+        ],
+        "valid_for_runways": {
+          "LIRF": [
+            "NORTH"
+          ]
+        }
+      }
+    },
+    "LIRF_TWR": {
+      "1": {
+        "positions": {
+          "LIRF_TWR": [
+            "LIRFCTR"
+          ]
+        }
+      }
+    },
+    "LIRA_TWR": {
+      "1": {
+        "positions": {
+          "LIRA_TWR": [
+            "LIRAATZ"
+          ]
+        }
+      }
+    },
+    "LIRL_APP": {
+      "1": {
+        "positions": {
+          "LIRL_APP": [
+            "LIRLAPP"
+          ]
+        }
+      }
+    },
+    "LIRH_APP": {
+      "1": {
+        "positions": {
+          "LIRH_APP": [
+            "LIRHAPP"
+          ]
+        }
+      }
+    },
+    "LIRZ_APP": {
+      "1": {
+        "positions": {
+          "LIRZ_APP": [
+            "LIRZAPP"
+          ]
+        }
+      }
+    },
+    "LIRS_APP": {
+      "1": {
+        "positions": {
+          "LIRS_APP": [
+            "LIRSAPP"
+          ]
         }
       }
     }
