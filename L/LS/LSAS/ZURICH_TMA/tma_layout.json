@@ -4,11 +4,118 @@
     "LSZH_APP": {
       "1": {
         "positions": {
-          "LSZH_APP": ["LSZHAPP"]
+          "LSZH_APP": [
+            "LSZHAPP"
+          ]
         },
-        "airports": ["LSZH"],
+        "airports": [
+          "LSZH"
+        ],
         "valid_for_runways": {
-          "LSZH": ["DAY", "MORNING", "EVENING"]
+          "LSZH": [
+            "DAY",
+            "MORNING",
+            "EVENING"
+          ]
+        }
+      },
+      "DAY_SPLIT": {
+        "positions": {
+          "LSZH_E_APP": [
+            "LSZHE_14"
+          ],
+          "LSZH_W_APP": [
+            "LSZHW_14"
+          ],
+          "LSZH_DEP": [
+            "LSZHD_14"
+          ],
+          "LSZH_F_APP": [
+            "LSZHF_14"
+          ]
+        },
+        "airports": [
+          "LSZH"
+        ],
+        "valid_for_runways": {
+          "LSZH": [
+            "DAY"
+          ]
+        }
+      },
+      "MORNING_SPLIT": {
+        "positions": {
+          "LSZH_E_APP": [
+            "LSZHE_34"
+          ],
+          "LSZH_W_APP": [
+            "LSZHW_34"
+          ],
+          "LSZH_DEP": [
+            "LSZHD_34"
+          ],
+          "LSZH_F_APP": [
+            "LSZHF_34"
+          ]
+        },
+        "airports": [
+          "LSZH"
+        ],
+        "valid_for_runways": {
+          "LSZH": [
+            "MORNING"
+          ]
+        }
+      },
+      "EVENING_SPLIT": {
+        "positions": {
+          "LSZH_E_APP": [
+            "LSZHE_28"
+          ],
+          "LSZH_W_APP": [
+            "LSZHW_28"
+          ],
+          "LSZH_DEP": [
+            "LSZHD_28"
+          ],
+          "LSZH_F_APP": [
+            "LSZHF_28"
+          ]
+        },
+        "airports": [
+          "LSZH"
+        ],
+        "valid_for_runways": {
+          "LSZH": [
+            "EVENING"
+          ]
+        }
+      }
+    },
+    "LSZH_TWR": {
+      "1": {
+        "positions": {
+          "LSZH_TWR": [
+            "LSZHATZ"
+          ]
+        }
+      }
+    },
+    "LSZB_APP": {
+      "1": {
+        "positions": {
+          "LSZB_APP": [
+            "LSZBAPP"
+          ]
+        }
+      }
+    },
+    "LSFA_APP": {
+      "1": {
+        "positions": {
+          "LSFA_APP": [
+            "LSFAAPP"
+          ]
         }
       }
     }

@@ -4,9 +4,10 @@
     {
       "id": "LSAS_CTR",
       "call_sign": "Swiss Radar",
-      "services": ["center"],
+      "services": [
+        "center"
+      ],
       "unassigned_frequencies": [
-        "128.050",
         "119.175",
         "124.225",
         "125.550",
@@ -24,5 +25,46 @@
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "LSAS_SZE_CTR",
+      "unit": "LSAS_CTR",
+      "frequency": "133.905",
+      "roles": [
+        "center"
+      ]
+    },
+    {
+      "call_sign": "LSAS_SZN_CTR",
+      "unit": "LSAS_CTR",
+      "frequency": "136.155",
+      "roles": [
+        "center"
+      ]
+    },
+    {
+      "call_sign": "LSAS_SZS_CTR",
+      "unit": "LSAS_CTR",
+      "frequency": "128.050",
+      "roles": [
+        "center"
+      ]
+    },
+    {
+      "call_sign": "LSAS_SZW_CTR",
+      "unit": "LSAS_CTR",
+      "frequency": "135.680",
+      "roles": [
+        "center"
+      ]
+    },
+    {
+      "call_sign": "LSAS_SC_CTR",
+      "unit": "LSAS_CTR",
+      "frequency": "135.015",
+      "roles": [
+        "center"
+      ]
+    }
+  ]
 }

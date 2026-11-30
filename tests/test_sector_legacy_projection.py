@@ -498,6 +498,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "L/LE/LECM/LECM_R2/MADRID_TMA",      # schema-2/3 serves LEMD and includes LEMDALS
             "L/LE/LECM/LECS/SEVILLA_TMA",        # schema-3 config-level airports widen LECSASN to LEJR
             "L/LF/LFFF/PARIS_TMA",               # schema-2/3 includes LFPOAPP
+            "L/LS/LSAS/ZURICH_TMA",              # split feeder/final/departure seats
             "L/LT/LTBB/ISTANBUL_TMA",            # schema-2/3 includes SAD/SCF/SED/SWD splits
             "V/VA/VABF/MUMBAI_TMA",              # schema-2/3 moves VABF_*_CTR centres to ACC
             "V/VT/VTBB/Bangkok_TMA",             # schema-3 config-level airports cover VTBD+VTBS
@@ -531,6 +532,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "L/LE/LECM/LECM_R2/MADRID_TMA",
             "L/LF/LFFF/PARIS_TMA",  # adds split arrival/final/departure sectors and LFPGCTR; LFFF ACC moves to FIR
             "L/LO/LOVV/VIENNA_TMA",  # Vienna returns to Willek10's outline (#337 replaced it)
+            "L/LS/LSAS/ZURICH_TMA",  # split arrival/departure/final volumes and LSZH tower zone
             "L/LT/LTBB/ISTANBUL_TMA",
         }
 
