@@ -274,6 +274,267 @@
       "to": "LEMDTWS",
       "departs": ["LEMD"],
       "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_TNN_RNN",
+      "from": "LEMDTNN",
+      "to": "LEMDRNN",
+      "arrives": ["LEMD"],
+      "fix": ["NOSKO"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_TNN_RSN",
+      "from": "LEMDTNN",
+      "to": "LEMDRSN",
+      "arrives": ["LEMD"],
+      "fix": ["DAQSE"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_RNN_APN",
+      "from": "LEMDRNN",
+      "to": "LEMDAPN",
+      "arrives": ["LEMD"],
+      "fix": ["RUDBI"],
+      "level": "A085"
+    },
+    {
+      "name": "LEMD_ARR_RSN_APN",
+      "from": "LEMDRSN",
+      "to": "LEMDAPN",
+      "arrives": ["LEMD"],
+      "fix": ["FAFEQ"],
+      "level": "A085"
+    },
+    {
+      "name": "LEMD_DEP_TNN_RNN",
+      "from": "LEMDTNN",
+      "to": "LEMDRNN",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_TNN_RSN",
+      "from": "LEMDTNN",
+      "to": "LEMDRSN",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_APN_TNN",
+      "from": "LEMDAPN",
+      "to": "LEMDTNN",
+      "departs": ["LEMD"],
+      "level": "A085"
+    },
+    {
+      "name": "LEMD_ARR_TSS_RSS",
+      "from": "LEMDTSS",
+      "to": "LEMDRSS",
+      "arrives": ["LEMD"],
+      "fix": ["NOSKO"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_TSS_RNS",
+      "from": "LEMDTSS",
+      "to": "LEMDRNS",
+      "arrives": ["LEMD"],
+      "fix": ["SECQO"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_RSS_APS",
+      "from": "LEMDRSS",
+      "to": "LEMDAPS",
+      "arrives": ["LEMD"],
+      "fix": ["LULER"],
+      "level": "A125"
+    },
+    {
+      "name": "LEMD_ARR_RNS_APS",
+      "from": "LEMDRNS",
+      "to": "LEMDAPS",
+      "arrives": ["LEMD"],
+      "fix": ["RILKO"],
+      "level": "A125"
+    },
+    {
+      "name": "LEMD_DEP_TSS_RSS",
+      "from": "LEMDTSS",
+      "to": "LEMDRSS",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_TSS_RNS",
+      "from": "LEMDTSS",
+      "to": "LEMDRNS",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_RSS_RNS",
+      "from": "LEMDRSS",
+      "to": "LEMDRNS",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_APS_TSS",
+      "from": "LEMDAPS",
+      "to": "LEMDTSS",
+      "departs": ["LEMD"],
+      "level": "A125"
+    },
+    {
+      "name": "LEMD_ARR_EIN_REN",
+      "from": "LEMDEIN",
+      "to": "LEMDREN",
+      "arrives": ["LEMD"],
+      "fix": ["SIRGU", "NOSKO"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_WIN_RWN",
+      "from": "LEMDWIN",
+      "to": "LEMDRWN",
+      "arrives": ["LEMD"],
+      "fix": ["BUREX", "DAQSE"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_REN_AEN",
+      "from": "LEMDREN",
+      "to": "LEMDAEN",
+      "arrives": ["LEMD"],
+      "fix": ["RUDBI"],
+      "level": "A085"
+    },
+    {
+      "name": "LEMD_ARR_RWN_AWN",
+      "from": "LEMDRWN",
+      "to": "LEMDAWN",
+      "arrives": ["LEMD"],
+      "fix": ["FAFEQ"],
+      "level": "A085"
+    },
+    {
+      "name": "LEMD_DEP_DEN_EIN",
+      "from": "LEMDDEN",
+      "to": "LEMDEIN",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_DEN_WIN",
+      "from": "LEMDDEN",
+      "to": "LEMDWIN",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_DWN_WIN",
+      "from": "LEMDDWN",
+      "to": "LEMDWIN",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_DWN_EIN",
+      "from": "LEMDDWN",
+      "to": "LEMDEIN",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_AEN_DEN",
+      "from": "LEMDAEN",
+      "to": "LEMDDEN",
+      "departs": ["LEMD"],
+      "level": "A085"
+    },
+    {
+      "name": "LEMD_DEP_AWN_DWN",
+      "from": "LEMDAWN",
+      "to": "LEMDDWN",
+      "departs": ["LEMD"],
+      "level": "A085"
+    },
+    {
+      "name": "LEMD_ARR_EIS_RES",
+      "from": "LEMDEIS",
+      "to": "LEMDRES",
+      "arrives": ["LEMD"],
+      "fix": ["NOSKO", "VENUX"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_WIS_RWS",
+      "from": "LEMDWIS",
+      "to": "LEMDRWS",
+      "arrives": ["LEMD"],
+      "fix": ["SECQO", "ORBIS"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_RES_AES",
+      "from": "LEMDRES",
+      "to": "LEMDAES",
+      "arrives": ["LEMD"],
+      "fix": ["LULER"],
+      "level": "A125"
+    },
+    {
+      "name": "LEMD_ARR_RWS_AWS",
+      "from": "LEMDRWS",
+      "to": "LEMDAWS",
+      "arrives": ["LEMD"],
+      "fix": ["RILKO"],
+      "level": "A125"
+    },
+    {
+      "name": "LEMD_DEP_DES_EIS",
+      "from": "LEMDDES",
+      "to": "LEMDEIS",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_DES_WIS",
+      "from": "LEMDDES",
+      "to": "LEMDWIS",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_DWS_WIS",
+      "from": "LEMDDWS",
+      "to": "LEMDWIS",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_DWS_EIS",
+      "from": "LEMDDWS",
+      "to": "LEMDEIS",
+      "departs": ["LEMD"],
+      "level": "F165"
+    },
+    {
+      "name": "LEMD_DEP_AES_DES",
+      "from": "LEMDAES",
+      "to": "LEMDDES",
+      "departs": ["LEMD"],
+      "level": "A125"
+    },
+    {
+      "name": "LEMD_DEP_AWS_DWS",
+      "from": "LEMDAWS",
+      "to": "LEMDDWS",
+      "departs": ["LEMD"],
+      "level": "A125"
     }
   ]
 }

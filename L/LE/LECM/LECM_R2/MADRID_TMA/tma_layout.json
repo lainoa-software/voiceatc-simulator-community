@@ -41,6 +41,62 @@
         "valid_for_runways": {
           "LEMD": ["SOUTH"]
         }
+      },
+      "4AND": {
+        "positions": {
+          "LEMDAPN": ["LEMDAPN", "LEMDCTR"],
+          "LEMDRNN": ["LEMDRNN"],
+          "LEMDRSN": ["LEMDRSN"],
+          "LEMDTNN": ["LEMDTNN"]
+        },
+        "airports": ["LEMD"],
+        "valid_for_runways": {
+          "LEMD": ["NORTH"]
+        }
+      },
+      "4ASD": {
+        "positions": {
+          "LEMDAPS": ["LEMDAPS", "LEMDCTR"],
+          "LEMDRNS": ["LEMDRNS"],
+          "LEMDRSS": ["LEMDRSS"],
+          "LEMDTSS": ["LEMDTSS"]
+        },
+        "airports": ["LEMD"],
+        "valid_for_runways": {
+          "LEMD": ["SOUTH"]
+        }
+      },
+      "8AN": {
+        "positions": {
+          "LEMDAWN": ["LEMDAWN", "LEMDCTR"],
+          "LEMDAEN": ["LEMDAEN"],
+          "LEMDRWN": ["LEMDRWN"],
+          "LEMDREN": ["LEMDREN"],
+          "LEMDDWN": ["LEMDDWN"],
+          "LEMDDEN": ["LEMDDEN"],
+          "LEMDWIN": ["LEMDWIN"],
+          "LEMDEIN": ["LEMDEIN"]
+        },
+        "airports": ["LEMD"],
+        "valid_for_runways": {
+          "LEMD": ["NORTH"]
+        }
+      },
+      "8AS": {
+        "positions": {
+          "LEMDAWS": ["LEMDAWS", "LEMDCTR"],
+          "LEMDAES": ["LEMDAES"],
+          "LEMDRWS": ["LEMDRWS"],
+          "LEMDRES": ["LEMDRES"],
+          "LEMDDWS": ["LEMDDWS"],
+          "LEMDDES": ["LEMDDES"],
+          "LEMDWIS": ["LEMDWIS"],
+          "LEMDEIS": ["LEMDEIS"]
+        },
+        "airports": ["LEMD"],
+        "valid_for_runways": {
+          "LEMD": ["SOUTH"]
+        }
       }
     },
     "LEMDTWR": {
