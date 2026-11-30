@@ -21,13 +21,13 @@
       },
       "7G": {
         "positions": {
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX"],
+          "LECPMXX": ["LECPMXX"],
           "LECPAPP": ["LECPAPP"],
           "LECPF1X": ["LECPF1X"],
           "LECPF2X": ["LECPF2X"],
-          "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPTXX": ["LECPTXX"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },

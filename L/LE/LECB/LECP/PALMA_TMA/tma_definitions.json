@@ -161,6 +161,20 @@
       "frequency": "121.300",
       "roles": ["feeder", "final", "departure", "center"],
       "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPGXX",
+      "unit": "LEPAAPP",
+      "frequency": "121.300",
+      "roles": ["center"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPTXX",
+      "unit": "LEPAAPP",
+      "frequency": "128.975",
+      "roles": ["center"],
+      "map_kind": "center"
     }
   ],
   "zones": [
