@@ -1,8 +1,8 @@
 {
   "asset_name": "runway-configs-2612-full.zip",
-  "commit_sha": "19e5511183961d41ba2a03652eed8f53656b88bc",
+  "commit_sha": "410f49c9753019d07a1e7a9eb09953ca900c99d1",
   "dataset": "runway_configs",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-29-g/runway-configs-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-30/runway-configs-2612-full.zip",
   "entries": [
     {
       "id": "CYEG",
@@ -924,15 +924,15 @@
     {
       "id": "KBOS",
       "repo_path": "K/KZBW/BOSTON_TMA/KBOS/runway_configs.json",
-      "sha256": "ac0e91243536efeacd954bb1eb320fd61f855b799bff5ad09674a40f7cafc49d",
-      "size_bytes": 279
+      "sha256": "ef054315c2e43ba5320451a5e71cca89c2fdc6b115a967dd83e95c70ebd70849",
+      "size_bytes": 618
     },
     {
       "id": "KBOS",
       "repo_path": "airac_variants/K/KZBW/BOSTON_TMA/KBOS/runway_configs.json",
       "requires": ["community.airspace_files"],
-      "sha256": "b006f453a20a03014ae7139ad842b7c8e813893d517e300f4cef4c40f712a7ad",
-      "size_bytes": 294
+      "sha256": "a489bb445cd9699a763ac6fbcc6611acfedc28374aa50c17330eff75ea196e98",
+      "size_bytes": 633
     },
     {
       "id": "KBWI",
@@ -3439,10 +3439,10 @@
     }
   ],
   "entry_count": 528,
-  "generated_at": "2026-11-29T20:43:35Z",
-  "published_at": "2026-11-29T20:43:35Z",
-  "release_tag": "daily-2026-11-29-g",
+  "generated_at": "2026-11-30T09:49:47Z",
+  "published_at": "2026-11-30T09:49:47Z",
+  "release_tag": "daily-2026-11-30",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "e02ce1ac237d1502921b1c25d2e821f816636b620c6ce72f6a4d5bf9397a5e91",
-  "size_bytes": 175128
+  "sha256": "fc1538f926d944b9558b5a85c699babf0a8f40d10a184cd0084c78a7c9637112",
+  "size_bytes": 175259
 }
