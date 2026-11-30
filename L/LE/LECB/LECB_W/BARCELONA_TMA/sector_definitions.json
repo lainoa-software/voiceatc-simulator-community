@@ -85,7 +85,7 @@
       "name": "T4",
       "title": "Barcelona Approach 4 (02)"
     },
-    "LEBLDDX": {
+    "LEBLDDX_APP": {
       "name": "DDX",
       "title": "Barcelona Approach DDX"
     }
@@ -6091,7 +6091,7 @@
         [40.987222222, 3.436666667],
         [40.655833333, 3.817222222]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 24500,
@@ -6109,7 +6109,7 @@
         [40.548611111, 1.328055556],
         [40.539444444, 1.356388889]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 24500,
@@ -6124,7 +6124,7 @@
         [40.987222222, 3.436666667],
         [40.9275, 3.180833333]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 24500,
@@ -6148,7 +6148,7 @@
         [40.9275, 3.180833333],
         [40.867777778, 2.928888889]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 30000,
@@ -6174,7 +6174,7 @@
         [42.079722222, 4.415],
         [42.068669444, 4.435647222]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 30000,
@@ -6213,7 +6213,7 @@
         [42.733333333, 0.15],
         [42.706194444, 0.345361111]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 30000,
@@ -6262,7 +6262,7 @@
         [42.702422222, 0.694880556],
         [42.256111111, 0.7775]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 30000,
@@ -6278,7 +6278,7 @@
         [40.577777778, -0.413888889],
         [40.577777778, 0.698611111]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 30000,
@@ -6292,7 +6292,7 @@
         [41.916666667, 0.216666667],
         [41.535, 0.113611111]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 30000,
@@ -6322,7 +6322,7 @@
         [42.392105556, 2.695338889],
         [42.451388889, 2.832222222]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     },
     {
       "higher_limit": 30000,
@@ -6345,7 +6345,7 @@
         [42.443705556, 1.591741667],
         [42.469358333, 1.6759]
       ],
-      "sector_ids": ["LEBLDDX"]
+      "sector_ids": ["LEBLDDX_APP"]
     }
   ]
 }

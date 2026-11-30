@@ -1,6 +1,10 @@
 {
   "L/LE/LECB": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.acc_configuration_links",
+      "community.seat_handoffs",
+      "community.setup_follows_player"
+    ],
     "files": [
       "acc_definitions.json",
       "acc_layout.json",
@@ -8,8 +12,13 @@
     ]
   },
   "L/LE/LECB/LECB_W/BARCELONA_TMA": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.acc_configuration_links",
+      "community.seat_handoffs",
+      "community.setup_follows_player"
+    ],
     "files": [
+      "sector_definitions.json",
       "tma_coordination.json",
       "tma_definitions.json",
       "tma_layout.json"

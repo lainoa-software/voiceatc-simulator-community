@@ -15,11 +15,14 @@
           "LEBL_2_APP": ["LEBLT2W"],
           "LEBL_3_APP": ["LEBLT3W"],
           "LEBL_4_APP": ["LEBLT4W"],
-          "LEBL_D_APP": ["LEBLDDX"]
+          "LEBL_D_APP": ["LEBLDDX_APP"]
         },
         "airports": ["LEBL", "LEGE", "LERS", "LEDA"],
         "valid_for_runways": {
           "LEBL": ["WRL", "WLL"]
+        },
+        "acc_configurations": {
+          "LECB_CTR": "1_DDX_APP"
         }
       },
       "6GE": {
@@ -29,11 +32,14 @@
           "LEBL_2_APP": ["LEBLT2E"],
           "LEBL_3_APP": ["LEBLT3E"],
           "LEBL_4_APP": ["LEBLT4E"],
-          "LEBL_D_APP": ["LEBLDDX"]
+          "LEBL_D_APP": ["LEBLDDX_APP"]
         },
         "airports": ["LEBL", "LEGE", "LERS", "LEDA"],
         "valid_for_runways": {
           "LEBL": ["ELR"]
+        },
+        "acc_configurations": {
+          "LECB_CTR": "1_DDX_APP"
         }
       },
       "6CN": {
@@ -43,11 +49,14 @@
           "LEBL_2_APP": ["LEBLT2N"],
           "LEBL_3_APP": ["LEBLT3N"],
           "LEBL_4_APP": ["LEBLT4N"],
-          "LEBL_D_APP": ["LEBLDDX"]
+          "LEBL_D_APP": ["LEBLDDX_APP"]
         },
         "airports": ["LEBL", "LEGE", "LERS", "LEDA"],
         "valid_for_runways": {
           "LEBL": ["ENR"]
+        },
+        "acc_configurations": {
+          "LECB_CTR": "1_DDX_APP"
         }
       }
     },
