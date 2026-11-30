@@ -500,6 +500,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/ED/EDMM/EDDM_TMA",  # Munich returns to Korbinian Schmidt's outline (#337 replaced it)
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",
             "E/ES/ESAA/ESOS_Y/ESOS_APP",
+            "E/EG/EGTT/LONDON_TMA",  # the Heathrow seats work the director area; TMA 1 above goes to the LTMA
             "K/KZNY/JFK_TMA",          # 33 stepped TRACON volumes replace single flat volume
             "K/KZFW/DFW_TMA",
             "K/KZSE/SEATTLE_TMA",
