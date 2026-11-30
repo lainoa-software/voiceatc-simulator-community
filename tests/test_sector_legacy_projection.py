@@ -189,26 +189,10 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             )
             self.assertEqual(1, payload["schema"])
             self.assertEqual(Path(bundle_path).name, payload["tma"]["id"])
-            units_with_airport = {
-                str(u.get("id", "")).strip()
-                for u in tma_defs.get("units", [])
-                if isinstance(u, dict) and str(u.get("airport", "")).strip()
-            }
-            cfgs_with_airports = {
-                (str(uid).strip(), str(cid).strip())
-                for uid, ucfgs in (tma_layout.get("configurations", {}) or {}).items()
-                if isinstance(ucfgs, dict)
-                for cid, cfg in ucfgs.items()
-                if isinstance(cfg, dict) and cfg.get("airports")
-            }
             for layout in payload["layouts"]:
                 self.assertNotIn("airports", layout)
                 self.assertNotIn("acc_configurations", layout)
-                first_pos = layout["positions"][0]
-                owner_unit = str(first_pos.get("unit", "")).strip()
-                cfg_key = (owner_unit, str(layout.get("id", "")).strip())
-                if len(payload.get("airports", [])) == 1 or owner_unit in units_with_airport or cfg_key in cfgs_with_airports:
-                    self.assertIn("airports", first_pos)
+                self.assertIn("airports", layout["positions"][0])
         self.assertGreater(tma_checked, 0)
 
     def test_project_sector_definitions_converts_sector_ids_aliases_and_is_delegation(self) -> None:
