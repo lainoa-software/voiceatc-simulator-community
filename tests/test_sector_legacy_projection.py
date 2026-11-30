@@ -471,6 +471,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/ED/EDMM/EDDN_TMA",          # schema-3 config-level airports widen FRK2 to EDQM
             "E/ED/EDWW/BERLIN_TMA",        # schema-2/3 runway-qualified sector IDs replace DBDN1/2, DBDS1/2
             "E/ED/EDWW/HAMBURG_TMA",       # schema-2/3 adds HAMW
+            "E/EH/EHAA/AMSTERDAM_TMA",     # adds split FD1/FD2/AR1/AR2 and neighbour EHLE_APP
             "E/EG/EGTT/LONDON_TMA",        # the 09 flow works its own EGLLINT09 sector
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",  # schema-3 config-level airports cover HKCTAE/W/HKTMAU
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
@@ -500,6 +501,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/ED/EDGG/MUENSTER_OSNABRUECK_TMA",
             "E/ED/EDMM/EDDM_TMA",  # Munich returns to Korbinian Schmidt's outline (#337 replaced it)
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",
+            "E/EH/EHAA/AMSTERDAM_TMA",  # adds split arrival/approach sectors and EHAMCTR; EHAA ACC moves to FIR
             "E/ES/ESAA/ESOS_Y/ESOS_APP",
             "E/EG/EGTT/LONDON_TMA",  # the Heathrow seats work the director area; TMA 1 above goes to the LTMA
             "K/KZNY/JFK_TMA",          # 33 stepped TRACON volumes replace single flat volume
