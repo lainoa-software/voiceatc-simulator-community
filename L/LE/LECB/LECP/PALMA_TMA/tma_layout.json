@@ -2,13 +2,127 @@
   "schema": 3,
   "configurations": {
     "LEPAAPP": {
+      "1A": {
+        "positions": {
+          "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
+        },
+        "airports": ["LEPA"]
+      },
+      "1B": {
+        "positions": {
+          "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "2A": {
+        "positions": {
+          "LECPAPR": ["LECPAPR"],
+          "LECPRUT": [
+            "LECPGXX",
+            "LECPTXX",
+            "LECPIXX",
+            "LECPIAE",
+            "LECPIAW",
+            "LECPMXX"
+          ]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "2B": {
+        "positions": {
+          "LECPAPM": ["LECPAPR", "LECPMXX"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "3A": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPRUT": [
+            "LECPGXX",
+            "LECPTXX",
+            "LECPIXX",
+            "LECPIAE",
+            "LECPIAW",
+            "LECPMXX"
+          ]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "3B": {
+        "positions": {
+          "LECPAPR": ["LECPAPR"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "3C": {
+        "positions": {
+          "LECPAPR": ["LECPAPR"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
       "3D": {
         "positions": {
           "LECPAPR": ["LECPAPR"],
-          "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "4A": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPRUT": [
+            "LECPGXX",
+            "LECPTXX",
+            "LECPIXX",
+            "LECPIAE",
+            "LECPIAW",
+            "LECPMXX"
+          ]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "4B": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2M": ["LECPF2X", "LECPMXX"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "4C": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "4D": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "4E": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },
@@ -16,12 +130,450 @@
         "positions": {
           "LECPAPR": ["LECPAPR"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
           "LECPGTX": ["LECPGXX", "LECPTXX"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "4G": {
+        "positions": {
+          "LECPAPR": ["LECPAPR"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "5A": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "5B": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "5C": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "5D": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2M": ["LECPF2X", "LECPMXX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "5E": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2M": ["LECPF2X", "LECPMXX"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "5F": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "5G": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6A": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "6B": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "6C": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "6D": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "6E": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "6F": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "6G": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6H": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6I": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6J": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6K": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6L": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6M": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2M": ["LECPF2X", "LECPMXX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6N": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2M": ["LECPF2X", "LECPMXX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6O": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2M": ["LECPF2X", "LECPMXX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6P": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2M": ["LECPF2X", "LECPMXX"],
+          "LECPGIRW": ["LECPGXX", "LECPIRW"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6Q": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2M": ["LECPF2X", "LECPMXX"],
+          "LECPGIRE": ["LECPGXX", "LECPIRE"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6R": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6S": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6T": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6U": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6V": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "6W": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7A": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "7B": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "7C": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "7D": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "7E": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "7F": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
       },
       "7G": {
         "positions": {
@@ -29,9 +581,117 @@
           "LECPF1X": ["LECPF1X"],
           "LECPF2X": ["LECPF2X"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7H": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7I": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
           "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPIRE": ["LECPIRE"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7J": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7K": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPTMX": ["LECPTXX", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7L": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGIRW": ["LECPGXX", "LECPIRW"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7M": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGIRE": ["LECPGXX", "LECPIRE"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7N": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7O": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "7P": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF12": ["LECPF1X", "LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },
@@ -42,9 +702,9 @@
           "LECPL1W": ["LECPL1W"],
           "LECPL2W": ["LECPL2W"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPTXX": ["LECPTXX"]
         },
         "airports": ["LEPA"],
         "valid_for_runways": {
@@ -58,20 +718,594 @@
           "LECPL1E": ["LECPL1E"],
           "LECPL2E": ["LECPL2E"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPTXX": ["LECPTXX"]
         },
         "airports": ["LEPA"],
         "valid_for_runways": {
           "LEPA": ["ELR"]
         }
       },
-      "1A": {
+      "8C": {
         "positions": {
-          "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"]
         },
-        "airports": ["LEPA"]
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "8D": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "8E": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "8F": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "8G": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGIRW": ["LECPGXX", "LECPIRW"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "8H": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGIRE": ["LECPGXX", "LECPIRE"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "8I": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGIRW": ["LECPGXX", "LECPIRW"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "8J": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGIRE": ["LECPGXX", "LECPIRE"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "8K": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "8L": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "8M": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "8N": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGIX": ["LECPGXX", "LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "8O": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "8P": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "8Q": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "8R": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "8S": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGIRW": ["LECPGXX", "LECPIRW"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "8T": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPF1X": ["LECPF1X"],
+          "LECPF2X": ["LECPF2X"],
+          "LECPGIRE": ["LECPGXX", "LECPIRE"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "9A": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "9B": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "9C": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "9D": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMXX": ["LECPMXX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "9E": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "9F": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "9G": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "9H": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "9I": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "9J": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGTX": ["LECPGXX", "LECPTXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "9K": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGIRW": ["LECPGXX", "LECPIRW"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "9L": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGIRE": ["LECPGXX", "LECPIRE"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "9M": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGIRW": ["LECPGXX", "LECPIRW"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "9N": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGIRE": ["LECPGXX", "LECPIRE"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "10A": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "10B": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDWX": ["LECPDWX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPL1W": ["LECPL1W"],
+          "LECPL2W": ["LECPL2W"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["WLR", "WEST_DUAL"]
+        }
+      },
+      "10C": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAW": ["LECPIAW"],
+          "LECPIRW": ["LECPIRW"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
+      },
+      "10D": {
+        "positions": {
+          "LECPAPP": ["LECPAPP"],
+          "LECPDEX": ["LECPDEX"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPIAE": ["LECPIAE"],
+          "LECPIRE": ["LECPIRE"],
+          "LECPL1E": ["LECPL1E"],
+          "LECPL2E": ["LECPL2E"],
+          "LECPMAX": ["LECPMAX"],
+          "LECPMRX": ["LECPMRX"],
+          "LECPTXX": ["LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"],
+        "valid_for_runways": {
+          "LEPA": ["ELR"]
+        }
       }
     },
     "LEMHTWR": {
@@ -91,7 +1325,7 @@
     "LEPATWR": {
       "1": {
         "positions": {
-          "LEPATWR": ["LEPATZ"]
+          "LEPATWR": ["LEPACTR"]
         }
       }
     }
