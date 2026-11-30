@@ -1,0 +1,17 @@
+{
+  "schema": 3,
+  "configurations": {
+    "EGTT_CTR": {
+      "1": {
+        "positions": {
+          "EGTT_TCNW": ["EGTTTCNW"],
+          "EGTT_TCNE": ["EGTTTCNE"],
+          "EGTT_TCSW": ["EGTTTCSW"],
+          "EGTT_TCSE": ["EGTTTCSE"],
+          "EGTT_TCE": ["EGTTTCE"],
+          "EGTT_TCM": ["EGTTTCM"]
+        }
+      }
+    }
+  }
+}

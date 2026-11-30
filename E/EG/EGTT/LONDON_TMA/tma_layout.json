@@ -19,6 +19,63 @@
         "valid_for_runways": {
           "EGLL": ["09"]
         }
+      },
+      "27_SPLIT": {
+        "positions": {
+          "EGLL_N_APP": ["EGLLN27"],
+          "EGLL_S_APP": ["EGLLS27"],
+          "EGLL_F_APP": ["EGLLF27", "EGLLCTR"]
+        },
+        "airports": ["EGLL"],
+        "valid_for_runways": {
+          "EGLL": ["27"]
+        }
+      },
+      "09_SPLIT": {
+        "positions": {
+          "EGLL_N_APP": ["EGLLN09"],
+          "EGLL_S_APP": ["EGLLS09"],
+          "EGLL_F_APP": ["EGLLF09", "EGLLCTR"]
+        },
+        "airports": ["EGLL"],
+        "valid_for_runways": {
+          "EGLL": ["09"]
+        }
+      }
+    },
+    "EGLL_TWR": {
+      "1": {
+        "positions": {
+          "EGLL_TWR": ["EGLLATZ"]
+        }
+      }
+    },
+    "EGKK_APP": {
+      "1": {
+        "positions": {
+          "EGKK_APP": ["EGKKAPP"]
+        }
+      }
+    },
+    "EGSS_APP": {
+      "1": {
+        "positions": {
+          "EGSS_APP": ["EGSSAPP"]
+        }
+      }
+    },
+    "EGGW_APP": {
+      "1": {
+        "positions": {
+          "EGGW_APP": ["EGGWAPP"]
+        }
+      }
+    },
+    "EGLC_APP": {
+      "1": {
+        "positions": {
+          "EGLC_APP": ["EGLCAPP"]
+        }
       }
     }
   }

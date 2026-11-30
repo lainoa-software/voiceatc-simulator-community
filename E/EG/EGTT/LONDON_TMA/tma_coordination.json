@@ -3,7 +3,7 @@
   "agreements": [
     {
       "name": "EGLL_ARR_LAM",
-      "from": "EGTT_CTR",
+      "from": "EGTT_TCNE",
       "to": "EGLL_APP",
       "arrives": ["EGLL"],
       "fix": ["LAM"],
@@ -11,7 +11,7 @@
     },
     {
       "name": "EGLL_ARR_BNN",
-      "from": "EGTT_CTR",
+      "from": "EGTT_TCNW",
       "to": "EGLL_APP",
       "arrives": ["EGLL"],
       "fix": ["BNN"],
@@ -19,7 +19,7 @@
     },
     {
       "name": "EGLL_ARR_BIG",
-      "from": "EGTT_CTR",
+      "from": "EGTT_TCSE",
       "to": "EGLL_APP",
       "arrives": ["EGLL"],
       "fix": ["BIG"],
@@ -27,7 +27,7 @@
     },
     {
       "name": "EGLL_ARR_OCK",
-      "from": "EGTT_CTR",
+      "from": "EGTT_TCSW",
       "to": "EGLL_APP",
       "arrives": ["EGLL"],
       "fix": ["OCK"],
@@ -36,11 +36,25 @@
     {
       "name": "EGLL_DEP_CPT_09",
       "from": "EGLL_APP",
-      "to": "EGTT_CTR",
+      "to": "EGTT_TCSW",
       "departs": ["EGLL"],
       "fix": ["CPT"],
       "level": "F080",
       "runways": ["09L", "09R"]
+    },
+    {
+      "name": "EGLL_ARR_N_FIN",
+      "from": "EGLL_N_APP",
+      "to": "EGLL_F_APP",
+      "arrives": ["EGLL"],
+      "level": "A040"
+    },
+    {
+      "name": "EGLL_ARR_S_FIN",
+      "from": "EGLL_S_APP",
+      "to": "EGLL_F_APP",
+      "arrives": ["EGLL"],
+      "level": "A040"
     }
   ]
 }
