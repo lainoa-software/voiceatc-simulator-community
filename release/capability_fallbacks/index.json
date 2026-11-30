@@ -34,7 +34,11 @@
     ]
   },
   "L/LE/LECM": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.seat_handoffs",
+      "community.setup_follows_player",
+      "community.acc_configuration_links"
+    ],
     "files": [
       "acc_definitions.json",
       "acc_layout.json",
@@ -50,7 +54,11 @@
     "files": ["tma_definitions.json", "tma_layout.json"]
   },
   "L/LE/LECM/LECM_R2/MADRID_TMA": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.seat_handoffs",
+      "community.setup_follows_player",
+      "community.acc_configuration_links"
+    ],
     "files": [
       "sector_definitions.json",
       "tma_coordination.json",

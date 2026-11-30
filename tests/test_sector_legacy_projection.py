@@ -191,6 +191,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             self.assertEqual(Path(bundle_path).name, payload["tma"]["id"])
             for layout in payload["layouts"]:
                 self.assertNotIn("airports", layout)
+                self.assertNotIn("acc_configurations", layout)
                 self.assertIn("airports", layout["positions"][0])
         self.assertGreater(tma_checked, 0)
 

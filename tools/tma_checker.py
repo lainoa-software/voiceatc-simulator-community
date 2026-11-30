@@ -2,13 +2,14 @@
 
 Rules and message templates come from tma_rules.json. check(defs_payload, layout_payload,
 bundle_key, sector_ids, acc_units=None, acc_positions=None, coordination_payload=None,
-sector_catalog=None) returns every problem as a Problem(code, where, value, expected,
-allowed, file_name), in the order the walk below meets them. Both game and community
-checkers must produce the same (code, where) list for every case in tma_cases/cases.json.
+sector_catalog=None, acc_configurations=None) returns every problem as a Problem(code,
+where, value, expected, allowed, file_name), in the order the walk below meets them. Both
+game and community checkers must produce the same (code, where) list for every case in
+tma_cases/cases.json.
 
 check_bundle(bundle_dir) is the community-only entry point: it reads the bundle's own
-tma_definitions/layout/coordination files, sector definitions, ancestor acc_definitions.json,
-and runway presets.
+tma_definitions/layout/coordination files, sector definitions, ancestor acc_definitions.json
+and acc_layout.json, and runway presets.
 """
 from __future__ import annotations
 
@@ -49,9 +50,14 @@ KEYS = {
     "unit": {"id", "call_sign", "part_of", "title", "services", "airport", "unassigned_frequencies"},
     "position": {"call_sign", "unit", "frequency", "roles", "airports", "map_kind"},
     "zone": {"sector", "kind", "airport"},
-    "configuration_entry": {"positions", "airports", "valid_for_runways"},
+    "configuration_entry": {"positions", "airports", "valid_for_runways", "acc_configurations"},
     "runway_combination": {"id", "title", "airports"},
     "agreement": {"name", "from", "to", "arrives", "departs", "fix", "level", "runways"},
+}
+
+_EXTRA_MESSAGES = {
+    "TMA_ACC_LINK_UNIT_UNKNOWN": '{where}: centre unit "{value}" for configuration "{expected}" is not in acc_layout.json.',
+    "TMA_ACC_LINK_CONFIG_UNKNOWN": '{where}: configuration "{value}" for centre unit "{expected}" is not in acc_layout.json.',
 }
 
 
@@ -67,8 +73,9 @@ class Problem:
     def message(self, bundle_key: str) -> str:
         fname = self.file_name or str(RULES["file_name"])
         where = f"{bundle_key}/{fname} {self.where}".strip()
+        template = RULES["messages"].get(self.code) or _EXTRA_MESSAGES[self.code]
         return (
-            RULES["messages"][self.code]
+            template
             .replace("{where}", where)
             .replace("{value}", self.value)
             .replace("{expected}", self.expected)
@@ -164,6 +171,7 @@ def check(
     acc_positions: list[dict] | None = None,
     coordination_payload: object = None,
     sector_catalog: dict[str, dict] | None = None,
+    acc_configurations: dict[str, dict] | None = None,
 ) -> list[Problem]:
     w = _Walk(bundle_key, sector_ids, str(RULES.get("file_name", "tma_definitions.json")))
     if not isinstance(defs_payload, dict):
@@ -191,7 +199,9 @@ def check(
     _check_zones(w, defs_payload, airports)
     catalog = sector_catalog or {}
     if layout and not lw.problems:
-        _check_layout(lw, layout, units, positions, catalog)
+        _check_layout(
+            lw, layout, units, positions, catalog, acc_configurations or {}, allow_acc_links=True
+        )
         _check_runway_combinations(lw, layout, airports)
     w.problems.extend(lw.problems)
     if coordination_payload is not None:
@@ -451,6 +461,9 @@ def _check_layout(
     units: dict[str, dict],
     positions: dict[str, dict],
     sector_catalog: dict[str, dict],
+    acc_configurations: dict[str, dict] | None = None,
+    *,
+    allow_acc_links: bool = False,
 ) -> None:
     if "configurations" not in layout or not isinstance(layout["configurations"], dict):
         w.add("TMA_FIELD_MISSING", "", "configurations")
@@ -473,6 +486,9 @@ def _check_layout(
             cwhere = f"{uwhere}.{cid}"
             if not w.keys(cfg_entry, "configuration_entry", cwhere):
                 continue
+            _check_acc_configurations(
+                w, cfg_entry, cwhere, units, acc_configurations or {}, allow_acc_links=allow_acc_links
+            )
             pos_map = cfg_entry.get("positions")
             if not isinstance(pos_map, dict):
                 w.add("TMA_FIELD_SHAPE", f"{cwhere}.positions", "a map of position to sector ids")
@@ -496,6 +512,40 @@ def _check_layout(
                         w.add("TMA_SECTOR_UNDEFINED", spot, sid)
                     else:
                         _claim_expanded(w, claimed, sid, spot, sector_catalog)
+
+
+def _check_acc_configurations(
+    w: _Walk,
+    entry: dict,
+    cwhere: str,
+    units: dict[str, dict],
+    acc_configurations: dict[str, dict],
+    *,
+    allow_acc_links: bool,
+) -> None:
+    if "acc_configurations" not in entry:
+        return
+    if not allow_acc_links:
+        acc_allowed = ", ".join(sorted(KEYS["configuration_entry"] - {"acc_configurations"}))
+        w.add("TMA_UNKNOWN_KEY", cwhere, "acc_configurations", allowed=acc_allowed)
+        return
+    raw_links = entry["acc_configurations"]
+    if not isinstance(raw_links, dict):
+        w.add("TMA_FIELD_SHAPE", f"{cwhere}.acc_configurations", "a map of centre unit id to configuration id")
+        return
+    for acc_uid_var, raw_cid in raw_links.items():
+        acc_uid = str(acc_uid_var)
+        link_where = f"{cwhere}.acc_configurations.{acc_uid}"
+        if not isinstance(raw_cid, str) or not raw_cid.strip():
+            w.add("TMA_FIELD_SHAPE", link_where, "a non-empty string configuration id")
+            continue
+        target_cid = raw_cid
+        is_center = acc_uid in units and "center" in units[acc_uid].get("services", [])
+        unit_cfgs = acc_configurations.get(acc_uid)
+        if not is_center or not isinstance(unit_cfgs, dict):
+            w.add("TMA_ACC_LINK_UNIT_UNKNOWN", link_where, acc_uid, expected=target_cid)
+        elif target_cid not in unit_cfgs:
+            w.add("TMA_ACC_LINK_CONFIG_UNKNOWN", link_where, target_cid, expected=acc_uid)
 
 
 def _claim_expanded(
@@ -716,20 +766,40 @@ def _neighbour_acc(directory: Path) -> tuple[list[dict], list[dict]]:
     )
 
 
+def _acc_layout_configurations(directory: Path) -> dict[str, dict]:
+    layout_name = str(RULES.get("acc_layout_file_name", "acc_layout.json"))
+    try:
+        doc = json.loads((directory / layout_name).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(doc, dict):
+        return {}
+    configs = doc.get("configurations")
+    if not isinstance(configs, dict):
+        return {}
+    return {str(uid): ucfgs for uid, ucfgs in configs.items() if isinstance(ucfgs, dict)}
+
+
+def _fir_acc_dir(bundle_dir: Path, code: str) -> Path | None:
+    """The FIR folder `<root>/<P[0]>/<P[0:2]>/<P>`, or `<root>/<P[0]>/<P>`, if it holds acc_definitions.json."""
+    acc_name = str(RULES.get("acc_file_name", "acc_definitions.json"))
+    root = _fir_root(_ancestor_acc_dir(bundle_dir))
+    if root is None or not ICAO_RE.fullmatch(code):
+        return None
+    for candidate in (root / code[0] / code[:2] / code, root / code[0] / code):
+        if (candidate / acc_name).is_file():
+            return candidate
+    return None
+
+
 def _fir_acc(bundle_dir: Path, code: str) -> tuple[list[dict], list[dict]]:
     """The centre documents of the FIR folder `<root>/<P[0]>/<P[0:2]>/<P>`, or `<root>/<P[0]>/<P>`.
 
     The root is the one the bundle's own FIR folder stands in, by the same two layouts; a bundle
     outside both, or a code with no such folder, yields nothing.
     """
-    acc_name = str(RULES.get("acc_file_name", "acc_definitions.json"))
-    root = _fir_root(_ancestor_acc_dir(bundle_dir))
-    if root is None or not ICAO_RE.fullmatch(code):
-        return [], []
-    for candidate in (root / code[0] / code[:2] / code, root / code[0] / code):
-        if (candidate / acc_name).is_file():
-            return _neighbour_acc(candidate)
-    return [], []
+    candidate = _fir_acc_dir(bundle_dir, code)
+    return _neighbour_acc(candidate) if candidate is not None else ([], [])
 
 
 def _fir_root(acc_dir: Path | None) -> Path | None:
@@ -935,10 +1005,12 @@ def check_bundle(bundle_dir: Path) -> list[str]:
     sector_ids, sector_catalog = _sector_ids_and_catalog(bundle_dir)
     acc_units, acc_positions = _ancestor_acc(bundle_dir)
     acc_dir = _ancestor_acc_dir(bundle_dir)
+    acc_configurations: dict[str, dict] = {}
     if acc_dir is not None:
         _, acc_catalog = _sector_ids_and_catalog(acc_dir)
         sector_catalog.update(acc_catalog)
         sector_ids.update(acc_catalog)
+        acc_configurations.update(_acc_layout_configurations(acc_dir))
     own_fir = acc_dir.name.upper() if acc_dir is not None else ""
     known = _declared_ids(defs_payload, layout_payload)
     for unit in acc_units:
@@ -956,6 +1028,12 @@ def check_bundle(bundle_dir: Path) -> list[str]:
         units, positions = _fir_acc(bundle_dir, code)
         acc_units = acc_units + units
         acc_positions = acc_positions + positions
+        neighbour_dir = _fir_acc_dir(bundle_dir, code)
+        if neighbour_dir is not None:
+            ids = _centre_ids(units)
+            for uid, ucfgs in _acc_layout_configurations(neighbour_dir).items():
+                if uid in ids:
+                    acc_configurations.setdefault(uid, ucfgs)
     problems = check(
         defs_payload,
         layout_payload,
@@ -965,6 +1043,7 @@ def check_bundle(bundle_dir: Path) -> list[str]:
         acc_positions,
         coordination_payload,
         sector_catalog,
+        acc_configurations,
     )
     problems.extend(_unknown_runway_presets(layout_payload, bundle_dir))
     return [problem.message(bundle_key) for problem in problems]
