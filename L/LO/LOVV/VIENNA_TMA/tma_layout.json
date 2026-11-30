@@ -4,29 +4,155 @@
     "LOWW_APP": {
       "DAY_WEST": {
         "positions": {
-          "LOWW_APP": ["VIENNA_TMA_DAY_WEST"]
+          "LOWW_APP": [
+            "VIENNA_TMA_DAY_WEST"
+          ]
         },
-        "airports": ["LOWW"],
+        "airports": [
+          "LOWW"
+        ],
         "valid_for_runways": {
-          "LOWW": ["DAY_WEST"]
+          "LOWW": [
+            "DAY_WEST"
+          ]
         }
       },
       "DAY_SE": {
         "positions": {
-          "LOWW_APP": ["VIENNA_TMA_DAY_SE"]
+          "LOWW_APP": [
+            "VIENNA_TMA_DAY_SE"
+          ]
         },
-        "airports": ["LOWW"],
+        "airports": [
+          "LOWW"
+        ],
         "valid_for_runways": {
-          "LOWW": ["DAY_SE"]
+          "LOWW": [
+            "DAY_SE"
+          ]
         }
       },
       "NIGHT": {
         "positions": {
-          "LOWW_APP": ["VIENNA_TMA_NIGHT"]
+          "LOWW_APP": [
+            "VIENNA_TMA_NIGHT"
+          ]
         },
-        "airports": ["LOWW"],
+        "airports": [
+          "LOWW"
+        ],
         "valid_for_runways": {
-          "LOWW": ["NIGHT"]
+          "LOWW": [
+            "NIGHT"
+          ]
+        }
+      },
+      "DAY_WEST_SPLIT": {
+        "positions": {
+          "LOWW_B_APP": [
+            "LOWWVB"
+          ],
+          "LOWW_N_APP": [
+            "LOWWVN"
+          ],
+          "LOWW_M_APP": [
+            "LOWWVM"
+          ],
+          "LOWW_P_APP": [
+            "LOWWVP"
+          ]
+        },
+        "airports": [
+          "LOWW"
+        ],
+        "valid_for_runways": {
+          "LOWW": [
+            "DAY_WEST"
+          ]
+        }
+      },
+      "DAY_SE_SPLIT": {
+        "positions": {
+          "LOWW_B_APP": [
+            "LOWWVB"
+          ],
+          "LOWW_N_APP": [
+            "LOWWVN"
+          ],
+          "LOWW_M_APP": [
+            "LOWWVM"
+          ],
+          "LOWW_P_APP": [
+            "LOWWVP"
+          ]
+        },
+        "airports": [
+          "LOWW"
+        ],
+        "valid_for_runways": {
+          "LOWW": [
+            "DAY_SE"
+          ]
+        }
+      },
+      "NIGHT_SPLIT": {
+        "positions": {
+          "LOWW_B_APP": [
+            "LOWWVB"
+          ],
+          "LOWW_N_APP": [
+            "LOWWVN"
+          ],
+          "LOWW_M_APP": [
+            "LOWWVM"
+          ],
+          "LOWW_P_APP": [
+            "LOWWVP"
+          ]
+        },
+        "airports": [
+          "LOWW"
+        ],
+        "valid_for_runways": {
+          "LOWW": [
+            "NIGHT"
+          ]
+        }
+      }
+    },
+    "LOWW_TWR": {
+      "1": {
+        "positions": {
+          "LOWW_TWR": [
+            "LOWWCTR"
+          ]
+        }
+      }
+    },
+    "LZIB_APP": {
+      "1": {
+        "positions": {
+          "LZIB_APP": [
+            "LZIBAPP"
+          ]
+        }
+      }
+    },
+    "LOWG_APP": {
+      "1": {
+        "positions": {
+          "LOWG_APP": [
+            "LOWGAPP"
+          ]
+        }
+      }
+    },
+    "LOWL_APP": {
+      "1": {
+        "positions": {
+          "LOWL_APP": [
+            "LOWLAPP"
+          ]
         }
       }
     }
