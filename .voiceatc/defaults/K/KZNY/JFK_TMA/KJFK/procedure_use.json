@@ -8,12 +8,20 @@
       "spawn": true
     },
     {
-      "sids": ["SKORR6"],
-      "configs": ["SOUTH_ARR", "SOUTH_DEP", "NORTH"],
+      "sids": [
+        "SKORR6"
+      ],
+      "configs": [
+        "SOUTH_ARR",
+        "SOUTH_DEP",
+        "NORTH"
+      ],
       "spawn": false
     },
     {
-      "stars": ["PAWLN1"],
+      "stars": [
+        "PAWLN1"
+      ],
       "spawn": false
     }
   ]

@@ -21,7 +21,9 @@
       "spawn": false
     },
     {
-      "configs": ["SOUTH"],
+      "configs": [
+        "SOUTH"
+      ],
       "stars": [
         "ELKA3C",
         "ELKA3D",
@@ -62,7 +64,9 @@
       "spawn": false
     },
     {
-      "configs": ["SOUTH"],
+      "configs": [
+        "SOUTH"
+      ],
       "sids": [
         "EKLO8M",
         "EKLO9X",

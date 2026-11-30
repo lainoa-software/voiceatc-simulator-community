@@ -8,76 +8,127 @@
       "spawn": true
     },
     {
-      "sids": ["CIITY3"],
-      "configs": ["WEST"],
+      "sids": [
+        "CIITY3"
+      ],
+      "configs": [
+        "WEST"
+      ],
       "spawn": false
     },
     {
-      "sids": ["SAHEY4"],
-      "configs": ["WEST"],
+      "sids": [
+        "SAHEY4"
+      ],
+      "configs": [
+        "WEST"
+      ],
       "spawn": false
     },
     {
-      "sids": ["NIITE4"],
-      "configs": ["WEST", "SOUTHEAST"],
+      "sids": [
+        "NIITE4"
+      ],
+      "configs": [
+        "WEST",
+        "SOUTHEAST"
+      ],
       "spawn": false
     },
     {
-      "sids": ["GAPP7"],
+      "sids": [
+        "GAPP7"
+      ],
       "spawn": false
     },
     {
-      "sids": ["MOLEN9"],
+      "sids": [
+        "MOLEN9"
+      ],
       "spawn": false
     },
     {
-      "sids": ["SFO5"],
+      "sids": [
+        "SFO5"
+      ],
       "spawn": false
     },
     {
-      "stars": ["ALWYS3"],
-      "configs": ["WEST"],
+      "stars": [
+        "ALWYS3"
+      ],
+      "configs": [
+        "WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["STLER4"],
-      "configs": ["WEST"],
+      "stars": [
+        "STLER4"
+      ],
+      "configs": [
+        "WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["WWAVS2"],
-      "configs": ["WEST"],
+      "stars": [
+        "WWAVS2"
+      ],
+      "configs": [
+        "WEST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["BDEGA4"],
-      "configs": ["SOUTHEAST"],
+      "stars": [
+        "BDEGA4"
+      ],
+      "configs": [
+        "SOUTHEAST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["DYAMD5"],
-      "configs": ["SOUTHEAST"],
+      "stars": [
+        "DYAMD5"
+      ],
+      "configs": [
+        "SOUTHEAST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["YOSEM3"],
-      "configs": ["SOUTHEAST"],
+      "stars": [
+        "YOSEM3"
+      ],
+      "configs": [
+        "SOUTHEAST"
+      ],
       "spawn": false
     },
     {
-      "stars": ["BSR3"],
+      "stars": [
+        "BSR3"
+      ],
       "spawn": false
     },
     {
-      "stars": ["MOD9"],
+      "stars": [
+        "MOD9"
+      ],
       "spawn": false
     },
     {
-      "stars": ["PYE3"],
+      "stars": [
+        "PYE3"
+      ],
       "spawn": false
     },
     {
-      "stars": ["STINS4"],
+      "stars": [
+        "STINS4"
+      ],
       "spawn": false
     }
   ]

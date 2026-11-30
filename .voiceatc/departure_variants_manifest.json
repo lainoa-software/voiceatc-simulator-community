@@ -1,0 +1,12 @@
+{
+  "airports": {
+    "KJFK": {
+      "repo_path": "K/KZNY/JFK_TMA/KJFK/departure_variants.json",
+      "sha256": "4efa2b979f98c6dd2776a54beaa66badeeb42c3c23ec488714f042d81836629a",
+      "size_bytes": 4852
+    }
+  },
+  "published_at": "2026-11-30T12:18:42Z",
+  "repo": "lainoa-software/voiceatc-simulator-community",
+  "schema_version": 1
+}

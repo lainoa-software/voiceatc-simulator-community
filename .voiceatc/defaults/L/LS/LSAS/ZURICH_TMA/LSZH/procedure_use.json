@@ -33,16 +33,24 @@
       "spawn": false
     },
     {
-      "stars": ["WIL3Z"],
+      "stars": [
+        "WIL3Z"
+      ],
       "spawn": false
     },
     {
-      "configs": ["DAY"],
-      "stars": ["RILA2A"],
+      "configs": [
+        "DAY"
+      ],
+      "stars": [
+        "RILA2A"
+      ],
       "spawn": false
     },
     {
-      "configs": ["DAY"],
+      "configs": [
+        "DAY"
+      ],
       "sids": [
         "DEGE3E",
         "DEGE3S",
