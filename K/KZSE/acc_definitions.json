@@ -4,13 +4,8 @@
     {
       "id": "KZSE_CTR",
       "call_sign": "Seattle Center",
-      "services": [
-        "center"
-      ],
-      "unassigned_frequencies": [
-        "119.225",
-        "124.750"
-      ]
+      "services": ["center"],
+      "unassigned_frequencies": ["119.225", "124.750"]
     }
   ],
   "positions": [

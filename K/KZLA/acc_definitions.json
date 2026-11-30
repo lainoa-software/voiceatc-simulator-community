@@ -4,9 +4,7 @@
     {
       "id": "KZLA_CTR",
       "call_sign": "Los Angeles Center",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "118.025",
         "119.050",
@@ -47,49 +45,37 @@
       "call_sign": "KZLA_25",
       "unit": "KZLA_CTR",
       "frequency": "126.525",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZLA_16",
       "unit": "KZLA_CTR",
       "frequency": "124.625",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZLA_26",
       "unit": "KZLA_CTR",
       "frequency": "135.300",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZLA_27",
       "unit": "KZLA_CTR",
       "frequency": "128.375",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZLA_28",
       "unit": "KZLA_CTR",
       "frequency": "132.150",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZLA_30",
       "unit": "KZLA_CTR",
       "frequency": "119.950",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     }
   ]
 }

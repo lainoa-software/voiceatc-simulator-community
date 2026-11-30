@@ -4,9 +4,7 @@
     {
       "id": "KZFW_CTR",
       "call_sign": "Fort Worth Center",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "120.275",
         "120.350",

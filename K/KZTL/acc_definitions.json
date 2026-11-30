@@ -4,9 +4,7 @@
     {
       "id": "KZTL_CTR",
       "call_sign": "Atlanta Center",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "121.350",
         "118.550",
@@ -62,73 +60,55 @@
       "call_sign": "KZTL_05",
       "unit": "KZTL_CTR",
       "frequency": "132.050",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZTL_38",
       "unit": "KZTL_CTR",
       "frequency": "133.100",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZTL_16",
       "unit": "KZTL_CTR",
       "frequency": "134.200",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZTL_21",
       "unit": "KZTL_CTR",
       "frequency": "134.500",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZTL_04",
       "unit": "KZTL_CTR",
       "frequency": "134.950",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZTL_03",
       "unit": "KZTL_CTR",
       "frequency": "128.725",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZTL_50",
       "unit": "KZTL_CTR",
       "frequency": "124.375",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZTL_10",
       "unit": "KZTL_CTR",
       "frequency": "125.575",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZTL_22",
       "unit": "KZTL_CTR",
       "frequency": "119.375",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     }
   ]
 }

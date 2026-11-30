@@ -4,9 +4,7 @@
     {
       "id": "EDMM_CTR",
       "call_sign": "Munich Radar",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "118.235",
         "124.960",
@@ -26,81 +24,61 @@
       "call_sign": "EDMM_NDG_CTR",
       "unit": "EDMM_CTR",
       "frequency": "125.140",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_TRU_CTR",
       "unit": "EDMM_CTR",
       "frequency": "132.635",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_EGG_CTR",
       "unit": "EDMM_CTR",
       "frequency": "129.555",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_RDG_CTR",
       "unit": "EDMM_CTR",
       "frequency": "132.555",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_ALB_CTR",
       "unit": "EDMM_CTR",
       "frequency": "129.100",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_WLD_CTR",
       "unit": "EDMM_CTR",
       "frequency": "136.230",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_STA_CTR",
       "unit": "EDMM_CTR",
       "frequency": "132.455",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_TEG_CTR",
       "unit": "EDMM_CTR",
       "frequency": "133.680",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_FUE_CTR",
       "unit": "EDMM_CTR",
       "frequency": "133.550",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDMM_ZUG_CTR",
       "unit": "EDMM_CTR",
       "frequency": "134.150",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     }
   ]
 }

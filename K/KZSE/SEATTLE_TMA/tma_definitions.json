@@ -4,60 +4,37 @@
     {
       "id": "KSEA_APP",
       "call_sign": "Seattle Approach",
-      "services": [
-        "approach_radar"
-      ],
-      "unassigned_frequencies": [
-        "120.100",
-        "125.900",
-        "126.500",
-        "128.500"
-      ]
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["120.100", "125.900", "126.500", "128.500"]
     },
     {
       "id": "KSEA_TWR",
       "call_sign": "Seattle Tower",
-      "services": [
-        "tower"
-      ],
+      "services": ["tower"],
       "airport": "KSEA",
-      "unassigned_frequencies": [
-        "119.900",
-        "120.950"
-      ]
+      "unassigned_frequencies": ["119.900", "120.950"]
     },
     {
       "id": "KBFI_TWR",
       "call_sign": "Boeing Tower",
-      "services": [
-        "tower"
-      ],
+      "services": ["tower"],
       "airport": "KBFI",
-      "unassigned_frequencies": [
-        "118.300",
-        "120.600"
-      ]
+      "unassigned_frequencies": ["118.300", "120.600"]
     },
     {
       "id": "KPDX_APP",
       "call_sign": "Portland Approach",
-      "services": [
-        "approach_radar"
-      ]
+      "services": ["approach_radar"]
     },
     {
       "id": "KNUW_APP",
       "call_sign": "Whidbey Approach",
-      "services": [
-        "approach_radar"
-      ]
+      "services": ["approach_radar"]
     },
     {
       "id": "KGEG_APP",
       "call_sign": "Spokane Approach",
-      "services": [
-        "approach_radar"
-      ]
+      "services": ["approach_radar"]
     }
   ],
   "positions": [
@@ -65,81 +42,55 @@
       "call_sign": "KSEA_APP",
       "unit": "KSEA_APP",
       "frequency": "125.600",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KSEA_ARR_W_APP",
       "unit": "KSEA_APP",
       "frequency": "125.600",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KSEA_ARR_E_APP",
       "unit": "KSEA_APP",
       "frequency": "123.900",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KSEA_F_APP",
       "unit": "KSEA_APP",
       "frequency": "133.650",
-      "roles": [
-        "final"
-      ]
+      "roles": ["final"]
     },
     {
       "call_sign": "KSEA_DEP_W_APP",
       "unit": "KSEA_APP",
       "frequency": "120.400",
-      "roles": [
-        "departure"
-      ]
+      "roles": ["departure"]
     },
     {
       "call_sign": "KSEA_DEP_E_APP",
       "unit": "KSEA_APP",
       "frequency": "119.200",
-      "roles": [
-        "departure"
-      ]
+      "roles": ["departure"]
     },
     {
       "call_sign": "KPDX_APP",
       "unit": "KPDX_APP",
       "frequency": "118.100",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KNUW_APP",
       "unit": "KNUW_APP",
       "frequency": "118.200",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KGEG_APP",
       "unit": "KGEG_APP",
       "frequency": "123.750",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     }
   ]
 }

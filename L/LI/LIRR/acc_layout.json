@@ -4,30 +4,14 @@
     "LIRR_CTR": {
       "1": {
         "positions": {
-          "LIRR_OV_CTR": [
-            "LIRROV"
-          ],
-          "LIRR_TS_CTR": [
-            "LIRRTS"
-          ],
-          "LIRR_NE_CTR": [
-            "LIRRNE"
-          ],
-          "LIRR_NN_CTR": [
-            "LIRRNN"
-          ],
-          "LIRR_NW_CTR": [
-            "LIRRNW"
-          ],
-          "LIRR_US_CTR": [
-            "LIRRUS"
-          ],
-          "LIRR_NE7_CTR": [
-            "LIRRNE7"
-          ],
-          "LIRR_NW7_CTR": [
-            "LIRRNW7"
-          ]
+          "LIRR_OV_CTR": ["LIRROV"],
+          "LIRR_TS_CTR": ["LIRRTS"],
+          "LIRR_NE_CTR": ["LIRRNE"],
+          "LIRR_NN_CTR": ["LIRRNN"],
+          "LIRR_NW_CTR": ["LIRRNW"],
+          "LIRR_US_CTR": ["LIRRUS"],
+          "LIRR_NE7_CTR": ["LIRRNE7"],
+          "LIRR_NW7_CTR": ["LIRRNW7"]
         }
       }
     }

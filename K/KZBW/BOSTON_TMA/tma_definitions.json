@@ -4,32 +4,20 @@
     {
       "id": "KBOS_APP",
       "call_sign": "Boston Approach",
-      "services": [
-        "approach_radar"
-      ],
-      "unassigned_frequencies": [
-        "119.650",
-        "127.200"
-      ]
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["119.650", "127.200"]
     },
     {
       "id": "KBOS_TWR",
       "call_sign": "Boston Tower",
-      "services": [
-        "tower"
-      ],
+      "services": ["tower"],
       "airport": "KBOS",
-      "unassigned_frequencies": [
-        "128.800",
-        "132.225"
-      ]
+      "unassigned_frequencies": ["128.800", "132.225"]
     },
     {
       "id": "KMHT_APP",
       "call_sign": "Boston Approach",
-      "services": [
-        "approach_radar"
-      ]
+      "services": ["approach_radar"]
     }
   ],
   "positions": [
@@ -37,53 +25,37 @@
       "call_sign": "KBOS_APP",
       "unit": "KBOS_APP",
       "frequency": "118.250",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KBOS_N_APP",
       "unit": "KBOS_APP",
       "frequency": "118.250",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KBOS_S_APP",
       "unit": "KBOS_APP",
       "frequency": "120.600",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KBOS_F_APP",
       "unit": "KBOS_APP",
       "frequency": "126.500",
-      "roles": [
-        "final"
-      ]
+      "roles": ["final"]
     },
     {
       "call_sign": "KBOS_DEP",
       "unit": "KBOS_APP",
       "frequency": "133.000",
-      "roles": [
-        "departure"
-      ]
+      "roles": ["departure"]
     },
     {
       "call_sign": "KMHT_APP",
       "unit": "KMHT_APP",
       "frequency": "124.900",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     }
   ]
 }

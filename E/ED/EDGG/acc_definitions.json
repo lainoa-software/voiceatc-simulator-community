@@ -4,9 +4,7 @@
     {
       "id": "EDGG_CTR",
       "call_sign": "Langen Radar",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "118.750",
         "119.030",
@@ -39,137 +37,103 @@
       "call_sign": "EDGG_TAU_CTR",
       "unit": "EDGG_CTR",
       "frequency": "127.625",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_SIG_CTR",
       "unit": "EDGG_CTR",
       "frequency": "124.900",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_GIN_CTR",
       "unit": "EDGG_CTR",
       "frequency": "124.730",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_GED_CTR",
       "unit": "EDGG_CTR",
       "frequency": "124.430",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_HAB_CTR",
       "unit": "EDGG_CTR",
       "frequency": "134.800",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_HEF_CTR",
       "unit": "EDGG_CTR",
       "frequency": "127.725",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_KIR_CTR",
       "unit": "EDGG_CTR",
       "frequency": "133.460",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_KNG_CTR",
       "unit": "EDGG_CTR",
       "frequency": "125.680",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_KTG_CTR",
       "unit": "EDGG_CTR",
       "frequency": "123.280",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_MAN_CTR",
       "unit": "EDGG_CTR",
       "frequency": "132.155",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_NKRH_CTR",
       "unit": "EDGG_CTR",
       "frequency": "127.500",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_PSA_CTR",
       "unit": "EDGG_CTR",
       "frequency": "125.405",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_RUD_CTR",
       "unit": "EDGG_CTR",
       "frequency": "133.435",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_BAD_CTR",
       "unit": "EDGG_CTR",
       "frequency": "131.300",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_DKB_CTR",
       "unit": "EDGG_CTR",
       "frequency": "125.200",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_LBU_CTR",
       "unit": "EDGG_CTR",
       "frequency": "127.050",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "EDGG_PAD_CTR",
       "unit": "EDGG_CTR",
       "frequency": "135.650",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     }
   ]
 }

@@ -4,9 +4,7 @@
     {
       "id": "KZDC_CTR",
       "call_sign": "Washington Center",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "118.025",
         "118.750",
@@ -66,49 +64,37 @@
       "call_sign": "KZDC_14",
       "unit": "KZDC_CTR",
       "frequency": "132.950",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZDC_17",
       "unit": "KZDC_CTR",
       "frequency": "134.500",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZDC_10",
       "unit": "KZDC_CTR",
       "frequency": "132.275",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZDC_12",
       "unit": "KZDC_CTR",
       "frequency": "126.875",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZDC_32",
       "unit": "KZDC_CTR",
       "frequency": "133.725",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZDC_05",
       "unit": "KZDC_CTR",
       "frequency": "133.550",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     }
   ]
 }

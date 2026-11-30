@@ -4,9 +4,7 @@
     {
       "id": "LOVV_CTR",
       "call_sign": "Wien Radar",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "132.600",
         "118.560",
@@ -41,41 +39,31 @@
       "call_sign": "LOVV_E_CTR",
       "unit": "LOVV_CTR",
       "frequency": "134.440",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LOVV_EU_CTR",
       "unit": "LOVV_CTR",
       "frequency": "135.635",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LOVV_N_CTR",
       "unit": "LOVV_CTR",
       "frequency": "133.800",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LOVV_B_CTR",
       "unit": "LOVV_CTR",
       "frequency": "132.190",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LOVV_S_CTR",
       "unit": "LOVV_CTR",
       "frequency": "128.700",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     }
   ]
 }

@@ -4,9 +4,7 @@
     {
       "id": "KZNY_CTR",
       "call_sign": "New York Center",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "118.550",
         "119.100",
@@ -45,73 +43,55 @@
       "call_sign": "KZNY_56",
       "unit": "KZNY_CTR",
       "frequency": "125.325",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZNY_66",
       "unit": "KZNY_CTR",
       "frequency": "128.300",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZNY_68",
       "unit": "KZNY_CTR",
       "frequency": "118.975",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZNY_36",
       "unit": "KZNY_CTR",
       "frequency": "133.150",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZNY_35",
       "unit": "KZNY_CTR",
       "frequency": "132.600",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZNY_51",
       "unit": "KZNY_CTR",
       "frequency": "134.450",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZNY_55",
       "unit": "KZNY_CTR",
       "frequency": "134.600",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZNY_42",
       "unit": "KZNY_CTR",
       "frequency": "127.175",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "KZNY_86",
       "unit": "KZNY_CTR",
       "frequency": "133.500",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     }
   ]
 }

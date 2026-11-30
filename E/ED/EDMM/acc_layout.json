@@ -4,36 +4,16 @@
     "EDMM_CTR": {
       "1": {
         "positions": {
-          "EDMM_NDG_CTR": [
-            "EDMMNDG"
-          ],
-          "EDMM_TRU_CTR": [
-            "EDMMTRU"
-          ],
-          "EDMM_EGG_CTR": [
-            "EDMMEGG"
-          ],
-          "EDMM_RDG_CTR": [
-            "EDMMRDG"
-          ],
-          "EDMM_ALB_CTR": [
-            "EDMMALB"
-          ],
-          "EDMM_WLD_CTR": [
-            "EDMMWLD"
-          ],
-          "EDMM_STA_CTR": [
-            "EDMMSTA"
-          ],
-          "EDMM_TEG_CTR": [
-            "EDMMTEG"
-          ],
-          "EDMM_FUE_CTR": [
-            "EDMMFUE"
-          ],
-          "EDMM_ZUG_CTR": [
-            "EDMMZUG"
-          ]
+          "EDMM_NDG_CTR": ["EDMMNDG"],
+          "EDMM_TRU_CTR": ["EDMMTRU"],
+          "EDMM_EGG_CTR": ["EDMMEGG"],
+          "EDMM_RDG_CTR": ["EDMMRDG"],
+          "EDMM_ALB_CTR": ["EDMMALB"],
+          "EDMM_WLD_CTR": ["EDMMWLD"],
+          "EDMM_STA_CTR": ["EDMMSTA"],
+          "EDMM_TEG_CTR": ["EDMMTEG"],
+          "EDMM_FUE_CTR": ["EDMMFUE"],
+          "EDMM_ZUG_CTR": ["EDMMZUG"]
         }
       }
     }

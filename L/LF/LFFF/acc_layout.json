@@ -4,60 +4,24 @@
     "LFFF_CTR": {
       "1": {
         "positions": {
-          "LFFF_TN_CTR": [
-            "LFFFTN"
-          ],
-          "LFFF_TP_CTR": [
-            "LFFFTP"
-          ],
-          "LFFF_TE_CTR": [
-            "LFFFTE"
-          ],
-          "LFFF_TM_CTR": [
-            "LFFFTM"
-          ],
-          "LFFF_TL_CTR": [
-            "LFFFTL"
-          ],
-          "LFFF_DG_CTR": [
-            "LFFFDG"
-          ],
-          "LFFF_TH_CTR": [
-            "LFFFTH"
-          ],
-          "LFFF_AO_CTR": [
-            "LFFFAO"
-          ],
-          "LFFF_AR_CTR": [
-            "LFFFAR"
-          ],
-          "LFFF_RT_CTR": [
-            "LFFFRT"
-          ],
-          "LFFF_LOT_CTR": [
-            "LFFFLOT"
-          ],
-          "LFFF_DODG_CTR": [
-            "LFFFDODG"
-          ],
-          "LFFF_UZ_CTR": [
-            "LFFFUZ"
-          ],
-          "LFFF_UK_CTR": [
-            "LFFFUK"
-          ],
-          "LFFF_AP_CTR": [
-            "LFFFAP"
-          ],
-          "LFFF_UP_CTR": [
-            "LFFFUP"
-          ],
-          "LFFF_US_CTR": [
-            "LFFFUS"
-          ],
-          "LFFF_PAR_CTR": [
-            "LFFFPAR"
-          ]
+          "LFFF_TN_CTR": ["LFFFTN"],
+          "LFFF_TP_CTR": ["LFFFTP"],
+          "LFFF_TE_CTR": ["LFFFTE"],
+          "LFFF_TM_CTR": ["LFFFTM"],
+          "LFFF_TL_CTR": ["LFFFTL"],
+          "LFFF_DG_CTR": ["LFFFDG"],
+          "LFFF_TH_CTR": ["LFFFTH"],
+          "LFFF_AO_CTR": ["LFFFAO"],
+          "LFFF_AR_CTR": ["LFFFAR"],
+          "LFFF_RT_CTR": ["LFFFRT"],
+          "LFFF_LOT_CTR": ["LFFFLOT"],
+          "LFFF_DODG_CTR": ["LFFFDODG"],
+          "LFFF_UZ_CTR": ["LFFFUZ"],
+          "LFFF_UK_CTR": ["LFFFUK"],
+          "LFFF_AP_CTR": ["LFFFAP"],
+          "LFFF_UP_CTR": ["LFFFUP"],
+          "LFFF_US_CTR": ["LFFFUS"],
+          "LFFF_PAR_CTR": ["LFFFPAR"]
         }
       }
     }

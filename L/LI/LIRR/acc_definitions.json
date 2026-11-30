@@ -4,9 +4,7 @@
     {
       "id": "LIRR_CTR",
       "call_sign": "Roma Radar",
-      "services": [
-        "center"
-      ],
+      "services": ["center"],
       "unassigned_frequencies": [
         "118.800",
         "119.200",
@@ -45,65 +43,49 @@
       "call_sign": "LIRR_OV_CTR",
       "unit": "LIRR_CTR",
       "frequency": "123.415",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LIRR_TS_CTR",
       "unit": "LIRR_CTR",
       "frequency": "127.350",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LIRR_NE_CTR",
       "unit": "LIRR_CTR",
       "frequency": "124.200",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LIRR_NN_CTR",
       "unit": "LIRR_CTR",
       "frequency": "134.900",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LIRR_NW_CTR",
       "unit": "LIRR_CTR",
       "frequency": "124.800",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LIRR_US_CTR",
       "unit": "LIRR_CTR",
       "frequency": "128.750",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LIRR_NE7_CTR",
       "unit": "LIRR_CTR",
       "frequency": "132.840",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     },
     {
       "call_sign": "LIRR_NW7_CTR",
       "unit": "LIRR_CTR",
       "frequency": "121.315",
-      "roles": [
-        "center"
-      ]
+      "roles": ["center"]
     }
   ]
 }

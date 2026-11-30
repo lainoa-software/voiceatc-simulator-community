@@ -4,67 +4,40 @@
     {
       "id": "KLAX_APP",
       "call_sign": "SoCal Approach",
-      "services": [
-        "approach_radar"
-      ],
-      "unassigned_frequencies": [
-        "125.350",
-        "128.500"
-      ]
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["125.350", "128.500"]
     },
     {
       "id": "KLAX_TWR",
       "call_sign": "Los Angeles Tower",
-      "services": [
-        "tower"
-      ],
+      "services": ["tower"],
       "airport": "KLAX",
-      "unassigned_frequencies": [
-        "120.950",
-        "133.900"
-      ]
+      "unassigned_frequencies": ["120.950", "133.900"]
     },
     {
       "id": "KLGB_TWR",
       "call_sign": "Long Beach Tower",
-      "services": [
-        "tower"
-      ],
+      "services": ["tower"],
       "airport": "KLGB",
-      "unassigned_frequencies": [
-        "119.400",
-        "120.500"
-      ]
+      "unassigned_frequencies": ["119.400", "120.500"]
     },
     {
       "id": "KBUR_APP",
       "call_sign": "SoCal Approach",
-      "services": [
-        "approach_radar"
-      ],
-      "unassigned_frequencies": [
-        "134.200"
-      ]
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["134.200"]
     },
     {
       "id": "KONT_APP",
       "call_sign": "SoCal Approach",
-      "services": [
-        "approach_radar"
-      ],
-      "unassigned_frequencies": [
-        "135.400"
-      ]
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["135.400"]
     },
     {
       "id": "KSNA_APP",
       "call_sign": "SoCal Approach",
-      "services": [
-        "approach_radar"
-      ],
-      "unassigned_frequencies": [
-        "128.100"
-      ]
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["128.100"]
     }
   ],
   "positions": [
@@ -72,73 +45,49 @@
       "call_sign": "KLAX_APP",
       "unit": "KLAX_APP",
       "frequency": "124.900",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KLAX_F_APP",
       "unit": "KLAX_APP",
       "frequency": "124.050",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KLAX_Z_APP",
       "unit": "KLAX_APP",
       "frequency": "124.500",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KLAX_D_APP",
       "unit": "KLAX_APP",
       "frequency": "124.900",
-      "roles": [
-        "final"
-      ]
+      "roles": ["final"]
     },
     {
       "call_sign": "KLAX_S_DEP",
       "unit": "KLAX_APP",
       "frequency": "124.300",
-      "roles": [
-        "departure"
-      ]
+      "roles": ["departure"]
     },
     {
       "call_sign": "KBUR_APP",
       "unit": "KBUR_APP",
       "frequency": "124.600",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KONT_APP",
       "unit": "KONT_APP",
       "frequency": "125.500",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KSNA_APP",
       "unit": "KSNA_APP",
       "frequency": "127.200",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     }
   ]
 }

@@ -4,33 +4,15 @@
     "KZNY_CTR": {
       "1": {
         "positions": {
-          "KZNY_56": [
-            "KZNY56"
-          ],
-          "KZNY_66": [
-            "KZNY66"
-          ],
-          "KZNY_68": [
-            "KZNY68"
-          ],
-          "KZNY_36": [
-            "KZNY36"
-          ],
-          "KZNY_35": [
-            "KZNY35"
-          ],
-          "KZNY_51": [
-            "KZNY51"
-          ],
-          "KZNY_55": [
-            "KZNY55"
-          ],
-          "KZNY_42": [
-            "KZNY42"
-          ],
-          "KZNY_86": [
-            "KZNY86"
-          ]
+          "KZNY_56": ["KZNY56"],
+          "KZNY_66": ["KZNY66"],
+          "KZNY_68": ["KZNY68"],
+          "KZNY_36": ["KZNY36"],
+          "KZNY_35": ["KZNY35"],
+          "KZNY_51": ["KZNY51"],
+          "KZNY_55": ["KZNY55"],
+          "KZNY_42": ["KZNY42"],
+          "KZNY_86": ["KZNY86"]
         }
       }
     }

@@ -4,37 +4,24 @@
     {
       "id": "KDEN_APP",
       "call_sign": "Denver Approach",
-      "services": [
-        "approach_radar"
-      ]
+      "services": ["approach_radar"]
     },
     {
       "id": "KDEN_TWR",
       "call_sign": "Denver Tower",
-      "services": [
-        "tower"
-      ],
+      "services": ["tower"],
       "airport": "KDEN",
-      "unassigned_frequencies": [
-        "124.300",
-        "128.750",
-        "132.350",
-        "135.300"
-      ]
+      "unassigned_frequencies": ["124.300", "128.750", "132.350", "135.300"]
     },
     {
       "id": "KCOS_APP",
       "call_sign": "Colorado Springs Approach",
-      "services": [
-        "approach_radar"
-      ]
+      "services": ["approach_radar"]
     },
     {
       "id": "KCYS_APP",
       "call_sign": "Cheyenne Approach",
-      "services": [
-        "approach_radar"
-      ]
+      "services": ["approach_radar"]
     }
   ],
   "positions": [
@@ -42,111 +29,79 @@
       "call_sign": "KDEN_APP",
       "unit": "KDEN_APP",
       "frequency": "126.550",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KDEN_AR1_APP",
       "unit": "KDEN_APP",
       "frequency": "120.350",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KDEN_AR2_APP",
       "unit": "KDEN_APP",
       "frequency": "119.300",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KDEN_AR3_APP",
       "unit": "KDEN_APP",
       "frequency": "124.950",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KDEN_AR4_APP",
       "unit": "KDEN_APP",
       "frequency": "126.550",
-      "roles": [
-        "feeder"
-      ]
+      "roles": ["feeder"]
     },
     {
       "call_sign": "KDEN_FR1_APP",
       "unit": "KDEN_APP",
       "frequency": "123.850",
-      "roles": [
-        "final"
-      ]
+      "roles": ["final"]
     },
     {
       "call_sign": "KDEN_FR2_APP",
       "unit": "KDEN_APP",
       "frequency": "120.800",
-      "roles": [
-        "final"
-      ]
+      "roles": ["final"]
     },
     {
       "call_sign": "KDEN_DR1_APP",
       "unit": "KDEN_APP",
       "frequency": "126.100",
-      "roles": [
-        "departure"
-      ]
+      "roles": ["departure"]
     },
     {
       "call_sign": "KDEN_DR2_APP",
       "unit": "KDEN_APP",
       "frequency": "127.050",
-      "roles": [
-        "departure"
-      ]
+      "roles": ["departure"]
     },
     {
       "call_sign": "KDEN_DR3_APP",
       "unit": "KDEN_APP",
       "frequency": "128.250",
-      "roles": [
-        "departure"
-      ]
+      "roles": ["departure"]
     },
     {
       "call_sign": "KDEN_DR4_APP",
       "unit": "KDEN_APP",
       "frequency": "128.450",
-      "roles": [
-        "departure"
-      ]
+      "roles": ["departure"]
     },
     {
       "call_sign": "KCOS_APP",
       "unit": "KCOS_APP",
       "frequency": "124.000",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KCYS_APP",
       "unit": "KCYS_APP",
       "frequency": "124.550",
-      "roles": [
-        "feeder",
-        "final",
-        "departure"
-      ]
+      "roles": ["feeder", "final", "departure"]
     }
   ]
 }
