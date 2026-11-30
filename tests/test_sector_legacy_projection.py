@@ -475,6 +475,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/EH/EHAA/AMSTERDAM_TMA",     # adds split FD1/FD2/AR1/AR2 and neighbour EHLE_APP
             "E/EG/EGTT/LONDON_TMA",        # the 09 flow works its own EGLLINT09 sector
             "K/KZNY/JFK_TMA",              # split feeder/final/departure and neighbour approach units
+            "K/KZOA/SFO_TMA",              # split Area B/D seats and neighbour approach units
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",  # schema-3 config-level airports cover HKCTAE/W/HKTMAU
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
             "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA",  # schema-3 config-level airports cover all 7 airports
@@ -511,6 +512,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/ES/ESAA/ESOS_Y/ESOS_APP",
             "E/EG/EGTT/LONDON_TMA",  # the Heathrow seats work the director area; TMA 1 above goes to the LTMA
             "K/KZNY/JFK_TMA",          # 33 stepped TRACON volumes replace single flat volume
+            "K/KZOA/SFO_TMA",          # split Area B/D sectors and neighbour approach volumes
             "K/KZFW/DFW_TMA",
             "K/KZSE/SEATTLE_TMA",
             "L/LE/LECB/LECB_E/PALMA_TMA",
