@@ -185,8 +185,8 @@
     },
     {
       "airport": "LEPA",
-      "kind": "ATZ",
-      "sector": "LEPATZ"
+      "kind": "CTR",
+      "sector": "LEPACTR"
     }
   ]
 }
