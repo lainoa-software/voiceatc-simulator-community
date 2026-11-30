@@ -4,11 +4,63 @@
     "KDCA_APP": {
       "1": {
         "positions": {
-          "KDCA_APP": ["DCA"]
+          "KDCA_APP": [
+            "DCA"
+          ]
         },
-        "airports": ["KDCA"],
+        "airports": [
+          "KDCA"
+        ],
         "valid_for_runways": {
-          "KDCA": ["NORTH", "SOUTH", "NORTH_RW33"]
+          "KDCA": [
+            "NORTH",
+            "SOUTH",
+            "NORTH_RW33"
+          ]
+        }
+      },
+      "1_SPLIT": {
+        "positions": {
+          "KDCA_J_APP": [
+            "KDCAOJA"
+          ],
+          "KDCA_D_APP": [
+            "KDCADEA"
+          ],
+          "KDCA_V_APP": [
+            "KDCAFIN"
+          ],
+          "KDCA_DEP": [
+            "KDCADEP"
+          ]
+        },
+        "airports": [
+          "KDCA"
+        ],
+        "valid_for_runways": {
+          "KDCA": [
+            "NORTH",
+            "SOUTH",
+            "NORTH_RW33"
+          ]
+        }
+      }
+    },
+    "KIAD_APP": {
+      "1": {
+        "positions": {
+          "KIAD_APP": [
+            "KIADAPP"
+          ]
+        }
+      }
+    },
+    "KBWI_APP": {
+      "1": {
+        "positions": {
+          "KBWI_APP": [
+            "KBWIAPP"
+          ]
         }
       }
     }
