@@ -214,6 +214,66 @@
       "departs": ["LEMD"],
       "fix": ["ZMR"],
       "level": "F240"
+    },
+    {
+      "name": "LEMD_ARR_TEN_ARN",
+      "from": "LEMDTEN",
+      "to": "LEMDARN",
+      "arrives": ["LEMD"],
+      "fix": ["SIRGU", "NOSKO"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_TWN_ARN",
+      "from": "LEMDTWN",
+      "to": "LEMDARN",
+      "arrives": ["LEMD"],
+      "fix": ["BUREX", "DAQSE"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_DEP_ARN_TEN",
+      "from": "LEMDARN",
+      "to": "LEMDTEN",
+      "departs": ["LEMD"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_DEP_ARN_TWN",
+      "from": "LEMDARN",
+      "to": "LEMDTWN",
+      "departs": ["LEMD"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_TES_ARS",
+      "from": "LEMDTES",
+      "to": "LEMDARS",
+      "arrives": ["LEMD"],
+      "fix": ["NOSKO", "VENUX"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_ARR_TWS_ARS",
+      "from": "LEMDTWS",
+      "to": "LEMDARS",
+      "arrives": ["LEMD"],
+      "fix": ["SECQO", "ORBIS"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_DEP_ARS_TES",
+      "from": "LEMDARS",
+      "to": "LEMDTES",
+      "departs": ["LEMD"],
+      "level": "F135"
+    },
+    {
+      "name": "LEMD_DEP_ARS_TWS",
+      "from": "LEMDARS",
+      "to": "LEMDTWS",
+      "departs": ["LEMD"],
+      "level": "F135"
     }
   ]
 }

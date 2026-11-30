@@ -48,6 +48,7 @@
   "L/LE/LECM/LECM_R2/MADRID_TMA": {
     "requires": ["community.seat_handoffs", "community.setup_follows_player"],
     "files": [
+      "sector_definitions.json",
       "tma_coordination.json",
       "tma_definitions.json",
       "tma_layout.json"

@@ -29,6 +29,42 @@
       "call_sign": "LEMDALS",
       "unit": "LEMDAPP",
       "frequency": "136.105"
+    },
+    {
+      "call_sign": "LEMDARN",
+      "unit": "LEMDAPP",
+      "frequency": "127.505",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDTEN",
+      "unit": "LEMDAPP",
+      "frequency": "118.400",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDTWN",
+      "unit": "LEMDAPP",
+      "frequency": "136.105",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDARS",
+      "unit": "LEMDAPP",
+      "frequency": "127.505",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDTES",
+      "unit": "LEMDAPP",
+      "frequency": "118.400",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDTWS",
+      "unit": "LEMDAPP",
+      "frequency": "136.105",
+      "roles": ["feeder", "departure"]
     }
   ],
   "zones": [

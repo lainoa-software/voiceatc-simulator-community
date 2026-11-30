@@ -19,6 +19,28 @@
         "valid_for_runways": {
           "LEMD": ["SOUTH"]
         }
+      },
+      "3AND": {
+        "positions": {
+          "LEMDARN": ["LEMDARN", "LEMDCTR"],
+          "LEMDTEN": ["LEMDTEN"],
+          "LEMDTWN": ["LEMDTWN"]
+        },
+        "airports": ["LEMD"],
+        "valid_for_runways": {
+          "LEMD": ["NORTH"]
+        }
+      },
+      "3ASD": {
+        "positions": {
+          "LEMDARS": ["LEMDARS", "LEMDCTR"],
+          "LEMDTES": ["LEMDTES"],
+          "LEMDTWS": ["LEMDTWS"]
+        },
+        "airports": ["LEMD"],
+        "valid_for_runways": {
+          "LEMD": ["SOUTH"]
+        }
       }
     },
     "LEMDTWR": {
