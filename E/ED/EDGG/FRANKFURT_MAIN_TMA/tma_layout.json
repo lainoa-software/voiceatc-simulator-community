@@ -4,20 +4,86 @@
     "EDDF_APP": {
       "07": {
         "positions": {
-          "EDDF_APP": ["DFAN"]
+          "EDDF_APP": [
+            "DFAN"
+          ]
         },
-        "airports": ["EDDF"],
+        "airports": [
+          "EDDF"
+        ],
         "valid_for_runways": {
-          "EDDF": ["07"]
+          "EDDF": [
+            "07"
+          ]
         }
       },
       "25": {
         "positions": {
-          "EDDF_APP": ["DFAN"]
+          "EDDF_APP": [
+            "DFAN"
+          ]
         },
-        "airports": ["EDDF"],
+        "airports": [
+          "EDDF"
+        ],
         "valid_for_runways": {
-          "EDDF": ["25"]
+          "EDDF": [
+            "25"
+          ]
+        }
+      },
+      "07_SPLIT": {
+        "positions": {
+          "EDDF_N_APP": [
+            "DFAN07"
+          ],
+          "EDDF_S_APP": [
+            "DFAS07"
+          ]
+        },
+        "airports": [
+          "EDDF"
+        ],
+        "valid_for_runways": {
+          "EDDF": [
+            "07"
+          ]
+        }
+      },
+      "25_SPLIT": {
+        "positions": {
+          "EDDF_N_APP": [
+            "DFAN25"
+          ],
+          "EDDF_S_APP": [
+            "DFAS25"
+          ]
+        },
+        "airports": [
+          "EDDF"
+        ],
+        "valid_for_runways": {
+          "EDDF": [
+            "25"
+          ]
+        }
+      }
+    },
+    "EDDS_APP": {
+      "1": {
+        "positions": {
+          "EDDS_APP": [
+            "EDDSTMA"
+          ]
+        }
+      }
+    },
+    "EDDL_APP": {
+      "1": {
+        "positions": {
+          "EDDL_APP": [
+            "EDDLTMA"
+          ]
         }
       }
     }

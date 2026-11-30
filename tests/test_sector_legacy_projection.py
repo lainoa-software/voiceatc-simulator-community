@@ -467,6 +467,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
 
         # Named intentional schema-3 / patch-0006 differences for sector_influence.json (all other 120 match exactly):
         intentional_influence_diffs = {
+            "E/ED/EDGG/FRANKFURT_MAIN_TMA",  # adds split DFAN/DFAS and neighbours EDDS_APP/EDDL_APP
             "E/ED/EDMM/EDDM_TMA",          # schema-3 config-level airports widen DMN*/DMS*
             "E/ED/EDMM/EDDN_TMA",          # schema-3 config-level airports widen FRK2 to EDQM
             "E/ED/EDWW/BERLIN_TMA",        # schema-2/3 runway-qualified sector IDs replace DBDN1/2, DBDS1/2
@@ -498,6 +499,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
 
         # Normalized sector_definitions comparison under force_generate=True (all other 127 match):
         intentional_sd_diffs = {
+            "E/ED/EDGG/FRANKFURT_MAIN_TMA",  # adds split North/South 07/25 approach sectors
             "E/ED/EDGG/MUENSTER_OSNABRUECK_TMA",
             "E/ED/EDMM/EDDM_TMA",  # Munich returns to Korbinian Schmidt's outline (#337 replaced it)
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",
