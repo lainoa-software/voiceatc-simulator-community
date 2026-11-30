@@ -4,36 +4,146 @@
     "LEBLAPP": {
       "2CO": {
         "positions": {
-          "LEBLCORE": ["LEBLCORE", "LEBLCTR"]
+          "LEBLCORE": [
+            "LEBLCORE",
+            "LEBLCTR"
+          ]
         },
-        "airports": ["LEBL", "LEGE", "LERS", "LEDA"]
+        "airports": [
+          "LEBL",
+          "LEGE",
+          "LERS",
+          "LEDA"
+        ]
+      },
+      "2CO_SPLIT": {
+        "positions": {
+          "LEBL_F_APP": [
+            "LEBLFW",
+            "LEBLCTR"
+          ],
+          "LEBL_1_APP": [
+            "LEBLT1W"
+          ],
+          "LEBL_2_APP": [
+            "LEBLT2W"
+          ],
+          "LEBL_3_APP": [
+            "LEBLT3W"
+          ],
+          "LEBL_4_APP": [
+            "LEBLT4W"
+          ]
+        },
+        "airports": [
+          "LEBL",
+          "LEGE",
+          "LERS",
+          "LEDA"
+        ],
+        "valid_for_runways": {
+          "LEBL": [
+            "WRL",
+            "WLL"
+          ]
+        }
+      },
+      "2CO_EAST_SPLIT": {
+        "positions": {
+          "LEBL_F_APP": [
+            "LEBLFE",
+            "LEBLCTR"
+          ],
+          "LEBL_1_APP": [
+            "LEBLT1E"
+          ],
+          "LEBL_2_APP": [
+            "LEBLT2E"
+          ],
+          "LEBL_3_APP": [
+            "LEBLT3E"
+          ],
+          "LEBL_4_APP": [
+            "LEBLT4E"
+          ]
+        },
+        "airports": [
+          "LEBL",
+          "LEGE",
+          "LERS",
+          "LEDA"
+        ],
+        "valid_for_runways": {
+          "LEBL": [
+            "ELR"
+          ]
+        }
+      },
+      "2CO_NIGHT_SPLIT": {
+        "positions": {
+          "LEBL_F_APP": [
+            "LEBLFN",
+            "LEBLCTR"
+          ],
+          "LEBL_1_APP": [
+            "LEBLT1N"
+          ],
+          "LEBL_2_APP": [
+            "LEBLT2N"
+          ],
+          "LEBL_3_APP": [
+            "LEBLT3N"
+          ],
+          "LEBL_4_APP": [
+            "LEBLT4N"
+          ]
+        },
+        "airports": [
+          "LEBL",
+          "LEGE",
+          "LERS",
+          "LEDA"
+        ],
+        "valid_for_runways": {
+          "LEBL": [
+            "ENR"
+          ]
+        }
       }
     },
     "LEBLTWR": {
       "1": {
         "positions": {
-          "LEBLTWR": ["LEBLATZ"]
+          "LEBLTWR": [
+            "LEBLATZ"
+          ]
         }
       }
     },
     "LEGETWR": {
       "1": {
         "positions": {
-          "LEGEAPP": ["LEGEAPP"]
+          "LEGEAPP": [
+            "LEGEAPP"
+          ]
         }
       }
     },
     "LERSTWR": {
       "1": {
         "positions": {
-          "LERSAPP": ["LERSAPP"]
+          "LERSAPP": [
+            "LERSAPP"
+          ]
         }
       }
     },
     "LEDATWR": {
       "1": {
         "positions": {
-          "LEDATWR": ["LEDACTR"]
+          "LEDATWR": [
+            "LEDACTR"
+          ]
         }
       }
     }
