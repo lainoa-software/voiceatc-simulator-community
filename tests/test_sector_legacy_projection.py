@@ -485,6 +485,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "K/KZAU/CHICAGO_ORD_TMA",            # schema-3 split configs add *_SPLIT positions for KORD
             "K/KZDV/DENVER_TMA",                 # schema-3 split configs add *_SPLIT positions for KDEN
             "K/KZFW/DFW_TMA",                    # schema-3 split configs add *_SPLIT positions for KDFW
+            "K/KZSE/SEATTLE_TMA",                # schema-3 split configs add *_SPLIT positions for KSEA
             "K/KZTL/ATLANTA_TMA",                # schema-3 config-level airports cover KATL+KPDK across 1/1_SPLIT
             "L/LE/LECB/LECB_W/BARCELONA_TMA",    # schema-2/3 limits LEBLCORE to served airports
             "L/LE/LECB/LECB_E/PALMA_TMA",        # schema-3 config-level airports cover LEIB/LEMH/LEPA

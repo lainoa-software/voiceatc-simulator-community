@@ -4,39 +4,218 @@
     "KSEA_APP": {
       "1SOUTH_DAY": {
         "positions": {
-          "KSEA_APP": ["KSEAAPP"]
+          "KSEA_APP": [
+            "KSEAAPP"
+          ]
         },
-        "airports": ["KSEA", "KBFI"],
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ],
         "valid_for_runways": {
-          "KSEA": ["SOUTH_DAY"]
+          "KSEA": [
+            "SOUTH_DAY"
+          ]
+        }
+      },
+      "1SOUTH_DAY_SPLIT": {
+        "positions": {
+          "KSEA_ARR_W_APP": [
+            "KSEAARRW"
+          ],
+          "KSEA_ARR_E_APP": [
+            "KSEAARRE"
+          ],
+          "KSEA_DEP_W_APP": [
+            "KSEADEPW"
+          ],
+          "KSEA_DEP_E_APP": [
+            "KSEADEPE"
+          ],
+          "KSEA_F_APP": [
+            "KSEAFS"
+          ]
+        },
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ],
+        "valid_for_runways": {
+          "KSEA": [
+            "SOUTH_DAY"
+          ]
         }
       },
       "1SOUTH_NIGHT": {
         "positions": {
-          "KSEA_APP": ["KSEAAPP"]
+          "KSEA_APP": [
+            "KSEAAPP"
+          ]
         },
-        "airports": ["KSEA", "KBFI"],
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ],
         "valid_for_runways": {
-          "KSEA": ["SOUTH_NIGHT"]
+          "KSEA": [
+            "SOUTH_NIGHT"
+          ]
+        }
+      },
+      "1SOUTH_NIGHT_SPLIT": {
+        "positions": {
+          "KSEA_ARR_W_APP": [
+            "KSEAARRW"
+          ],
+          "KSEA_ARR_E_APP": [
+            "KSEAARRE"
+          ],
+          "KSEA_DEP_W_APP": [
+            "KSEADEPW"
+          ],
+          "KSEA_DEP_E_APP": [
+            "KSEADEPE"
+          ],
+          "KSEA_F_APP": [
+            "KSEAFS"
+          ]
+        },
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ],
+        "valid_for_runways": {
+          "KSEA": [
+            "SOUTH_NIGHT"
+          ]
         }
       },
       "1NORTH_DAY": {
         "positions": {
-          "KSEA_APP": ["KSEAAPP"]
+          "KSEA_APP": [
+            "KSEAAPP"
+          ]
         },
-        "airports": ["KSEA", "KBFI"],
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ],
         "valid_for_runways": {
-          "KSEA": ["NORTH_DAY"]
+          "KSEA": [
+            "NORTH_DAY"
+          ]
+        }
+      },
+      "1NORTH_DAY_SPLIT": {
+        "positions": {
+          "KSEA_ARR_W_APP": [
+            "KSEAARRW"
+          ],
+          "KSEA_ARR_E_APP": [
+            "KSEAARRE"
+          ],
+          "KSEA_DEP_W_APP": [
+            "KSEADEPW"
+          ],
+          "KSEA_DEP_E_APP": [
+            "KSEADEPE"
+          ],
+          "KSEA_F_APP": [
+            "KSEAFN"
+          ]
+        },
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ],
+        "valid_for_runways": {
+          "KSEA": [
+            "NORTH_DAY"
+          ]
         }
       },
       "1NORTH_NIGHT": {
         "positions": {
-          "KSEA_APP": ["KSEAAPP"]
+          "KSEA_APP": [
+            "KSEAAPP"
+          ]
         },
-        "airports": ["KSEA", "KBFI"],
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ],
         "valid_for_runways": {
-          "KSEA": ["NORTH_NIGHT"]
+          "KSEA": [
+            "NORTH_NIGHT"
+          ]
         }
+      },
+      "1NORTH_NIGHT_SPLIT": {
+        "positions": {
+          "KSEA_ARR_W_APP": [
+            "KSEAARRW"
+          ],
+          "KSEA_ARR_E_APP": [
+            "KSEAARRE"
+          ],
+          "KSEA_DEP_W_APP": [
+            "KSEADEPW"
+          ],
+          "KSEA_DEP_E_APP": [
+            "KSEADEPE"
+          ],
+          "KSEA_F_APP": [
+            "KSEAFN"
+          ]
+        },
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ],
+        "valid_for_runways": {
+          "KSEA": [
+            "NORTH_NIGHT"
+          ]
+        }
+      }
+    },
+    "KPDX_APP": {
+      "1": {
+        "positions": {
+          "KPDX_APP": [
+            "KPDXAPP"
+          ]
+        },
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ]
+      }
+    },
+    "KNUW_APP": {
+      "1": {
+        "positions": {
+          "KNUW_APP": [
+            "KNUWAPP"
+          ]
+        },
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ]
+      }
+    },
+    "KGEG_APP": {
+      "1": {
+        "positions": {
+          "KGEG_APP": [
+            "KGEGAPP"
+          ]
+        },
+        "airports": [
+          "KSEA",
+          "KBFI"
+        ]
       }
     }
   }
