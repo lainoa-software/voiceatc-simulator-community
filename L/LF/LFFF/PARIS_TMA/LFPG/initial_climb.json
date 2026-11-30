@@ -1,0 +1,50 @@
+{
+  "schema": 3,
+  "airport": "LFPG",
+  "airac_min": 2503,
+  "initial_climb_ft": 10000,
+  "exceptions": [
+    {
+      "sids": [
+        "AGOP6A", "AGOP6B", "AGOP6D", "AGOP6E", "AGOP6G", "AGOP6H", "AGOP6K", "AGOP6L", "AGOP6Z",
+        "AGOP7A", "AGOP7B", "AGOP7D", "AGOP7E", "AGOP7G", "AGOP7H", "AGOP7K", "AGOP7L", "AGOP7Z",
+        "ERIX6A", "ERIX6B", "ERIX6D", "ERIX6E", "ERIX6G", "ERIX6H", "ERIX6K", "ERIX6L", "ERIX6Z",
+        "ERIX7A", "ERIX7B", "ERIX7D", "ERIX7E", "ERIX7G", "ERIX7H", "ERIX7K", "ERIX7L", "ERIX7Z",
+        "LATR6A", "LATR6B", "LATR6D", "LATR6E", "LATR6G", "LATR6H", "LATR6K", "LATR6L", "LATR6Z",
+        "LATR7A", "LATR7B", "LATR7D", "LATR7E", "LATR7G", "LATR7H", "LATR7K", "LATR7L", "LATR7Z",
+        "OKAS6A", "OKAS6B", "OKAS6D", "OKAS6E", "OKAS6G", "OKAS6H", "OKAS6K", "OKAS6L", "OKAS6Z",
+        "OKAS7A", "OKAS7B", "OKAS7D", "OKAS7E", "OKAS7G", "OKAS7H", "OKAS7K", "OKAS7L", "OKAS7Z",
+        "PILU6A", "PILU6B", "PILU6D", "PILU6E", "PILU6G", "PILU6H", "PILU6K", "PILU6L", "PILU6Z",
+        "PILU7A", "PILU7B", "PILU7D", "PILU7E", "PILU7G", "PILU7H", "PILU7K", "PILU7L", "PILU7Z"
+      ],
+      "initial_climb_ft": 12000
+    },
+    {
+      "sids": [
+        "DORD6A", "DORD6B", "DORD6D", "DORD6E", "DORD6G", "DORD6H", "DORD6K", "DORD6L", "DORD6Z",
+        "DORD7A", "DORD7B", "DORD7D", "DORD7E", "DORD7G", "DORD7H", "DORD7K", "DORD7L", "DORD7Z",
+        "MONO6A", "MONO6B", "MONO6D", "MONO6E", "MONO6G", "MONO6H", "MONO6K", "MONO6L", "MONO6Z",
+        "MONO7A", "MONO7B", "MONO7D", "MONO7E", "MONO7G", "MONO7H", "MONO7K", "MONO7L", "MONO7Z",
+        "OLZO6A", "OLZO6B", "OLZO6D", "OLZO6E", "OLZO6G", "OLZO6H", "OLZO6K", "OLZO6L", "OLZO6Z",
+        "OLZO7A", "OLZO7B", "OLZO7D", "OLZO7E", "OLZO7G", "OLZO7H", "OLZO7K", "OLZO7L", "OLZO7Z"
+      ],
+      "initial_climb_ft": 3000
+    },
+    {
+      "sids": ["PO6B", "PO7B"],
+      "initial_climb_ft": 8000
+    },
+    {
+      "sids": ["PO6E", "PO7E"],
+      "initial_climb_ft": 5000
+    },
+    {
+      "sids": ["PO6H", "PO7H"],
+      "initial_climb_ft": 2000
+    },
+    {
+      "sids": ["PO6L", "PO7L"],
+      "initial_climb_ft": 4000
+    }
+  ]
+}

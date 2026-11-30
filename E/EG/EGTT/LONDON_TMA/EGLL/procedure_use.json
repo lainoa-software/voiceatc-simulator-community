@@ -1,0 +1,76 @@
+{
+  "schema": 3,
+  "airport": "EGLL",
+  "airac_min": 2503,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "stars": [
+        "BIG1Z",
+        "LAM1X",
+        "LAM1Y",
+        "LAM1Z",
+        "OCK1Z",
+        "SIRI1Z",
+        "TANE1Z",
+        "TOBI1X"
+      ],
+      "spawn": false
+    },
+    {
+      "configs": [
+        "27"
+      ],
+      "sids": [
+        "BPK5K",
+        "BPK6J",
+        "BPK7F",
+        "CPT3F",
+        "CPT4K",
+        "CPT5J",
+        "DET1J",
+        "DET1K",
+        "DET2F",
+        "GASG2J",
+        "GASG2K",
+        "GOGS2F",
+        "MAXI1F",
+        "MODM1J",
+        "MODM1K",
+        "ULTI1J",
+        "ULTI1K",
+        "UMLA1F"
+      ],
+      "spawn": false
+    },
+    {
+      "configs": [
+        "09"
+      ],
+      "sids": [
+        "BPK5K",
+        "BPK7F",
+        "BPK7G",
+        "CPT3F",
+        "CPT3G",
+        "CPT4K",
+        "DET1K",
+        "DET2F",
+        "DET2G",
+        "GASG2K",
+        "GOGS2F",
+        "GOGS2G",
+        "MAXI1F",
+        "MAXI1G",
+        "MODM1K",
+        "ULTI1K",
+        "UMLA1F",
+        "UMLA1G"
+      ],
+      "spawn": false
+    }
+  ]
+}

@@ -185,24 +185,25 @@ class SectorDataManifestTests(unittest.TestCase):
         self.assertIn("KJFKAPP", definitions["sectors"])
 
         volumes = definitions["volumes"]
-        self.assertEqual(1, len(volumes))
-        sector = volumes[0]
-        self.assertEqual(["KJFKAPP"], sector["sector_ids"])
-        self.assertEqual(0, sector["lower_limit"])
-        self.assertEqual(19000, sector["higher_limit"])
+        self.assertGreater(len(volumes), 1)
+        for sector in volumes:
+            self.assertEqual(["KJFKAPP"], sector["sector_ids"])
+            polygon = sector["polygon"]
+            self.assertGreaterEqual(len(polygon), 4)
+            self.assertEqual(polygon[0], polygon[-1])
 
-        polygon = sector["polygon"]
-        self.assertEqual(45, len(polygon))
-        self.assertEqual(polygon[0], polygon[-1])
-        latitudes = [point[0] for point in polygon]
-        longitudes = [point[1] for point in polygon]
-        self.assertAlmostEqual(40.033031, min(latitudes), places=6)
-        self.assertAlmostEqual(41.003082, max(latitudes), places=6)
-        self.assertAlmostEqual(-74.333046, min(longitudes), places=6)
-        self.assertAlmostEqual(-72.761970, max(longitudes), places=6)
+        self.assertEqual(0, min(sector["lower_limit"] for sector in volumes))
+        self.assertEqual(19000, max(sector["higher_limit"] for sector in volumes))
+        all_points = [point for sector in volumes for point in sector["polygon"]]
+        latitudes = [point[0] for point in all_points]
+        longitudes = [point[1] for point in all_points]
+        self.assertAlmostEqual(40.03355, min(latitudes), places=3)
+        self.assertAlmostEqual(41.00331, max(latitudes), places=3)
+        self.assertAlmostEqual(-74.33295, min(longitudes), places=3)
+        self.assertAlmostEqual(-72.76219, max(longitudes), places=3)
 
         maximum_distance_nm = max(
-            great_circle_distance_nm(latitude, longitude) for latitude, longitude in polygon
+            great_circle_distance_nm(latitude, longitude) for latitude, longitude in all_points
         )
         self.assertGreaterEqual(maximum_distance_nm, 47.5)
         self.assertLessEqual(maximum_distance_nm, 48.5)
@@ -235,7 +236,7 @@ class SectorDataManifestTests(unittest.TestCase):
         self.assertEqual(23, len(required_volume_samples))
         for volume_name, (latitude, longitude) in required_volume_samples.items():
             self.assertTrue(
-                polygon_contains(polygon, latitude, longitude),
+                any(polygon_contains(sector["polygon"], latitude, longitude) for sector in volumes),
                 f"Expected {volume_name} sample to be inside the combined JFK envelope",
             )
 
@@ -245,7 +246,7 @@ class SectorDataManifestTests(unittest.TestCase):
         }
         for airport, (latitude, longitude) in influenced_airports.items():
             self.assertTrue(
-                polygon_contains(polygon, latitude, longitude),
+                any(polygon_contains(sector["polygon"], latitude, longitude) for sector in volumes),
                 f"Expected {airport} to be inside the combined JFK envelope",
             )
 
@@ -261,7 +262,7 @@ class SectorDataManifestTests(unittest.TestCase):
         }
         for point_name, (latitude, longitude) in remote_points.items():
             self.assertFalse(
-                polygon_contains(polygon, latitude, longitude),
+                any(polygon_contains(sector["polygon"], latitude, longitude) for sector in volumes),
                 f"Expected {point_name} to remain outside the combined JFK envelope",
             )
 

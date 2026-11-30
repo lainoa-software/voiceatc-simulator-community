@@ -1,0 +1,14 @@
+{
+  "schema": 3,
+  "airport": "KBOS",
+  "airac_min": 2503,
+  "initial_climb_ft": 5000,
+  "exceptions": [
+    {
+      "sids": [
+        "LOGAN4"
+      ],
+      "initial_climb_ft": 3000
+    }
+  ]
+}

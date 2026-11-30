@@ -1,0 +1,126 @@
+{
+  "schema": 3,
+  "airport": "KSEA",
+  "airac_min": 2503,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "sids": [
+        "ELMAA5"
+      ],
+      "configs": [
+        "NORTH_DAY",
+        "NORTH_NIGHT"
+      ],
+      "spawn": false
+    },
+    {
+      "sids": [
+        "ISBRG1"
+      ],
+      "configs": [
+        "SOUTH_DAY",
+        "SOUTH_NIGHT"
+      ],
+      "spawn": false
+    },
+    {
+      "sids": [
+        "JEFPO1"
+      ],
+      "configs": [
+        "SOUTH_DAY",
+        "SOUTH_NIGHT",
+        "NORTH_DAY"
+      ],
+      "spawn": false
+    },
+    {
+      "sids": [
+        "OZWLD2"
+      ],
+      "configs": [
+        "SOUTH_DAY",
+        "SOUTH_NIGHT",
+        "NORTH_DAY"
+      ],
+      "spawn": false
+    },
+    {
+      "sids": [
+        "BANGR9"
+      ],
+      "configs": [
+        "NORTH_NIGHT"
+      ],
+      "spawn": false
+    }
+  ],
+  "airac_overrides": {
+    "bundled": {
+      "schema": 3,
+      "airport": "KSEA",
+      "airac_min": 2503,
+      "use": [
+        {
+          "kind": "all",
+          "spawn": true
+        },
+        {
+          "sids": [
+            "ELMAA5"
+          ],
+          "configs": [
+            "NORTH_DAY",
+            "NORTH_NIGHT"
+          ],
+          "spawn": false
+        },
+        {
+          "sids": [
+            "ISBRG1"
+          ],
+          "configs": [
+            "SOUTH_DAY",
+            "SOUTH_NIGHT"
+          ],
+          "spawn": false
+        },
+        {
+          "sids": [
+            "JEFPO1"
+          ],
+          "configs": [
+            "SOUTH_DAY",
+            "SOUTH_NIGHT",
+            "NORTH_DAY"
+          ],
+          "spawn": false
+        },
+        {
+          "sids": [
+            "OZWLD1"
+          ],
+          "configs": [
+            "SOUTH_DAY",
+            "SOUTH_NIGHT",
+            "NORTH_DAY"
+          ],
+          "spawn": false
+        },
+        {
+          "sids": [
+            "BANGR9"
+          ],
+          "configs": [
+            "NORTH_NIGHT"
+          ],
+          "spawn": false
+        }
+      ]
+    }
+  }
+}

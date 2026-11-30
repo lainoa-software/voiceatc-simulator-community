@@ -1,0 +1,73 @@
+{
+  "schema": 3,
+  "airport": "EDDF",
+  "airac_min": 2503,
+  "initial_climb_ft": 5000,
+  "exceptions": [
+    {
+      "runways": [
+        "18"
+      ],
+      "initial_climb_ft": 4000
+    },
+    {
+      "sids": [
+        "ANEK1X",
+        "ANEK1Y",
+        "ANEK2X",
+        "ANEK2Y",
+        "ANEK3D",
+        "ANEK4D",
+        "ANEK6E",
+        "ANEK7E",
+        "CIND1X",
+        "CIND1Y",
+        "CIND2D",
+        "CIND2X",
+        "CIND2Y",
+        "CIND3D",
+        "ERTE1D",
+        "SOBR1X",
+        "SOBR1Y",
+        "SOBR2X",
+        "SOBR2Y",
+        "SOBR7D",
+        "SOBR8D",
+        "SOBR8E",
+        "SOBR9E",
+        "SULU3D",
+        "SULU4D"
+      ],
+      "initial_climb_ft": 4000
+    },
+    {
+      "sids": [
+        "MARU3K",
+        "MARU3W",
+        "MARU4K",
+        "MARU4W",
+        "MARU5H",
+        "MARU7H",
+        "MARU7M",
+        "MARU9M",
+        "OBOK2H",
+        "OBOK2M",
+        "OBOK3K",
+        "OBOK3W",
+        "OBOK4H",
+        "OBOK4K",
+        "OBOK4M",
+        "OBOK4W",
+        "TOBA3K",
+        "TOBA3W",
+        "TOBA4K",
+        "TOBA4W",
+        "TOBA5H",
+        "TOBA7H",
+        "TOBA7M",
+        "TOBA9M"
+      ],
+      "initial_climb_ft": 7000
+    }
+  ]
+}

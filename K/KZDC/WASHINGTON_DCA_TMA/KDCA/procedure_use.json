@@ -1,0 +1,40 @@
+{
+  "schema": 3,
+  "airport": "KDCA",
+  "airac_min": 2610,
+  "use": [
+    {
+      "kind": "all",
+      "spawn": true
+    },
+    {
+      "stars": [
+        "IRONS7",
+        "NUMMY3",
+        "TIKEE4"
+      ],
+      "spawn": false
+    }
+  ],
+  "airac_overrides": {
+    "bundled": {
+      "schema": 3,
+      "airport": "KDCA",
+      "airac_min": 2503,
+      "use": [
+        {
+          "kind": "all",
+          "spawn": true
+        },
+        {
+          "stars": [
+            "IRONS7",
+            "NUMMY3",
+            "TIKEE4"
+          ],
+          "spawn": false
+        }
+      ]
+    }
+  }
+}
