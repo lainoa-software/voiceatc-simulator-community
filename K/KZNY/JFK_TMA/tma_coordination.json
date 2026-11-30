@@ -5,41 +5,89 @@
       "name": "KJFK_ARR_CAMRN",
       "from": "KZNY_CTR",
       "to": "KJFK_APP",
-      "arrives": ["KJFK"],
-      "fix": ["CAMRN"],
+      "arrives": [
+        "KJFK"
+      ],
+      "fix": [
+        "CAMRN"
+      ],
       "level": "A110"
     },
     {
       "name": "KJFK_ARR_CCC",
       "from": "KZNY_CTR",
       "to": "KJFK_APP",
-      "arrives": ["KJFK"],
-      "fix": ["CCC"],
+      "arrives": [
+        "KJFK"
+      ],
+      "fix": [
+        "CCC"
+      ],
       "level": "A120"
     },
     {
       "name": "KJFK_ARR_LOVES",
       "from": "KZNY_CTR",
       "to": "KJFK_APP",
-      "arrives": ["KJFK"],
-      "fix": ["LOVES"],
+      "arrives": [
+        "KJFK"
+      ],
+      "fix": [
+        "LOVES"
+      ],
       "level": "A060"
     },
     {
       "name": "KJFK_ARR_JENNO",
       "from": "KZNY_CTR",
       "to": "KJFK_APP",
-      "arrives": ["KJFK"],
-      "fix": ["JENNO"],
+      "arrives": [
+        "KJFK"
+      ],
+      "fix": [
+        "JENNO"
+      ],
       "level": "F230"
     },
     {
       "name": "KJFK_DEP_DEEZZ",
       "from": "KJFK_APP",
       "to": "KZNY_CTR",
-      "departs": ["KJFK"],
-      "fix": ["DEEZZ"],
+      "departs": [
+        "KJFK"
+      ],
+      "fix": [
+        "DEEZZ"
+      ],
       "level": "F190"
+    },
+    {
+      "name": "KJFK_DEP_ZNY",
+      "from": "KJFK_APP",
+      "to": "KZNY_CTR",
+      "departs": [
+        "KJFK",
+        "KFRG"
+      ],
+      "level": "A170"
+    },
+    {
+      "name": "KJFK_ARR_CAMRN_FIN",
+      "from": "KJFK_G_APP",
+      "to": "KJFK_F_APP",
+      "arrives": [
+        "KJFK"
+      ],
+      "level": "A040"
+    },
+    {
+      "name": "KJFK_ARR_ROBER_FIN",
+      "from": "KJFK_K_APP",
+      "to": "KJFK_F_APP",
+      "arrives": [
+        "KJFK"
+      ],
+      "level": "A040"
     }
   ]
 }

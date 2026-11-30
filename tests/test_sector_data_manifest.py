@@ -184,7 +184,8 @@ class SectorDataManifestTests(unittest.TestCase):
         self.assertEqual(3, definitions["schema"])
         self.assertIn("KJFKAPP", definitions["sectors"])
 
-        volumes = definitions["volumes"]
+        # Filter to the primary KJFKAPP envelope volumes; split and neighbour sectors live alongside it.
+        volumes = [s for s in definitions["volumes"] if s["sector_ids"] == ["KJFKAPP"]]
         self.assertGreater(len(volumes), 1)
         for sector in volumes:
             self.assertEqual(["KJFKAPP"], sector["sector_ids"])

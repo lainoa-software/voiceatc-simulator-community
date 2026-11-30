@@ -474,6 +474,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             "E/ED/EDWW/HAMBURG_TMA",       # schema-2/3 adds HAMW
             "E/EH/EHAA/AMSTERDAM_TMA",     # adds split FD1/FD2/AR1/AR2 and neighbour EHLE_APP
             "E/EG/EGTT/LONDON_TMA",        # the 09 flow works its own EGLLINT09 sector
+            "K/KZNY/JFK_TMA",              # split feeder/final/departure and neighbour approach units
             "E/EF/EFIN/EFIN_S/HELSINKI_TMA",  # schema-3 config-level airports cover HKCTAE/W/HKTMAU
             "E/ES/ESAA/ESOS_Y/ESOS_APP",   # schema-3 config-level airports widen S to ESSA
             "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA",  # schema-3 config-level airports cover all 7 airports

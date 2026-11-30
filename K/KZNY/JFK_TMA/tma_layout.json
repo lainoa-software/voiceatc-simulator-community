@@ -4,39 +4,206 @@
     "KJFK_APP": {
       "SOUTH_ARR": {
         "positions": {
-          "KJFK_APP": ["KJFKAPP"]
+          "KJFK_APP": [
+            "KJFKAPP"
+          ]
         },
-        "airports": ["KJFK", "KFRG"],
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ],
         "valid_for_runways": {
-          "KJFK": ["SOUTH_ARR"]
+          "KJFK": [
+            "SOUTH_ARR"
+          ]
+        }
+      },
+      "SOUTH_ARR_SPLIT": {
+        "positions": {
+          "KJFK_G_APP": [
+            "KJFKCAM"
+          ],
+          "KJFK_K_APP": [
+            "KJFKROB"
+          ],
+          "KJFK_F_APP": [
+            "KJFKFIN"
+          ],
+          "KJFK_DEP": [
+            "KJFKDEP"
+          ]
+        },
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ],
+        "valid_for_runways": {
+          "KJFK": [
+            "SOUTH_ARR"
+          ]
         }
       },
       "SOUTH_DEP": {
         "positions": {
-          "KJFK_APP": ["KJFKAPP"]
+          "KJFK_APP": [
+            "KJFKAPP"
+          ]
         },
-        "airports": ["KJFK", "KFRG"],
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ],
         "valid_for_runways": {
-          "KJFK": ["SOUTH_DEP"]
+          "KJFK": [
+            "SOUTH_DEP"
+          ]
+        }
+      },
+      "SOUTH_DEP_SPLIT": {
+        "positions": {
+          "KJFK_G_APP": [
+            "KJFKCAM"
+          ],
+          "KJFK_K_APP": [
+            "KJFKROB"
+          ],
+          "KJFK_F_APP": [
+            "KJFKFIN"
+          ],
+          "KJFK_DEP": [
+            "KJFKDEP"
+          ]
+        },
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ],
+        "valid_for_runways": {
+          "KJFK": [
+            "SOUTH_DEP"
+          ]
         }
       },
       "NORTH": {
         "positions": {
-          "KJFK_APP": ["KJFKAPP"]
+          "KJFK_APP": [
+            "KJFKAPP"
+          ]
         },
-        "airports": ["KJFK", "KFRG"],
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ],
         "valid_for_runways": {
-          "KJFK": ["NORTH"]
+          "KJFK": [
+            "NORTH"
+          ]
+        }
+      },
+      "NORTH_SPLIT": {
+        "positions": {
+          "KJFK_G_APP": [
+            "KJFKCAM"
+          ],
+          "KJFK_K_APP": [
+            "KJFKROB"
+          ],
+          "KJFK_F_APP": [
+            "KJFKFIN"
+          ],
+          "KJFK_DEP": [
+            "KJFKDEP"
+          ]
+        },
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ],
+        "valid_for_runways": {
+          "KJFK": [
+            "NORTH"
+          ]
         }
       },
       "NORTHWEST": {
         "positions": {
-          "KJFK_APP": ["KJFKAPP"]
+          "KJFK_APP": [
+            "KJFKAPP"
+          ]
         },
-        "airports": ["KJFK", "KFRG"],
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ],
         "valid_for_runways": {
-          "KJFK": ["NORTHWEST"]
+          "KJFK": [
+            "NORTHWEST"
+          ]
         }
+      },
+      "NORTHWEST_SPLIT": {
+        "positions": {
+          "KJFK_G_APP": [
+            "KJFKCAM"
+          ],
+          "KJFK_K_APP": [
+            "KJFKROB"
+          ],
+          "KJFK_F_APP": [
+            "KJFKFIN"
+          ],
+          "KJFK_DEP": [
+            "KJFKDEP"
+          ]
+        },
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ],
+        "valid_for_runways": {
+          "KJFK": [
+            "NORTHWEST"
+          ]
+        }
+      }
+    },
+    "KLGA_APP": {
+      "1": {
+        "positions": {
+          "KLGA_APP": [
+            "KLGAAPP"
+          ]
+        },
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ]
+      }
+    },
+    "KEWR_APP": {
+      "1": {
+        "positions": {
+          "KEWR_APP": [
+            "KEWRAPP"
+          ]
+        },
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ]
+      }
+    },
+    "KISP_APP": {
+      "1": {
+        "positions": {
+          "KISP_APP": [
+            "KISPAPP"
+          ]
+        },
+        "airports": [
+          "KJFK",
+          "KFRG"
+        ]
       }
     }
   }
