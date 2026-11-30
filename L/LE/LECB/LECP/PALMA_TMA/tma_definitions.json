@@ -175,6 +175,22 @@
       "frequency": "128.975",
       "roles": ["center"],
       "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPGTM",
+      "unit": "LEPAAPP",
+      "frequency": "129.255",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEMH"],
+      "map_kind": "center"
+    },
+    {
+      "call_sign": "LECPRUT",
+      "unit": "LEPAAPP",
+      "frequency": "129.255",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["LEIB", "LEMH"],
+      "map_kind": "center"
     }
   ],
   "zones": [
