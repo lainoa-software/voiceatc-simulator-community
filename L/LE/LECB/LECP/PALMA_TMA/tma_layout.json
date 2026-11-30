@@ -5,10 +5,8 @@
       "3D": {
         "positions": {
           "LECPAPR": ["LECPAPR"],
-          "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"]
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },
@@ -72,6 +70,13 @@
           "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
         },
         "airports": ["LEPA"]
+      },
+      "2A": {
+        "positions": {
+          "LECPAPR": ["LECPAPR"],
+          "LECPRUT": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW", "LECPMXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
       }
     },
     "LEMHTWR": {
