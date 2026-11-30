@@ -12,12 +12,10 @@
       },
       "4F": {
         "positions": {
+          "LECPGTX": ["LECPGTX"],
           "LECPAPR": ["LECPAPR"],
           "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPIAE": ["LECPIAE"],
-          "LECPIAW": ["LECPIAW"],
-          "LECPGTX": ["LECPGXX", "LECPTXX"]
+          "LECPIXX": ["LECPIXX"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       },
@@ -67,7 +65,7 @@
       },
       "1A": {
         "positions": {
-          "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
+          "LECPALP": ["LECPALP"]
         },
         "airports": ["LEPA"]
       }
