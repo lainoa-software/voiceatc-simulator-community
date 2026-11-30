@@ -695,6 +695,157 @@ class TmaCheckerTests(unittest.TestCase):
                 MODULE.check_bundle(bundle),
             )
 
+    def test_acc_configurations_valid_and_invalid_links(self) -> None:
+        acc_units = [
+            {"id": "ZZCC_CTR", "call_sign": "Zed Control", "services": ["center"]},
+            {"id": "ZZCC_R1_CTR", "part_of": "ZZCC_CTR"},
+        ]
+        acc_configurations = {
+            "ZZCC_R1_CTR": {"8A": {"positions": {"ZZR1_8A": ["ZZR1_8A"]}}},
+        }
+        defs = {
+            "schema": 3,
+            "units": [{"id": "ZZAA_APP", "call_sign": "Alpha Approach", "services": ["approach_radar"]}],
+            "positions": [{"call_sign": "ZZAA_APP", "unit": "ZZAA_APP", "frequency": "119.100"}],
+        }
+        base_entry = {
+            "positions": {"ZZAA_APP": ["ZZAA_CORE"]},
+            "airports": ["ZZAA"],
+        }
+
+        valid_layout = {
+            "schema": 3,
+            "configurations": {
+                "ZZAA_APP": {"8AN": {**base_entry, "acc_configurations": {"ZZCC_R1_CTR": "8A"}}}
+            },
+        }
+        self.assertEqual(
+            [],
+            MODULE.check(defs, valid_layout, "ZZ_TMA", {"ZZAA_CORE"}, acc_units, [], None, {}, acc_configurations),
+        )
+
+        unknown_unit_layout = {
+            "schema": 3,
+            "configurations": {
+                "ZZAA_APP": {"8AN": {**base_entry, "acc_configurations": {"BAD_CTR": "8A"}}}
+            },
+        }
+        bad_unit = MODULE.check(
+            defs, unknown_unit_layout, "ZZ_TMA", {"ZZAA_CORE"}, acc_units, [], None, {}, acc_configurations
+        )
+        self.assertEqual(
+            [("TMA_ACC_LINK_UNIT_UNKNOWN", "configurations.ZZAA_APP.8AN.acc_configurations.BAD_CTR")],
+            [(p.code, p.where) for p in bad_unit],
+        )
+        self.assertEqual(
+            'ZZ_TMA/tma_layout.json configurations.ZZAA_APP.8AN.acc_configurations.BAD_CTR: '
+            'centre unit "BAD_CTR" for configuration "8A" is not in acc_layout.json.',
+            bad_unit[0].message("ZZ_TMA"),
+        )
+
+        non_center_layout = {
+            "schema": 3,
+            "configurations": {
+                "ZZAA_APP": {"8AN": {**base_entry, "acc_configurations": {"ZZAA_APP": "8AN"}}}
+            },
+        }
+        non_center = MODULE.check(
+            defs, non_center_layout, "ZZ_TMA", {"ZZAA_CORE"}, acc_units, [], None, {}, acc_configurations
+        )
+        self.assertEqual(
+            [("TMA_ACC_LINK_UNIT_UNKNOWN", "configurations.ZZAA_APP.8AN.acc_configurations.ZZAA_APP")],
+            [(p.code, p.where) for p in non_center],
+        )
+        self.assertIn("ZZAA_APP", non_center[0].message("ZZ_TMA"))
+        self.assertIn("8AN", non_center[0].message("ZZ_TMA"))
+
+        unknown_cfg_layout = {
+            "schema": 3,
+            "configurations": {
+                "ZZAA_APP": {"8AN": {**base_entry, "acc_configurations": {"ZZCC_R1_CTR": "BAD_CFG"}}}
+            },
+        }
+        bad_cfg = MODULE.check(
+            defs, unknown_cfg_layout, "ZZ_TMA", {"ZZAA_CORE"}, acc_units, [], None, {}, acc_configurations
+        )
+        self.assertEqual(
+            [("TMA_ACC_LINK_CONFIG_UNKNOWN", "configurations.ZZAA_APP.8AN.acc_configurations.ZZCC_R1_CTR")],
+            [(p.code, p.where) for p in bad_cfg],
+        )
+        self.assertEqual(
+            'ZZ_TMA/tma_layout.json configurations.ZZAA_APP.8AN.acc_configurations.ZZCC_R1_CTR: '
+            'configuration "BAD_CFG" for centre unit "ZZCC_R1_CTR" is not in acc_layout.json.',
+            bad_cfg[0].message("ZZ_TMA"),
+        )
+
+        acc_defs = {
+            "schema": 3,
+            "units": acc_units,
+            "positions": [{"call_sign": "ZZR1_8A", "unit": "ZZCC_R1_CTR", "frequency": "132.200"}],
+        }
+        acc_layout_with_links = {
+            "schema": 3,
+            "configurations": {
+                "ZZCC_R1_CTR": {
+                    "8A": {
+                        "positions": {"ZZR1_8A": ["ZZR1_8A"]},
+                        "acc_configurations": {"ZZCC_CTR": "8A"},
+                    }
+                }
+            },
+        }
+        acc_problems = MODULE.check_acc(acc_defs, acc_layout_with_links, "ZZCC", {"ZZR1_8A"})
+        self.assertEqual([("TMA_UNKNOWN_KEY", "configurations.ZZCC_R1_CTR.8A")], [(p.code, p.where) for p in acc_problems])
+        self.assertEqual(
+            'ZZCC/acc_layout.json configurations.ZZCC_R1_CTR.8A: unknown field "acc_configurations". '
+            'Allowed here: airports, positions, valid_for_runways.',
+            acc_problems[0].message("ZZCC"),
+        )
+
+    def test_check_bundle_validates_acc_configurations_against_acc_layout(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            bundle = self._seed_bundle(
+                root / "L" / "LE" / "LECM",
+                "MADRID_TMA",
+                MADRID,
+                "madrid_tma_definitions.json",
+                "madrid_tma_layout.json",
+                "madrid_acc_definitions.json",
+                "madrid_acc_layout.json",
+                "madrid_coordination.json",
+            )
+            acc_layout_path = root / "L" / "LE" / "LECM" / "acc_layout.json"
+            acc_layout = json.loads(acc_layout_path.read_text(encoding="utf-8"))
+            acc_layout["configurations"]["MAD_CTR"]["8A"] = acc_layout["configurations"]["MAD_CTR"]["1"]
+            acc_layout_path.write_text(json.dumps(acc_layout, indent=2) + "\n", encoding="utf-8")
+
+            tma_layout_path = bundle / "tma_layout.json"
+            payload = json.loads(tma_layout_path.read_text(encoding="utf-8"))
+            payload["configurations"]["MAD_APP"]["1AND"]["acc_configurations"] = {"MAD_CTR": "8A"}
+            tma_layout_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+            self.assertEqual([], MODULE.check_bundle(bundle))
+
+            payload["configurations"]["MAD_APP"]["1AND"]["acc_configurations"] = {"NO_SUCH_CTR": "8A"}
+            tma_layout_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+            self.assertEqual(
+                [
+                    'MADRID_TMA/tma_layout.json configurations.MAD_APP.1AND.acc_configurations.NO_SUCH_CTR: '
+                    'centre unit "NO_SUCH_CTR" for configuration "8A" is not in acc_layout.json.'
+                ],
+                MODULE.check_bundle(bundle),
+            )
+
+            payload["configurations"]["MAD_APP"]["1AND"]["acc_configurations"] = {"MAD_CTR": "NO_SUCH_CFG"}
+            tma_layout_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+            self.assertEqual(
+                [
+                    'MADRID_TMA/tma_layout.json configurations.MAD_APP.1AND.acc_configurations.MAD_CTR: '
+                    'configuration "NO_SUCH_CFG" for centre unit "MAD_CTR" is not in acc_layout.json.'
+                ],
+                MODULE.check_bundle(bundle),
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

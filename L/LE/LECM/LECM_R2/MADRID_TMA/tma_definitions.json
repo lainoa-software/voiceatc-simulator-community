@@ -29,6 +29,186 @@
       "call_sign": "LEMDALS",
       "unit": "LEMDAPP",
       "frequency": "136.105"
+    },
+    {
+      "call_sign": "LEMDARN",
+      "unit": "LEMDAPP",
+      "frequency": "127.505",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDTEN",
+      "unit": "LEMDAPP",
+      "frequency": "118.400",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDTWN",
+      "unit": "LEMDAPP",
+      "frequency": "136.105",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDARS",
+      "unit": "LEMDAPP",
+      "frequency": "127.505",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDTES",
+      "unit": "LEMDAPP",
+      "frequency": "118.400",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDTWS",
+      "unit": "LEMDAPP",
+      "frequency": "136.105",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDAPN",
+      "unit": "LEMDAPP",
+      "frequency": "127.505",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDRNN",
+      "unit": "LEMDAPP",
+      "frequency": "118.400",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDRSN",
+      "unit": "LEMDAPP",
+      "frequency": "136.105",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDTNN",
+      "unit": "LEMDAPP",
+      "frequency": "124.230",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDAPS",
+      "unit": "LEMDAPP",
+      "frequency": "127.505",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDRNS",
+      "unit": "LEMDAPP",
+      "frequency": "136.105",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDRSS",
+      "unit": "LEMDAPP",
+      "frequency": "118.400",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDTSS",
+      "unit": "LEMDAPP",
+      "frequency": "124.230",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDAWN",
+      "unit": "LEMDAPP",
+      "frequency": "127.505",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDAEN",
+      "unit": "LEMDAPP",
+      "frequency": "127.100",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDRWN",
+      "unit": "LEMDAPP",
+      "frequency": "128.700",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "LEMDREN",
+      "unit": "LEMDAPP",
+      "frequency": "134.955",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "LEMDDWN",
+      "unit": "LEMDAPP",
+      "frequency": "124.230",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "LEMDDEN",
+      "unit": "LEMDAPP",
+      "frequency": "131.175",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "LEMDWIN",
+      "unit": "LEMDAPP",
+      "frequency": "136.105",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDEIN",
+      "unit": "LEMDAPP",
+      "frequency": "118.400",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDAWS",
+      "unit": "LEMDAPP",
+      "frequency": "127.505",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDAES",
+      "unit": "LEMDAPP",
+      "frequency": "127.100",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LEMDRWS",
+      "unit": "LEMDAPP",
+      "frequency": "128.700",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "LEMDRES",
+      "unit": "LEMDAPP",
+      "frequency": "134.955",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "LEMDDWS",
+      "unit": "LEMDAPP",
+      "frequency": "124.230",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "LEMDDES",
+      "unit": "LEMDAPP",
+      "frequency": "131.175",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "LEMDWIS",
+      "unit": "LEMDAPP",
+      "frequency": "136.105",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "LEMDEIS",
+      "unit": "LEMDAPP",
+      "frequency": "118.400",
+      "roles": ["feeder", "departure"]
     }
   ],
   "zones": [
