@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "410f49c9753019d07a1e7a9eb09953ca900c99d1",
+  "commit_sha": "9e2adb4880119c8a5e2c582ade495e7ea329463e",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-11-30/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-01/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -141,8 +141,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/E/ED/EDGG/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "a9e974d96494eb1790dfce954110c862937133f1145240201a4b5350fc359f75",
-          "size_bytes": 957
+          "sha256": "e1072f4040214d5df50e83b5d426f567c153ee5f3ba9b15809e519b0a08bd68f",
+          "size_bytes": 2847
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/E/ED/EDGG/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "70257b10288ca751fcee4ca4ca307fc2ab662b66ba870a0efeefcf1a04d8c1ec",
+          "size_bytes": 787
+        },
+        "definitions": {
+          "repo_path": "airac_variants/E/ED/EDGG/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "30cc5cff983d955e161aee0257ffbfe2c32a77d078f8959f88e12c7c8221e8c1",
+          "size_bytes": 35541
         }
       },
       "id": "E/ED/EDGG",
@@ -223,8 +235,8 @@
         "definitions": {
           "repo_path": "airac_variants/E/ED/EDGG/FRANKFURT_MAIN_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "7a044cbf1d14b118b5af24f2146e66e7e8ffc26f7cdf804a57edbf326647d447",
-          "size_bytes": 11772
+          "sha256": "4e317b42bc5089f7ed2bb56117ead7b5ae7bfe943bfe1b9e9a22451e8927bb1c",
+          "size_bytes": 20062
         },
         "tma_coordination": {
           "repo_path": "airac_variants/E/ED/EDGG/FRANKFURT_MAIN_TMA/tma_coordination.json",
@@ -235,14 +247,14 @@
         "tma_definitions": {
           "repo_path": "airac_variants/E/ED/EDGG/FRANKFURT_MAIN_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "e92e6d80f139fa6f0afb9adf3e354c43f9035b983b38035f780683ee04330280",
-          "size_bytes": 704
+          "sha256": "127c0080ff346f19c5373efda4700e77d791d18b7e5b711fde6d8804acb0eb2c",
+          "size_bytes": 1548
         },
         "tma_layout": {
           "repo_path": "airac_variants/E/ED/EDGG/FRANKFURT_MAIN_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "adf581860d09d8f11afbdd8219876bdfd1749fb4e162a18f4c150c82f6af20ba",
-          "size_bytes": 436
+          "sha256": "af84ee506462f3447a076519d33af9a389d8fd4ecffb895099b377f4fd554f18",
+          "size_bytes": 1118
         }
       },
       "id": "E/ED/EDGG/FRANKFURT_MAIN_TMA",
@@ -429,8 +441,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/E/ED/EDMM/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "d2bbcbf6331e1f34162ec27e669351fbb8e793a6546622a7396b9dc44f316915",
-          "size_bytes": 634
+          "sha256": "e481e12ce3073d29fad7ac3be46330545958e93a245bf8cd7896795f205d9589",
+          "size_bytes": 1689
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/E/ED/EDMM/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "ffcf5cff7f09a92d231b9a89ca93706fe129b709ae1ea541ff183f4aa6d0c434",
+          "size_bytes": 512
+        },
+        "definitions": {
+          "repo_path": "airac_variants/E/ED/EDMM/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "9d0b93e82bf8aa6ec84719050454a53b6e63edd7b6bfeaabaf3d3481cdbb0112",
+          "size_bytes": 13111
         }
       },
       "id": "E/ED/EDMM",
@@ -511,8 +535,8 @@
         "definitions": {
           "repo_path": "airac_variants/E/ED/EDMM/EDDM_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "af8ab83afce5788b8896ef10b2d2f664af90a7f945933d8c2045795be59a3ac1",
-          "size_bytes": 10338
+          "sha256": "4c90ddb2958c9cdd09c7c6d67e39052f1d48a174c203b5011587730ef0f27307",
+          "size_bytes": 15218
         },
         "tma_coordination": {
           "repo_path": "airac_variants/E/ED/EDMM/EDDM_TMA/tma_coordination.json",
@@ -523,14 +547,14 @@
         "tma_definitions": {
           "repo_path": "airac_variants/E/ED/EDMM/EDDM_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "8ca62ac0d4d65dd21efe651f8add19883943688a97eacab37d0423edef158eb3",
-          "size_bytes": 908
+          "sha256": "9698dcdc3f40408fd7cc61fb300450efb6de0ae3800f5f906cb208d5f1c97d81",
+          "size_bytes": 2718
         },
         "tma_layout": {
           "repo_path": "airac_variants/E/ED/EDMM/EDDM_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "91fbf406c138a949dcb8ced994a9982181114aa24925ae97d87aa2e1a82acc41",
-          "size_bytes": 1648
+          "sha256": "837f54b25311059e82fd365b8a2bbf82089935efca40a2a80c3d0dc5747b6d4f",
+          "size_bytes": 3585
         }
       },
       "id": "E/ED/EDMM/EDDM_TMA",
@@ -805,8 +829,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/E/EG/EGTT/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "0e0a6689ab951c45c68a831f4143029d3eecc98804bb04832dd9faacdb9f694f",
-          "size_bytes": 1358
+          "sha256": "549f59e075f93085e088130cdcaae761fc2c2b7609dea25aefdc188d57cf335b",
+          "size_bytes": 2006
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/E/EG/EGTT/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "9f61fa615b50eeb79264a785a7d9f08bc1e4c0dc6db6fecea8b93283077e5fde",
+          "size_bytes": 340
+        },
+        "definitions": {
+          "repo_path": "airac_variants/E/EG/EGTT/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "25df24463ae5bf5e6e4585b2cf45529415f1fe31ac48b16da69e98e37dad63ea",
+          "size_bytes": 77227
         }
       },
       "id": "E/EG/EGTT",
@@ -843,26 +879,26 @@
         "definitions": {
           "repo_path": "airac_variants/E/EG/EGTT/LONDON_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "930f7859e974946b8d46a0c582b777d0e40c023faf8c8cb766e81bdaee7da559",
-          "size_bytes": 47365
+          "sha256": "bfd4e2671d7cc40d8ccee5a52fd569b9e09364b173d51355ded068a265a1236d",
+          "size_bytes": 35226
         },
         "tma_coordination": {
           "repo_path": "airac_variants/E/EG/EGTT/LONDON_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "7351279f3495917b15b8a6ae884fc22f439c3e103366c8d7761aaa22deaff65f",
-          "size_bytes": 896
+          "sha256": "d7a4347f4fd52e84bd83878fd144c180067b48f38ddddf998e0a742352e73f22",
+          "size_bytes": 1940
         },
         "tma_definitions": {
           "repo_path": "airac_variants/E/EG/EGTT/LONDON_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "4396b3a4d18a9fc17a6d5034ebb52cf572076d34b28e5ee81dcd5657e3c98e57",
-          "size_bytes": 534
+          "sha256": "8377cbcee3d7a8dcd1a3dbb021e23c234e6fe110e36304f9e0a7db472abdbf6a",
+          "size_bytes": 2448
         },
         "tma_layout": {
           "repo_path": "airac_variants/E/EG/EGTT/LONDON_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "aa1214925154b2d0193b9cb98699541bf8bcdb8c13dd83962c71689ebca1abb0",
-          "size_bytes": 454
+          "sha256": "b6b2237ef79a3d0a0511a9f781581421b2dc522d75d640fe9283adb7480cd0d1",
+          "size_bytes": 1564
         }
       },
       "id": "E/EG/EGTT/LONDON_TMA",
@@ -873,8 +909,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/E/EH/EHAA/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "ac3e6e908baf12eb56eee2ee3cf8b55f38c1eb3f22794e7af3dffda8ea86d37a",
-          "size_bytes": 447
+          "sha256": "3befc99fde74eb89fbe32e1b7ead1ac1e0a508910b816be49539a245ef7407d0",
+          "size_bytes": 776
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/E/EH/EHAA/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "76cb079d626b050d053abb0e8172b6845d7a5b8162539ab63c9faecd35cab4d3",
+          "size_bytes": 233
+        },
+        "definitions": {
+          "repo_path": "airac_variants/E/EH/EHAA/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "eb1266af1bfe14c577e7d1d0ef09ad0d193b0a6dbd4d608df775acf8b9d70496",
+          "size_bytes": 9470
         }
       },
       "id": "E/EH/EHAA",
@@ -911,8 +959,8 @@
         "definitions": {
           "repo_path": "airac_variants/E/EH/EHAA/AMSTERDAM_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "f93e49e62506066292828ddd4331e7ff1985a860009ab096ec84729a6ab31482",
-          "size_bytes": 22115
+          "sha256": "283a041c2d5c5071bdfc68f849959843903aa429803273f2620b48622bd3995a",
+          "size_bytes": 20745
         },
         "tma_coordination": {
           "repo_path": "airac_variants/E/EH/EHAA/AMSTERDAM_TMA/tma_coordination.json",
@@ -923,14 +971,14 @@
         "tma_definitions": {
           "repo_path": "airac_variants/E/EH/EHAA/AMSTERDAM_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "2f02c5563a1db5768c589ca5dbfb210c11ebc9b770fc4018d095c2796ae417d2",
-          "size_bytes": 541
+          "sha256": "ee4becd77eb0e457bf8a1f64d3769d2358137bd00461b12a9c8605310fa6b896",
+          "size_bytes": 1594
         },
         "tma_layout": {
           "repo_path": "airac_variants/E/EH/EHAA/AMSTERDAM_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "93c4b69570f8262e9aa073b866106015fea4545a9c60df2eaeefa467e9be20e7",
-          "size_bytes": 699
+          "sha256": "181eb615e807923c8ad2a4692025a22c08d0286b4446452328c352874e3c2334",
+          "size_bytes": 1883
         }
       },
       "id": "E/EH/EHAA/AMSTERDAM_TMA",
@@ -1461,8 +1509,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZAU/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "963a78033b19ba251981a26450d0ad4124002650fc82c84a54637ef6c1c0a4bb",
-          "size_bytes": 1472
+          "sha256": "305a0175d8ea6c3c8ef8bca6bdaa610c36283e1dbaf2e2578593d488ffdc7e0e",
+          "size_bytes": 3013
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZAU/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "565034d5dedeea953c4fa0171fdc7ccd4f063e9719cfc0b188e07e08df8fe21d",
+          "size_bytes": 825
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZAU/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "ef3da089be7a2bebbd28aff7154b8f5c716fbf8f7c317ab8334e06d49aa6a386",
+          "size_bytes": 37406
         }
       },
       "id": "K/KZAU",
@@ -1499,26 +1559,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZAU/CHICAGO_ORD_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "8e6d2bb4fe22f35e59d025d16e2cb6adf6f653d57962e78289f756f7ac8ae18a",
-          "size_bytes": 6581
+          "sha256": "f4ae0fc31b2ac347845c387bfd51e14b8f3b817721208f32418e2ccea0ace656",
+          "size_bytes": 22934
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZAU/CHICAGO_ORD_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "b5fb93c6e7cb192b20fd15d28ba71592e27882bcfb52a29d3462a0cf46b0ff56",
-          "size_bytes": 880
+          "sha256": "0d6e108378b027ab38a29ef8fdba4f188260e60c61b4fee3e95cd6e88fa59771",
+          "size_bytes": 895
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZAU/CHICAGO_ORD_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "742a7a0b75daf1d48ae7a5f317303f996f2acf133823bda7761d1151b74d03b5",
-          "size_bytes": 673
+          "sha256": "f89f378fd03aa28e75a258d266fed5b5edf701165f5cde80a84990c41e27777b",
+          "size_bytes": 2922
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZAU/CHICAGO_ORD_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "098b217f9c2ebbd5a836660504c36d863d22e05992c5c3897ab6f05a689f8c77",
-          "size_bytes": 2204
+          "sha256": "9824b0cdcfe7c91e66129c9d1a0b4ba068772e6c8d0b7b8befd88d72d25ec4d0",
+          "size_bytes": 7990
         }
       },
       "id": "K/KZAU/CHICAGO_ORD_TMA",
@@ -1573,8 +1633,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZBW/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "a823db4b96ce5ffcd57ee9fc8666e95c333e9b69a4a76fb472f6a408aef81c40",
-          "size_bytes": 958
+          "sha256": "f25c56b40da7e47b078fc0f0878d0d70e4e4c0a42731bf4d0379a19a3f2f2732",
+          "size_bytes": 1596
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZBW/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "6cf12316756bd3f2012c45f56ba76de4f976f1e30eca2ec3ce875e9f61d7b6da",
+          "size_bytes": 320
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZBW/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "7a5e3ee61a874d13015d413bffd06d33ad1ea12c4b541d1e017db79975ec33e2",
+          "size_bytes": 7872
         }
       },
       "id": "K/KZBW",
@@ -1611,26 +1683,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZBW/BOSTON_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "b9f830543ed9dfb9c5e86d9520c766e6e5c5b94a81ffb9ce80b7de336be00566",
-          "size_bytes": 1066
+          "sha256": "079bc87196e4a092f5707bc7aac144b4f3a61b8836e853d4288c4d47eb66c5d4",
+          "size_bytes": 6137
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZBW/BOSTON_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "234fe9d0e2c9d769c37ce620935b954795f10bbfeba5861b3f283364c9d8d7cb",
-          "size_bytes": 712
+          "sha256": "8aca1ab0535263decbda55b564cb753460e12ff19a25562c7b946a8b8deb0671",
+          "size_bytes": 1433
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZBW/BOSTON_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "7db86c652dfbd1d9a9a788e98b4b17217522b1667b9c67bc6a3f91826f555c67",
-          "size_bytes": 504
+          "sha256": "cd1c84fbe7ff86627bce39c28c392769b74675ace653e5ea05f4bcfea79bd9ce",
+          "size_bytes": 1325
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZBW/BOSTON_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "2da2662fe80254dd629d7acac492474a0109cff9b46613a53462c2792dddc09f",
-          "size_bytes": 383
+          "sha256": "64064d83c3422f0297c0aa1c28cb69d8872ad2c810808f92d7575c10f50ee6ac",
+          "size_bytes": 926
         }
       },
       "id": "K/KZBW/BOSTON_TMA",
@@ -1641,8 +1713,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZDC/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "9ffae7a5bc1ba7ea0990d6b15dd5e7193cdd8d2f98c3b4336eef0b9995c0473e",
-          "size_bytes": 1266
+          "sha256": "ce0b23f654a816a744ce75a89e66fea9c74f51f483bc3f895f6ea6d446ef93ae",
+          "size_bytes": 1904
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZDC/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "1540cb454a8df20ea89b68bf28d33c34dcc7765454ed33e1abbf3b7367b09db0",
+          "size_bytes": 320
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZDC/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "dffa00c156c57bc321ec20f18bb0b35673bf5bd3788435f63b8cdedcbe3e8f17",
+          "size_bytes": 4691
         }
       },
       "id": "K/KZDC",
@@ -1679,26 +1763,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZDC/WASHINGTON_DCA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "3ada52ce49b8d00f5f390f813b12b80eaf3e6c08955a0000d2b3daf8d203b177",
-          "size_bytes": 52078
+          "sha256": "f978d0c36bbdf1b57e69c7d63246a9452a80fe79c68672465483e869a33cdc6b",
+          "size_bytes": 60295
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZDC/WASHINGTON_DCA_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "30e8c7e6f48561b5e0ca429f95c85efc9a7fae54535b65afa3b08464fc061e72",
-          "size_bytes": 3060
+          "sha256": "6585ba7fe919a7f3392a6837f2d546f82c1bd98c051c6508fa875c2616feb531",
+          "size_bytes": 4066
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZDC/WASHINGTON_DCA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "2e58d30a1be3a88fd179130b29d473315d388ce9d0b1ad85644283667b11f606",
-          "size_bytes": 498
+          "sha256": "41fd7734485efb9f1f9b612b929131f974a1a4cd178a73929ca7b70781eda33f",
+          "size_bytes": 1682
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZDC/WASHINGTON_DCA_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "8662509dfcdb20b366cff0b2278e26f73bbc2c14b015c22951283adee79d1f36",
-          "size_bytes": 276
+          "sha256": "7b2c344b9b314e262dbf6d7fc0a088cc8f8c93312bb4289aa4479a4171632bf1",
+          "size_bytes": 825
         }
       },
       "id": "K/KZDC/WASHINGTON_DCA_TMA",
@@ -1709,8 +1793,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZDV/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "4dbd054ce100ca52dabd85889b5c98f9ec08fe4e89ad6f02b671ce8a2d8aa585",
-          "size_bytes": 1053
+          "sha256": "c4bdf977b9d855d3cbedf28b4d4b41625bd6a10a61c7f0eac796b48c9c07ba36",
+          "size_bytes": 1553
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZDV/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "2764b4d62688ec7cc4f57dd11c03249ae0b5ba7ea984a29b050b1e725ca83769",
+          "size_bytes": 344
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZDV/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "1c32101abe807c5daf313c2e7e0ff0cc9dbb7499088f34733222b0f55549e9c2",
+          "size_bytes": 50666
         }
       },
       "id": "K/KZDV",
@@ -1747,26 +1843,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZDV/DENVER_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "aabec6d52fe3960ec91705fd8722a63c98cfe6622a56846ffffb8f40580d132d",
-          "size_bytes": 40377
+          "sha256": "f309fdc088f0054ee2fd400630ef8cde21a2a439c8a0292bcc13f5b0091ffc42",
+          "size_bytes": 142840
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZDV/DENVER_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "b8cc73edf60ec0840431ba6532899fa622941758785dd593255df48cfb0b420b",
-          "size_bytes": 4744
+          "sha256": "d9fc98499c7af45bc7ef110133fb5c4274054e7c369069d5156140742b6c0657",
+          "size_bytes": 4828
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZDV/DENVER_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "142359ac357b1f58277480c14d14bbf4c5d80c2fcb30abd00b4d72109dfb2ba9",
-          "size_bytes": 548
+          "sha256": "5d86896caf342dac02345892593e88d692863e694132198f652e25f84b7d4977",
+          "size_bytes": 2361
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZDV/DENVER_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "68d91c1139a17e90a5308532ed386a2b6126e150ae8b50f58befbb5d8a022cd4",
-          "size_bytes": 679
+          "sha256": "f00f024292f45807edb561ada17f83f183b6b4db62239ff2953c778825540684",
+          "size_bytes": 2546
         }
       },
       "id": "K/KZDV/DENVER_TMA",
@@ -1777,8 +1873,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZFW/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "efbdf4acc7a05eb59fbb16905adbb37b9d58bf1f0a13da61fed337bbdc89c712",
-          "size_bytes": 1209
+          "sha256": "34783496729b8f361ebfd8bba8e80e324be17bcab396cef41a641442d6c5830b",
+          "size_bytes": 2041
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZFW/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "84e240dad4fc5fe18356694e4602f9e23513244ddde156f96a2a89d4afbbb8a5",
+          "size_bytes": 492
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZFW/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "02b3c5122fd47b51ab87e4564636d7ae1e3f3b4d4302372bdd7b71c86f1d4321",
+          "size_bytes": 5357
         }
       },
       "id": "K/KZFW",
@@ -1815,26 +1923,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZFW/DFW_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "14cf0bb0aaf26e55fde48a7d451779e3d472309b74fb73f02cbb59e437fdff51",
-          "size_bytes": 595
+          "sha256": "cc3dfece206c3eeb9add0464510925c0801ff0267b6efac3c3abdc41f6ab20b5",
+          "size_bytes": 10672
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZFW/DFW_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "2845a2bd26e472967258f909319fd1863f77f7b1b16ece58eb9471ced30373c0",
-          "size_bytes": 7621
+          "sha256": "68dd68fef27f2a62703ec2338d0dbba5d580d09cf58ab20a9a2cf1b9fa3f5099",
+          "size_bytes": 7735
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZFW/DFW_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "63e9ae1b9734987d7302c9fac1c5004c2ca42857e206a0bf839d6582c8ad5131",
-          "size_bytes": 740
+          "sha256": "a4db4c3012c859168fb148068265fcf333fce4009b77e5ceeea0a144ad3c5132",
+          "size_bytes": 2559
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZFW/DFW_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "3d5faf20dbd258ab384f0c012f4d0b815ad4838481fd846362e7d289522c4130",
-          "size_bytes": 880
+          "sha256": "a69d18b4347b9407b60391cd517d8dc2a5c8f18586ad58e05941c71886b35fc4",
+          "size_bytes": 2712
         }
       },
       "id": "K/KZFW/DFW_TMA",
@@ -1845,8 +1953,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZLA/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "abe20e684161b2a053b4cc46d74816f81863ae72963e066fd1ec38624b878b54",
-          "size_bytes": 906
+          "sha256": "b1dd6e4d9e0b2a8f212224140da2316d96961014c10235df27063f2eefa23356",
+          "size_bytes": 1544
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZLA/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "850cf62387e94906ff30cbea4a57f1f85441a78a0062e8b926c697564992d0c6",
+          "size_bytes": 320
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZLA/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "848744dec0865035065e76b2e378b58ab39268b76cf824936ec24a29969283f0",
+          "size_bytes": 5895
         }
       },
       "id": "K/KZLA",
@@ -1883,26 +2003,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZLA/LAX_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "c755de6aebfa968ddd04446edecdefd0a4c2ad268e96a553f3fffa306d7b0a41",
-          "size_bytes": 5739
+          "sha256": "29b0ba1be94e4c786de907e796ba2a87dbbef619d7afc66a3842668b3c82c07e",
+          "size_bytes": 13758
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZLA/LAX_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "56dc9889e12e01ca4ca3148bc526435353d7f2e39203d8c90bc63222f44e6ba7",
-          "size_bytes": 6750
+          "sha256": "73f985fe7c486cd9309b8e88c1406164b199d5efe28ed216347f62c22637483a",
+          "size_bytes": 8041
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZLA/LAX_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "3c09e300045a19eee9b7da696c3094465fce1a5778a953dd80df52855a2d8a67",
-          "size_bytes": 715
+          "sha256": "17a0c58a12fd3111c2dd606f3676e862fc1508835d35e8c6d373201cfaebca18",
+          "size_bytes": 2168
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZLA/LAX_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "311056d3879b3f3a7955eaa725c5e7e27db29a840b53600e02540b1a34895daa",
-          "size_bytes": 898
+          "sha256": "9b79acd85cecb9b9c5f9a1a806d376d4a1d599d8805e9a709d70f4849967e5d7",
+          "size_bytes": 2469
         }
       },
       "id": "K/KZLA/LAX_TMA",
@@ -1913,8 +2033,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZNY/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "389735b149f29989ed7bd66b8998759a07579607434427e3f8bef7860ea4f261",
-          "size_bytes": 903
+          "sha256": "0828208c3f820e5583f757080d2d0ddf70dd5a94f22530dbc0ac3532cb444e45",
+          "size_bytes": 1878
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZNY/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "e957ae8a879c33caf3e1100b7568ed856170e6e3b20cdc3c91a96b938def6418",
+          "size_bytes": 419
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZNY/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "57fb21acad6182ca18043f699abed17b1f616a4f6813710d9079b85c5efc1f85",
+          "size_bytes": 38845
         }
       },
       "id": "K/KZNY",
@@ -1951,26 +2083,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZNY/JFK_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "e5137a6901cdb832e896393f6e1c605a7ddfead6e591955442bbc254fb3c5f6c",
-          "size_bytes": 14362
+          "sha256": "1a64a81d201bbdebb1f3cea0423165bf25548c5d7d4aca776078153b43dc81f0",
+          "size_bytes": 75555
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZNY/JFK_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "545507ab0890196a999cc1dcbab436d0655f5a1f9906e88b64cf5267d9afb964",
-          "size_bytes": 876
+          "sha256": "44357dec5de30b37517cbd81f3cd0b7670e8c2b3748839c2301cd3aed81744ba",
+          "size_bytes": 1330
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZNY/JFK_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "17d901b38f2e6fdb96a442d2ca86a7eeea453fa3cd9cca04d7663f74add4f632",
-          "size_bytes": 790
+          "sha256": "1cae106b98ba9320f2340730b41ce6887b601cae1ec484c38b675bce50768292",
+          "size_bytes": 2269
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZNY/JFK_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "2df9b4e3835951551cce86024e4ff8b180b42ac396327a4c036b82eb552044da",
-          "size_bytes": 896
+          "sha256": "b903838972d850ccf273de68f74cbdfdf2dc82a0aa54f1d896d4debe8ea74b92",
+          "size_bytes": 2465
         }
       },
       "id": "K/KZNY/JFK_TMA",
@@ -2025,8 +2157,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZOA/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "49fbf68745dc3f3bafa081c271845b1d88c1148486bb46663acc8aac04cc7217",
-          "size_bytes": 693
+          "sha256": "d85875e45638cbd90ff2cc41faedcdb7c18f0c197f1ecd41b2b0678f87ef8721",
+          "size_bytes": 2987
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZOA/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "203e9303d4133879efb9f6593d69420e41ab83e721551027bdc0cef5ab3bed9f",
+          "size_bytes": 848
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZOA/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "116cb7c167e8b4e14839f3d2803b86f3dd119fec1b6fa60c5cf4b94570a908d2",
+          "size_bytes": 30768
         }
       },
       "id": "K/KZOA",
@@ -2063,26 +2207,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "519e8206e561dcb4eb26d6bb18a8e7c888df1076a7f63ad817e9f360827cf6ca",
-          "size_bytes": 1958
+          "sha256": "26392141964dd313dabfc80a274425e60201e42ef2de25f2a0a6fcff347e7ba9",
+          "size_bytes": 100394
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "1849d4ac41ed26e98284eb629a2716a59359353aa23066e17e74139b36ddcefa",
-          "size_bytes": 880
+          "sha256": "cfa84f321785c620a614c127e5bd94748eaa46dfe566874a92eb1c4adb33832f",
+          "size_bytes": 2176
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "06edb0761fa2fda0e2d59872a47533b93b62bc77f5f3c831e6c8ab42412f3df8",
-          "size_bytes": 500
+          "sha256": "b0a14c5749eb5242487cc98da8321a208e02f5efd2184baa2a7ea15bf9941c63",
+          "size_bytes": 1939
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "739e1e59079245ddddd85db3fbf843af181b35984c145fa4a1b686d5085dc4a0",
-          "size_bytes": 662
+          "sha256": "b769c515971c27caa78fab0b1878859b6914b4760428b736f3b9a2acde34138c",
+          "size_bytes": 2031
         }
       },
       "id": "K/KZOA/SFO_TMA",
@@ -2093,8 +2237,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZSE/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "2926f54bce3d128f008813715a8c288a2c8761a46d15a089e79abf55c3b7addc",
-          "size_bytes": 731
+          "sha256": "481dbdd3e2cbb7e2e35d91ba461439ba1419f13d45af3924ad5999c23ed3031b",
+          "size_bytes": 2969
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZSE/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "546fd806b72d970d091137904dea1f2e7515d4d984a1a07b707a62c49be006ac",
+          "size_bytes": 1121
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZSE/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "e3832a1d946a0e0137dc2d0fc1626eeaf0de21195cce307f484c9e6263251c66",
+          "size_bytes": 66810
         }
       },
       "id": "K/KZSE",
@@ -2131,26 +2287,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZSE/SEATTLE_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "7e6cf89a31142c751712c59fdc59361e864452fe3fc47636660d6bea7dd9efff",
-          "size_bytes": 2734
+          "sha256": "1943c260e228736861de17a7bf98547c3649d51b5d71fe31cdb9bd2c3c33e685",
+          "size_bytes": 18803
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZSE/SEATTLE_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "9a45d7f49d29756816c827a06474670869cc251715f8d16c7a70ce343cee77c6",
-          "size_bytes": 2384
+          "sha256": "7a9926c113dc8a31ab89fe1967e37a42c3d387df9c86e1593edd04390e62aa7f",
+          "size_bytes": 2426
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZSE/SEATTLE_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "7c7ea1c7d31b1b6871985d3a6465f187f9a41102283a7cd243e04547f0c00760",
-          "size_bytes": 825
+          "sha256": "c05ad2aadf4ef5c3d6b7d8781090ac1a01ce11f29bf7732154b7b7dee02e8c30",
+          "size_bytes": 2203
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZSE/SEATTLE_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "d4316988d978491371ac97453ec8881c21a0d8928bede48cd94be2d5e0544be5",
-          "size_bytes": 916
+          "sha256": "06c67c54f03b318d7787869cbf534a7b01d34ac8eebdd920f877f0b6477f55d2",
+          "size_bytes": 2715
         }
       },
       "id": "K/KZSE/SEATTLE_TMA",
@@ -2161,8 +2317,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/K/KZTL/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "10a44bcb622be9992d4b2e62155647ea68ba1d0d74e14036cfe420d8874bb7ef",
-          "size_bytes": 1244
+          "sha256": "98202d179ad05d8de4e5ef3c1ed97605a820a3f7ccb407c26eb773a2d96edd46",
+          "size_bytes": 2200
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/K/KZTL/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "e0f0d407d01ca033ebd37a8893422aa1525b2aa0b4a18a9985a3fb77a2c8b48c",
+          "size_bytes": 419
+        },
+        "definitions": {
+          "repo_path": "airac_variants/K/KZTL/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "18e7bf0d80d072d5545804775e94900cd54db06e3022c60cc9418661e2dd020d",
+          "size_bytes": 5602
         }
       },
       "id": "K/KZTL",
@@ -2199,26 +2367,26 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZTL/ATLANTA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "32dbdc25f6af02fdd5090fa771ce0416dde0f6e7f1fb40d82938b0d66a3d0291",
-          "size_bytes": 906
+          "sha256": "1cd437846b73a55258d7313a2f1cb85ff05b7486227494ceb210b2920249e843",
+          "size_bytes": 16412
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZTL/ATLANTA_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "8d9596a78d4233611ca126e34d42bf3d3a79a60c8b9af9bfc4c5ac6dc7d3ea96",
-          "size_bytes": 4072
+          "sha256": "6e0031a26c915baa344c52a3cd7a2ae7c090f9dfbf350f2e9545647222a63adf",
+          "size_bytes": 4048
         },
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZTL/ATLANTA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "03903abf2ef389cc255cc6e777d1bf31f375a5898a68c08e02dd2a1b810df71f",
-          "size_bytes": 852
+          "sha256": "679033a925a5543821f4761cc0cf9a5f13347f2312862be6ab8b3a3de76275d3",
+          "size_bytes": 3068
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZTL/ATLANTA_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "8cd082eb46a531b0094582f2a9ee0af6fcc954a921674e49ebe8fbe89a5fbf4b",
-          "size_bytes": 306
+          "sha256": "111f19d496941d3fce0fb3c1c0e691757f39424940705fd2e8af24e32604d722",
+          "size_bytes": 1336
         }
       },
       "id": "K/KZTL/ATLANTA_TMA",
@@ -2259,8 +2427,8 @@
         "acc_layout": {
           "repo_path": "feature_variants/L/LE/LECB/acc_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "c774ce90c9bd5fa3ed56fd2532ef595ff658d52bbf93e1bd597047b6d1eb6c55",
-          "size_bytes": 292
+          "sha256": "24c455ec6b0155a2fd7335a456aeeee0b9489d47f4d6eda1e00993f6d78daf8a",
+          "size_bytes": 490
         },
         "definitions": {
           "repo_path": "feature_variants/L/LE/LECB/sector_definitions.json",
@@ -2271,6 +2439,7 @@
       },
       "id": "L/LE/LECB",
       "requires": [
+        "community.acc_configuration_links",
         "community.airspace_files",
         "community.seat_handoffs",
         "community.setup_follows_player"
@@ -2355,32 +2524,33 @@
     {
       "files": {
         "definitions": {
-          "repo_path": "airac_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/sector_definitions.json",
+          "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "adee2f7668b443952a242b460c9e165af7069d340f2b36602bb8a05ed36ae6a1",
-          "size_bytes": 48831
+          "sha256": "72d49eb9700efe2364fa33db4bab98450f333c348d931f7e9f0b73f0c082c92e",
+          "size_bytes": 188466
         },
         "tma_coordination": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "bd94236a0b2db8cd613f0bd81c03d4b641ff349e22c14af5d346070b477ca2f2",
-          "size_bytes": 6356
+          "sha256": "ab9ec75cce8920a96c438a25d7972624a8226030419f33426500dcde38c973c1",
+          "size_bytes": 6948
         },
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "423bb6af79c683aff15584f047a48602a08a90d9933922ec9f2aa6c277affcf4",
-          "size_bytes": 1572
+          "sha256": "3e275b714ddbcb480121c8c8cc43551e1cf4133089302b48d770b9e31cbda74a",
+          "size_bytes": 2447
         },
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "d5c4766bba5c86ea92a74ee8ad4e8527c9aeb8dbf082ece92a188bb36f06a43d",
-          "size_bytes": 1421
+          "sha256": "49c8692deb7841250bb6431610e0de1b1d835f257680e2456f3006de8e5e2cda",
+          "size_bytes": 2901
         }
       },
       "id": "L/LE/LECB/LECB_W/BARCELONA_TMA",
       "requires": [
+        "community.acc_configuration_links",
         "community.airspace_files",
         "community.neighbour_centers",
         "community.seat_handoffs",
@@ -2494,8 +2664,8 @@
         "definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "cda668618866f1de779633fe06483197f9ecd44029a566aaa963c2b9a320e0c7",
-          "size_bytes": 133026
+          "sha256": "a121e42b4b19b5c8ba6754333bd28ef1ecb02247bf7fe831133b456b90edabe1",
+          "size_bytes": 120115
         },
         "tma_coordination": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_coordination.json",
@@ -2506,14 +2676,14 @@
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "c041db3ed98720750a0aedd09104b7373e2af5822bca8cdcd86e36884f0bf7fa",
-          "size_bytes": 3699
+          "sha256": "653847196edae101d918f1ee013d679c634563485c370447cbdbe62555c412ac",
+          "size_bytes": 6183
         },
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "59fff1673b498b6026426c70afd9b040843a749823df54b5473cc0d1f7a9f7fc",
-          "size_bytes": 2777
+          "sha256": "bc013e5237e93a916a8e8c80e7bb0bdc314ece5479f45f4e94b3c8d427d8d5e9",
+          "size_bytes": 39204
         }
       },
       "id": "L/LE/LECB/LECP/PALMA_TMA",
@@ -2555,24 +2725,25 @@
         "acc_definitions": {
           "repo_path": "feature_variants/L/LE/LECM/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "c39dc6be97bed9c883e68609509ec96ea45ac5b0980814055fb06411383112f1",
-          "size_bytes": 1406
+          "sha256": "ecf131121149614c28e2ede91915e1b23ebe3e9c98c23f831d1c7507d259cc2b",
+          "size_bytes": 3728
         },
         "acc_layout": {
           "repo_path": "feature_variants/L/LE/LECM/acc_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "71a67dfc927ef2dc6d219dd3806c786fe559839f2ad0196f723a3bac3aec5804",
-          "size_bytes": 274
+          "sha256": "020cfec9837dde3f32e66cdabf0444c3f557867a8e542665953fe8c10112649c",
+          "size_bytes": 1627
         },
         "definitions": {
-          "repo_path": "airac_variants/L/LE/LECM/sector_definitions.json",
+          "repo_path": "feature_variants/L/LE/LECM/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "393cf8be9dc588f934646dadd767120a811dafed2cea04484b15a7ab4cd36ac4",
-          "size_bytes": 24020
+          "sha256": "0c2ed4dd206d2fa63e05a6fa38caa4512b535fa913aecdcfbcd43c2d2ae2c799",
+          "size_bytes": 110705
         }
       },
       "id": "L/LE/LECM",
       "requires": [
+        "community.acc_configuration_links",
         "community.airspace_files",
         "community.seat_handoffs",
         "community.setup_follows_player"
@@ -2606,6 +2777,12 @@
           "sha256": "a04811e84f48ef3522a7db45239a9ba673a2f451cb99f958c9f69ae863f783bf",
           "size_bytes": 944
         },
+        "tma_coordination": {
+          "repo_path": "airac_variants/L/LE/LECM/LECM_R1/BILBAO_TMA/tma_coordination.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "93aff7c93c5f56d3c6b9de89c1622b895188917e0aa3984dc7eb7cb0182d88e6",
+          "size_bytes": 38
+        },
         "tma_definitions": {
           "repo_path": "airac_variants/L/LE/LECM/LECM_R1/BILBAO_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
@@ -2625,22 +2802,28 @@
     {
       "files": {
         "definitions": {
-          "repo_path": "airac_variants/L/LE/LECM/LECM_R1/BILBAO_TMA/sector_definitions.json",
+          "repo_path": "feature_variants/L/LE/LECM/LECM_R1/BILBAO_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "a04811e84f48ef3522a7db45239a9ba673a2f451cb99f958c9f69ae863f783bf",
-          "size_bytes": 944
+          "sha256": "d5c0f25ab568efaf2c60ccb680c1152cc30d36eecde390e3491f5adb60299ee9",
+          "size_bytes": 244473
+        },
+        "tma_coordination": {
+          "repo_path": "feature_variants/L/LE/LECM/LECM_R1/BILBAO_TMA/tma_coordination.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "ef4273268b8cf0dcf9bb59af7e8d81e6b76f7833683b0f69affd4183e0721352",
+          "size_bytes": 2267
         },
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECM/LECM_R1/BILBAO_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "999442a9d68d2292271a39dcba740fa5b7b4d17ccf40a137f0029862e93a608d",
-          "size_bytes": 264
+          "sha256": "eb8f22076b44b6c5b2e667364f7202e579ab3b803693e143f512bf2fff64f671",
+          "size_bytes": 1753
         },
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECM/LECM_R1/BILBAO_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "b199495bd0c050df938fbfa21347ec81a99c3ee071929bb058cd85cec3c18a3e",
-          "size_bytes": 262
+          "sha256": "2155fd2d91979b446877b90286db56bcdaece5fa107e1a44123966cbecc0d4a5",
+          "size_bytes": 1435
         }
       },
       "id": "L/LE/LECM/LECM_R1/BILBAO_TMA",
@@ -2781,32 +2964,33 @@
     {
       "files": {
         "definitions": {
-          "repo_path": "airac_variants/L/LE/LECM/LECM_R2/MADRID_TMA/sector_definitions.json",
+          "repo_path": "feature_variants/L/LE/LECM/LECM_R2/MADRID_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "fea71ceacc487b3a96b055ca7024733df23cc80774f0e25c5c11a64731de2801",
-          "size_bytes": 16692
+          "sha256": "b9a682707e72382dab27e0cb329af24e6870e4d0b612605776105fd8553eb8e8",
+          "size_bytes": 109634
         },
         "tma_coordination": {
           "repo_path": "feature_variants/L/LE/LECM/LECM_R2/MADRID_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "a0e14084e688b25f8430f328eefc208df9df08ee70e2875dffe15b14a650f546",
-          "size_bytes": 4584
+          "sha256": "c6072f440f88ac2a84447b00b504fc0dd1d4539ef89a4d66f108e44172ab1ca7",
+          "size_bytes": 11328
         },
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECM/LECM_R2/MADRID_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "51ba776b0150d983160ab8f5a7f8e09d5ab9698a479c946fb4f3ca6f1c783758",
-          "size_bytes": 837
+          "sha256": "fb29a83917e3a2588c8b43c275d0fb2a23bdbd54d4f5c5e9c7a868e678c46221",
+          "size_bytes": 4867
         },
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECM/LECM_R2/MADRID_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "dafade57974742522f6653377b5148828679c7e739c19d9de2507731115a7954",
-          "size_bytes": 582
+          "sha256": "7363f9f846a3758fa8e6ade0dbbebc8ec9df0bb8eda0d8416382ee8e936c8652",
+          "size_bytes": 3442
         }
       },
       "id": "L/LE/LECM/LECM_R2/MADRID_TMA",
       "requires": [
+        "community.acc_configuration_links",
         "community.airspace_files",
         "community.seat_handoffs",
         "community.setup_follows_player"
@@ -2985,8 +3169,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/L/LF/LFFF/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "ff6c0360113bb6955b7f422133cb54e07f311d0647a3e9f19a2fbfafb01df053",
-          "size_bytes": 996
+          "sha256": "56082c249dc4f1c53ea9d14a06bee9981a4f74f06cd441344d932108f1c6aee7",
+          "size_bytes": 2982
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/L/LF/LFFF/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "faf6f260839f56ddc18e44c554762e37240056e36706dcc17b3a0641211c74c0",
+          "size_bytes": 796
+        },
+        "definitions": {
+          "repo_path": "airac_variants/L/LF/LFFF/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "1531a1e8b10ac92763f424b6cbed829f6cd5120c3c020d95d30180eac111cd19",
+          "size_bytes": 38596
         }
       },
       "id": "L/LF/LFFF",
@@ -3023,26 +3219,26 @@
         "definitions": {
           "repo_path": "airac_variants/L/LF/LFFF/PARIS_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "9ad00966c044bee25c421fe4e580d9b6f61a788969fdf24d9e3533dfbd058596",
-          "size_bytes": 59554
+          "sha256": "fe3e15135ac9c97949d14e57930bd16adae249dbfcd88da0f0edb4cc56b18576",
+          "size_bytes": 98487
         },
         "tma_coordination": {
           "repo_path": "airac_variants/L/LF/LFFF/PARIS_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "783c4b7172be99eda838f215ac83b8e9c9b1ee65fe9df64aa87453d915108f2a",
-          "size_bytes": 4536
+          "sha256": "6547cc8dc751c696ba97c30929e791ff60d8ed01ccbaae135e8bc79bea3490f7",
+          "size_bytes": 4834
         },
         "tma_definitions": {
           "repo_path": "airac_variants/L/LF/LFFF/PARIS_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "296158b8b254e7a385ea77eb5638684908f1cf1c46a58563902300a4bfe5bfb9",
-          "size_bytes": 1005
+          "sha256": "82e47955c6d348677ceb5a92306736241a14a65359f5c2201e61b64f3c39ab0a",
+          "size_bytes": 1998
         },
         "tma_layout": {
           "repo_path": "airac_variants/L/LF/LFFF/PARIS_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "a30a720f32e9ab872f8ed33a06b79db223b5533ba418254d78c2355d8a71028f",
-          "size_bytes": 561
+          "sha256": "cf538e52b502e9fd6cd95a2171fe68899c6edca2134138123adf5abaefab5c73",
+          "size_bytes": 1442
         }
       },
       "id": "L/LF/LFFF/PARIS_TMA",
@@ -3077,8 +3273,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/L/LI/LIRR/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "d74ca4f420db414987c40971c2c30387ff09918be0d1fe45097785c697457ca7",
-          "size_bytes": 879
+          "sha256": "1be2634ae074690a6d36f4a4b981ff9e47536f34b15960ffae093f4797efd690",
+          "size_bytes": 1782
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/L/LI/LIRR/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "bbd1c60dcd22134cf37f2415b38bc2b78de72859f81ebbf26cbc6ff6f06b657a",
+          "size_bytes": 422
+        },
+        "definitions": {
+          "repo_path": "airac_variants/L/LI/LIRR/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "9ee804de2751a7ac9166e9ada5bc92ca3c7d7e04f3a7ed80993bcca660da1615",
+          "size_bytes": 13421
         }
       },
       "id": "L/LI/LIRR",
@@ -3115,26 +3323,26 @@
         "definitions": {
           "repo_path": "airac_variants/L/LI/LIRR/ROME_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "1600ce1857c36bd97c4145b4f3f38a9285452660b70671c16175c0fce5433e09",
-          "size_bytes": 12428
+          "sha256": "7d5574f66625b1c9b5a026eec53b9087dbb12d7ec9f524486c272b6072db93c3",
+          "size_bytes": 74186
         },
         "tma_coordination": {
           "repo_path": "airac_variants/L/LI/LIRR/ROME_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "b926621785da5a30adf73d75478067ad8297869d13be17fcce20bca5835d1b3a",
-          "size_bytes": 1216
+          "sha256": "23e4bb56134a29425059d2bb6fad6904fd9abfed343f9aa50173fb8d8b9ba8b9",
+          "size_bytes": 1808
         },
         "tma_definitions": {
           "repo_path": "airac_variants/L/LI/LIRR/ROME_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "5aa0a05abdc963d2ea60f395574d9f00b12b0ac0d0b63e4752d6554ed9d7ca12",
-          "size_bytes": 710
+          "sha256": "18bdec1be3723ce7f17bf10d963f71bc23ba8885b02dad040b6607e497e06eda",
+          "size_bytes": 2794
         },
         "tma_layout": {
           "repo_path": "airac_variants/L/LI/LIRR/ROME_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "fe16c3418a744efb50f9f021b65aca0c78e874c36ba3ae36738495686e52db2e",
-          "size_bytes": 274
+          "sha256": "ef6203c8c34dc9493796f99aade5a53d99614e924e22cb45b754aa9734938508",
+          "size_bytes": 1692
         }
       },
       "id": "L/LI/LIRR/ROME_TMA",
@@ -3145,8 +3353,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/L/LO/LOVV/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "3835a5578f0c6a758f3544f82c76dee0a9f36ee515eecd66a664b9270b8e4739",
-          "size_bytes": 765
+          "sha256": "b4884bd1b7e7f5d2745f4c4fc7bdda9bc9e130d76b3aafac3c13024ee630fd3d",
+          "size_bytes": 1313
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/L/LO/LOVV/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "f851a2f6195c3c5a8f66761102ba8039f4bc2c1d298214ec210a4e192da41ad1",
+          "size_bytes": 299
+        },
+        "definitions": {
+          "repo_path": "airac_variants/L/LO/LOVV/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "1b15139cba6645444e96c7318549a62163ba2b5738727a82242157b6a541874b",
+          "size_bytes": 25120
         }
       },
       "id": "L/LO/LOVV",
@@ -3447,8 +3667,8 @@
         "definitions": {
           "repo_path": "airac_variants/L/LO/LOVV/VIENNA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "28b2d0a8f462012aa5979a34fbf66bdf94119b24f2f81039b921db9d96bb90e2",
-          "size_bytes": 40377
+          "sha256": "042f0cacecb321c2794c2027a2737260c40fffd12da57ebee985df98db968599",
+          "size_bytes": 54525
         },
         "tma_coordination": {
           "repo_path": "airac_variants/L/LO/LOVV/VIENNA_TMA/tma_coordination.json",
@@ -3459,14 +3679,14 @@
         "tma_definitions": {
           "repo_path": "airac_variants/L/LO/LOVV/VIENNA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "d9a9bd5784c866c74b18d3c365c9c1bc5a819ed137bab2b439494117eaef88d5",
-          "size_bytes": 619
+          "sha256": "034f193f3c3347c635955e177ed682affe4dbc2631f1083f8b3741ef8006959e",
+          "size_bytes": 2164
         },
         "tma_layout": {
           "repo_path": "airac_variants/L/LO/LOVV/VIENNA_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "ebdbcbc1afdfef2794ca29592dc20517bb7083b957ca40480d3a95b8af24220e",
-          "size_bytes": 686
+          "sha256": "7ab8e44509945fdee42960b5bbcfd8a09a7010f2ab85b9c9f0939b5a269ca036",
+          "size_bytes": 2030
         }
       },
       "id": "L/LO/LOVV/VIENNA_TMA",
@@ -3873,8 +4093,20 @@
         "acc_definitions": {
           "repo_path": "airac_variants/L/LS/LSAS/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "718b94ba6b9bd515de1dd12ab7c4aec01b568974cc4ffffcd9f5246a703e4cc0",
-          "size_bytes": 481
+          "sha256": "d32e35845a665fe8ad6422a4c1ea8afdc299a6e53c40103bb33c04c802b72717",
+          "size_bytes": 1113
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/L/LS/LSAS/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "82b4006058e7ec85786b5c1d43631cb7e47002ceddc2d52a6497f8079d4dfec2",
+          "size_bytes": 315
+        },
+        "definitions": {
+          "repo_path": "airac_variants/L/LS/LSAS/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "94d9b2d997e5bb604d75b77b9194ad097a0c424bb26962a6b8c5b8342e5ad822",
+          "size_bytes": 45601
         }
       },
       "id": "L/LS/LSAS",
@@ -3911,8 +4143,8 @@
         "definitions": {
           "repo_path": "airac_variants/L/LS/LSAS/ZURICH_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "9311efdcc2ff4300d881b29673261de1d379f5bfea06a64395fbca494cac49ba",
-          "size_bytes": 14234
+          "sha256": "e03139eebf29780cc6c31b377abb1b610d23a25f7ce76bc8db7582ddc0c3eea3",
+          "size_bytes": 89289
         },
         "tma_coordination": {
           "repo_path": "airac_variants/L/LS/LSAS/ZURICH_TMA/tma_coordination.json",
@@ -3923,14 +4155,14 @@
         "tma_definitions": {
           "repo_path": "airac_variants/L/LS/LSAS/ZURICH_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "f4f55eba4c0117b1615aee9e28650b78c87d6ab4c923cf1692c36d82e1500066",
-          "size_bytes": 525
+          "sha256": "b30cace18e38063480f10e00a980081084880d3ea7198fa00c870cab290f9ca1",
+          "size_bytes": 1792
         },
         "tma_layout": {
           "repo_path": "airac_variants/L/LS/LSAS/ZURICH_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "00cb284637bf2c0be975d1fd188b1bfe8eef08a9c3a214da4655212895f9196a",
-          "size_bytes": 277
+          "sha256": "4ea4cdedca808a27c9726b18b58dfd9ae6b98c6608593a246ce235aa381b8f88",
+          "size_bytes": 1533
         }
       },
       "id": "L/LS/LSAS/ZURICH_TMA",
@@ -6886,10 +7118,10 @@
     }
   ],
   "entry_count": 305,
-  "generated_at": "2026-11-30T09:49:47Z",
-  "published_at": "2026-11-30T09:49:47Z",
-  "release_tag": "daily-2026-11-30",
+  "generated_at": "2026-12-01T17:20:45Z",
+  "published_at": "2026-12-01T17:20:45Z",
+  "release_tag": "daily-2026-12-01",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "4e8f77b6f9f86675d6fc07a8ef35ac45d8b7aecad4643b2e46dd3e03bb224487",
-  "size_bytes": 1423190
+  "sha256": "58b958832f6ea66e196b471ddf967eeb3dd11de035a272e89c38dc38fb74214e",
+  "size_bytes": 1717521
 }
