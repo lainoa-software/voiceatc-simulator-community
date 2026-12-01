@@ -25,7 +25,7 @@
     }
   },
   "zone_kinds": ["CTR", "ATZ"],
-  "position_roles": ["feeder", "final", "departure", "tower", "center"],
+  "position_roles": ["feeder", "final", "departure", "approach_conventional", "tower", "center"],
   "code_pattern": "^[A-Z0-9]+(?:[ _-][A-Z0-9]+)*$",
   "messages": {
     "TMA_JSON_INVALID": "{where}: the file is not a JSON object.",
