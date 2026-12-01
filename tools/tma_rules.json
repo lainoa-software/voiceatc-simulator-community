@@ -40,7 +40,6 @@
     "TMA_UNIT_NO_SERVICES": "{where}: has no services. Use one or more of: {allowed}.",
     "TMA_UNIT_SERVICE_UNKNOWN": "{where}: service \"{value}\" is not in the list. Use one or more of: {allowed}.",
     "TMA_UNIT_AIRPORT_MISSING": "{where}: a {value} unit must name its airport.",
-    "TMA_UNIT_PART_OF_CALLSIGN": "{where}: sub-centre unit \"{value}\" with part_of must not set call_sign.",
     "TMA_UNIT_PART_OF_UNKNOWN": "{where}: part_of \"{value}\" is not a parent unit in units.",
     "TMA_UNASSIGNED_FREQ_USED": "{where}: unassigned_frequencies repeats frequency \"{value}\" already assigned to a position.",
     "TMA_UNIT_UNKNOWN": "{where}: unit \"{value}\" is not in units.",

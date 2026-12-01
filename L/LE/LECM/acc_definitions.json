@@ -42,7 +42,8 @@
     {
       "id": "LECS_CTR",
       "part_of": "LECM_CTR",
-      "title": "Sevilla ACC"
+      "title": "Sevilla ACC",
+      "call_sign": "Sevilla Control"
     }
   ],
   "positions": [
