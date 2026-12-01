@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "origin": "EDDH",
+  "dest": "EDDF",
+  "routes": [
+    {
+      "id": "d4ee5eb3",
+      "route": "EDDH DCT IDEKO N850 ROBEG DCT PIROT T152 KERAX DCT EDDF",
+      "created_at": "2026-12-01T13:42:32Z",
+      "creation_airac": "2612"
+    }
+  ]
+}
