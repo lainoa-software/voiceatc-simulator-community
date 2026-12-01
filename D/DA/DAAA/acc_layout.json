@@ -1,0 +1,15 @@
+{
+  "schema": 3,
+  "configurations": {
+    "DAAA_CTR": {
+      "1": {
+        "positions": {
+          "DAAACEL": ["DAAACEL"],
+          "DAAACEU": ["DAAACEU"],
+          "DAAANE": ["DAAANE"],
+          "DAAANW": ["DAAANW"]
+        }
+      }
+    }
+  }
+}
