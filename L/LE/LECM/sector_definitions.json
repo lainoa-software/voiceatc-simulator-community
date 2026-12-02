@@ -2,7 +2,7 @@
   "schema": 3,
   "sectors": {
     "LECMR1I": {
-      "name": "R1",
+      "name": "R1I",
       "title": "RUTA 1"
     },
     "LECMDGI": {
@@ -58,7 +58,7 @@
       "title": "SANTIAGO"
     },
     "LECMR2I": {
-      "name": "R2",
+      "name": "R2I",
       "title": "RUTA 2"
     },
     "LECMTCI": {
