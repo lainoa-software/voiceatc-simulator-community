@@ -695,6 +695,23 @@ class TmaCheckerTests(unittest.TestCase):
                 MODULE.check_bundle(bundle),
             )
 
+    def test_preferred_must_be_a_boolean(self) -> None:
+        defs = {
+            "schema": 3,
+            "units": [{"id": "ZZAA_APP", "call_sign": "Alpha Approach", "services": ["approach_radar"]}],
+            "positions": [{"call_sign": "ZZAA_APP", "unit": "ZZAA_APP", "frequency": "119.100"}],
+        }
+
+        def layout_with(preferred: object) -> dict:
+            entry = {"positions": {"ZZAA_APP": ["ZZAA_CORE"]}, "airports": ["ZZAA"], "preferred": preferred}
+            return {"schema": 3, "configurations": {"ZZAA_APP": {"8AN": entry}}}
+
+        self.assertEqual([], MODULE.check(defs, layout_with(True), "ZZ_TMA", {"ZZAA_CORE"}, [], [], None, {}))
+        problems = MODULE.check(defs, layout_with("yes"), "ZZ_TMA", {"ZZAA_CORE"}, [], [], None, {})
+        self.assertEqual(
+            [("TMA_FIELD_SHAPE", "configurations.ZZAA_APP.8AN.preferred")], [(p.code, p.where) for p in problems]
+        )
+
     def test_acc_configurations_valid_and_invalid_links(self) -> None:
         acc_units = [
             {"id": "ZZCC_CTR", "call_sign": "Zed Control", "services": ["center"]},
@@ -798,7 +815,7 @@ class TmaCheckerTests(unittest.TestCase):
         self.assertEqual([("TMA_UNKNOWN_KEY", "configurations.ZZCC_R1_CTR.8A")], [(p.code, p.where) for p in acc_problems])
         self.assertEqual(
             'ZZCC/acc_layout.json configurations.ZZCC_R1_CTR.8A: unknown field "acc_configurations". '
-            'Allowed here: airports, positions, valid_for_runways.',
+            'Allowed here: airports, positions, preferred, valid_for_runways.',
             acc_problems[0].message("ZZCC"),
         )
 
