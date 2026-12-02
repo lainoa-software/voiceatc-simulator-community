@@ -50,7 +50,7 @@ KEYS = {
     "unit": {"id", "call_sign", "part_of", "title", "services", "airport", "unassigned_frequencies"},
     "position": {"call_sign", "unit", "frequency", "roles", "airports", "map_kind"},
     "zone": {"sector", "kind", "airport"},
-    "configuration_entry": {"positions", "airports", "valid_for_runways", "acc_configurations"},
+    "configuration_entry": {"positions", "airports", "valid_for_runways", "acc_configurations", "preferred"},
     "runway_combination": {"id", "title", "airports"},
     "agreement": {"name", "from", "to", "arrives", "departs", "fix", "level", "runways"},
 }
@@ -483,6 +483,8 @@ def _check_layout(
             cwhere = f"{uwhere}.{cid}"
             if not w.keys(cfg_entry, "configuration_entry", cwhere):
                 continue
+            if "preferred" in cfg_entry and not isinstance(cfg_entry["preferred"], bool):
+                w.add("TMA_FIELD_SHAPE", f"{cwhere}.preferred", "true or false")
             _check_acc_configurations(
                 w, cfg_entry, cwhere, units, acc_configurations or {}, allow_acc_links=allow_acc_links
             )
