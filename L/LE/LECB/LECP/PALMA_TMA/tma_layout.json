@@ -67,6 +67,7 @@
         "airports": ["LEPA", "LEIB", "LEMH"]
       },
       "3D": {
+        "preferred": true,
         "positions": {
           "LECPAPR": ["LECPAPR"],
           "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
