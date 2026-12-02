@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "9e2adb4880119c8a5e2c582ade495e7ea329463e",
+  "commit_sha": "3b46219a21058b572452ba14f5c68450cc830e01",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-01/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-02/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -134,6 +134,30 @@
         }
       },
       "id": "C/CZ/CZYZ/TORONTO_TMA",
+      "requires": ["community.airspace_files"]
+    },
+    {
+      "files": {
+        "acc_definitions": {
+          "repo_path": "airac_variants/D/DA/DAAA/acc_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "906ea63ba284060db9198d89a4229b494735b2284d0215b765f7e7c9cfc05c1e",
+          "size_bytes": 550
+        },
+        "acc_layout": {
+          "repo_path": "airac_variants/D/DA/DAAA/acc_layout.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "f6c8a7cfa89b5cb0dd0dfb2643a3e79129011cb04cb0aa07c779f895d8794baa",
+          "size_bytes": 254
+        },
+        "definitions": {
+          "repo_path": "airac_variants/D/DA/DAAA/sector_definitions.json",
+          "requires": ["community.airspace_files"],
+          "sha256": "9a81c3ff15ce335f4ddba43a2ecbc6226ed458f18844539eba88db3610f41637",
+          "size_bytes": 3557
+        }
+      },
+      "id": "D/DA/DAAA",
       "requires": ["community.airspace_files"]
     },
     {
@@ -2682,8 +2706,8 @@
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "bc013e5237e93a916a8e8c80e7bb0bdc314ece5479f45f4e94b3c8d427d8d5e9",
-          "size_bytes": 39204
+          "sha256": "73897d4d5c83710c46c6bf2fe430381aa2a50bf7d836fbfdb3fd623d73ae2fd4",
+          "size_bytes": 39231
         }
       },
       "id": "L/LE/LECB/LECP/PALMA_TMA",
@@ -2691,6 +2715,7 @@
         "community.airspace_files",
         "community.neighbour_centers",
         "community.position_map_kind",
+        "community.preferred_configurations",
         "community.seat_airports",
         "community.seat_handoffs",
         "community.setup_follows_player"
@@ -2725,20 +2750,20 @@
         "acc_definitions": {
           "repo_path": "feature_variants/L/LE/LECM/acc_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "ecf131121149614c28e2ede91915e1b23ebe3e9c98c23f831d1c7507d259cc2b",
-          "size_bytes": 3728
+          "sha256": "42dce1b19741aaa35d379f07217b81f19c899f19be8ad6b34bf962391b92ec39",
+          "size_bytes": 3845
         },
         "acc_layout": {
           "repo_path": "feature_variants/L/LE/LECM/acc_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "020cfec9837dde3f32e66cdabf0444c3f557867a8e542665953fe8c10112649c",
-          "size_bytes": 1627
+          "sha256": "a4f7d6ad2cfc9e986a5c3d62018f32313aeb36afafdae789ab1e6af687eb46f4",
+          "size_bytes": 1739
         },
         "definitions": {
           "repo_path": "feature_variants/L/LE/LECM/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "0c2ed4dd206d2fa63e05a6fa38caa4512b535fa913aecdcfbcd43c2d2ae2c799",
-          "size_bytes": 110705
+          "sha256": "2c2010620ee531e77e94cc9c1fdea40aa1dfee7e267e8d45d030b33b49a3903f",
+          "size_bytes": 136440
         }
       },
       "id": "L/LE/LECM",
@@ -2746,7 +2771,8 @@
         "community.acc_configuration_links",
         "community.airspace_files",
         "community.seat_handoffs",
-        "community.setup_follows_player"
+        "community.setup_follows_player",
+        "community.subcentre_call_sign"
       ]
     },
     {
@@ -2984,8 +3010,8 @@
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECM/LECM_R2/MADRID_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "7363f9f846a3758fa8e6ade0dbbebc8ec9df0bb8eda0d8416382ee8e936c8652",
-          "size_bytes": 3442
+          "sha256": "324149b039552ed5fb40b9a8462eb810714d10dbae2dd7d7c08fbc807c40b7b7",
+          "size_bytes": 3376
         }
       },
       "id": "L/LE/LECM/LECM_R2/MADRID_TMA",
@@ -7117,11 +7143,11 @@
       "requires": ["community.airspace_files"]
     }
   ],
-  "entry_count": 305,
-  "generated_at": "2026-12-01T17:20:45Z",
-  "published_at": "2026-12-01T17:20:45Z",
-  "release_tag": "daily-2026-12-01",
+  "entry_count": 306,
+  "generated_at": "2026-12-02T22:41:26Z",
+  "published_at": "2026-12-02T22:41:26Z",
+  "release_tag": "daily-2026-12-02",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "58b958832f6ea66e196b471ddf967eeb3dd11de035a272e89c38dc38fb74214e",
-  "size_bytes": 1717521
+  "sha256": "85cf5c6b0de212e010c250ff7fd4f3f8bbd6a98a62863edeb77bfc26499bac1a",
+  "size_bytes": 1727937
 }
