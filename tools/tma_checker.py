@@ -311,10 +311,7 @@ def _check_units(
             or not raw_svcs
             or "center" in raw_svcs
         )
-        if is_sub_centre:
-            if "call_sign" in unit:
-                w.add("TMA_UNIT_PART_OF_CALLSIGN", where, unit_id)
-        else:
+        if not is_sub_centre or "call_sign" in unit:
             w.text(unit, "call_sign", where)
         services = _check_services(w, unit, where, required=not has_part_of)
         if has_part_of and not services:

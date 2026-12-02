@@ -46,7 +46,8 @@
     "requires": [
       "community.seat_handoffs",
       "community.setup_follows_player",
-      "community.acc_configuration_links"
+      "community.acc_configuration_links",
+      "community.subcentre_call_sign"
     ],
     "files": [
       "acc_definitions.json",

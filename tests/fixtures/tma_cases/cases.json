@@ -8152,7 +8152,7 @@
       "expect": []
     },
     {
-      "name": "sub_centre_part_of_callsign_forbidden",
+      "name": "sub_centre_part_of_callsign_allowed",
       "bundle_key": "BARCELONA_TMA",
       "sector_ids": [
         "LEBLCORE"
@@ -8210,10 +8210,6 @@
       "acc_positions": [],
       "coordination": null,
       "expect": [
-        [
-          "TMA_UNIT_PART_OF_CALLSIGN",
-          "units[1] \"SUB_CTR\""
-        ],
         [
           "TMA_CENTER_IN_TMA",
           "units[1] \"SUB_CTR\""
