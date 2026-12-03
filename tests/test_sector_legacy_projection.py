@@ -512,6 +512,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
 
         # Normalized sector_definitions comparison under force_generate=True (all other 127 match):
         intentional_sd_diffs = {
+            "U/UU/UUWV/MOSCOW_TMA",  # Moscow approach envelope leaves Sheremetyevo approach's air (Project Emerald #5223)
             "E/ED/EDGG/FRANKFURT_MAIN_TMA",  # adds split North/South 07/25 approach sectors
             "E/ED/EDGG/MUENSTER_OSNABRUECK_TMA",
             "E/ED/EDMM/EDDM_TMA",  # Munich returns to Korbinian Schmidt's outline (#337 replaced it)
