@@ -512,6 +512,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
 
         # Normalized sector_definitions comparison under force_generate=True (all other 127 match):
         intentional_sd_diffs = {
+            "L/LE/LECM/LECS/SEVILLA_TMA",  # Jerez APT works the air ASN does not (Project Emerald #5223)
             "U/UU/UUWV/MOSCOW_TMA",  # Moscow approach envelope leaves Sheremetyevo approach's air (Project Emerald #5223)
             "E/ED/EDGG/FRANKFURT_MAIN_TMA",  # adds split North/South 07/25 approach sectors
             "E/ED/EDGG/MUENSTER_OSNABRUECK_TMA",
