@@ -182,6 +182,45 @@ class TmaCheckerTests(unittest.TestCase):
         self.assertEqual([], MODULE.check_bundle(BARCELONA))
         self.assertEqual([], MODULE.check_bundle(MADRID))
 
+    def test_every_warning_case_matches_in_order(self) -> None:
+        block = CORPUS["warning_cases"]
+        self.assertGreater(len(block["cases"]), 0)
+        for case in block["cases"]:
+            got = MODULE.warnings(
+                block["defs"], case["layout"], case["coordination"],
+                block["sector_catalog"], case["sector_volumes"],
+            )
+            self.assertEqual(case["expect"], [p.message(block["bundle_key"]) for p in got], case["name"])
+
+    def test_a_bundle_with_two_flows_at_one_level_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            palma = REPO_ROOT / "L" / "LE" / "LECB" / "LECP" / "PALMA_TMA"
+            bundle = Path(tmp_dir) / "L" / "LE" / "LECB" / "LECP" / "PALMA_TMA"
+            shutil.copytree(palma, bundle)
+            self.assertEqual([], MODULE.check_bundle_warnings(bundle))
+            coord = json.loads((bundle / "tma_coordination.json").read_text(encoding="utf-8"))
+            row = next(r for r in coord["agreements"] if r["name"] == "LEIB_ARR_RUXET")
+            row["departs"] = row.pop("arrives")
+            row["from"], row["to"] = row["to"], row["from"]
+            (bundle / "tma_coordination.json").write_text(json.dumps(coord), encoding="utf-8")
+            self.assertEqual(
+                ['PALMA_TMA/tma_coordination.json: agreements "LEPA_ARR_RUXET_ENTRY" and "LEIB_ARR_RUXET" '
+                 "meet at RUXET at the same level; give each flow its own level."],
+                MODULE.check_bundle_warnings(bundle),
+            )
+
+    def test_live_tma_bundles_have_no_warnings(self) -> None:
+        """A shared agreement level or two sectors worked together over the same air fails here, before release."""
+        checked = 0
+        found: list[str] = []
+        for layout in sorted(REPO_ROOT.rglob("tma_layout.json")):
+            if any(part.startswith(".") or part in ("tests", "release") for part in layout.relative_to(REPO_ROOT).parts):
+                continue
+            checked += 1
+            found.extend(MODULE.check_bundle_warnings(layout.parent))
+        self.assertGreaterEqual(checked, 100)
+        self.assertEqual([], found)
+
     def test_live_acc_bundles_pass(self) -> None:
         checked = 0
         for acc_defs in sorted(REPO_ROOT.rglob("acc_definitions.json")):

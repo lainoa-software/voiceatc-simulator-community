@@ -24,6 +24,7 @@ except ImportError:  # run as a script, or loaded by file path (tests)
     import airac_overrides
 
 import json
+import math
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -69,6 +70,7 @@ class Problem:
     expected: str = ""
     allowed: str = ""
     file_name: str = ""
+    fix: str = ""
 
     def message(self, bundle_key: str) -> str:
         fname = self.file_name or str(RULES["file_name"])
@@ -80,6 +82,7 @@ class Problem:
             .replace("{value}", self.value)
             .replace("{expected}", self.expected)
             .replace("{allowed}", self.allowed)
+            .replace("{fix}", self.fix)
         )
 
 
@@ -1046,3 +1049,326 @@ def check_bundle(bundle_dir: Path) -> list[str]:
     )
     problems.extend(_unknown_runway_presets(layout_payload, bundle_dir))
     return [problem.message(bundle_key) for problem in problems]
+
+
+# Non-blocking in the game, blocking in this repository: TMA_AGREEMENT_LEVEL_SHARED and
+# TMA_SECTOR_OVERLAP. Mirrors TmaChecker.warnings() in the game; the shared cases in
+# tests/fixtures/tma_cases/cases.json ("warning_cases") hold both to the same answers.
+OVERLAP_MIN_AREA_NM2 = 1.0
+OVERLAP_MIN_WIDTH_NM = 0.25  # mean width 2A/P under this is a border digitised twice
+
+
+def warnings(
+    defs_payload: object,
+    layout_payload: object,
+    coordination_payload: object = None,
+    sector_catalog: dict[str, dict] | None = None,
+    sector_volumes: list | None = None,
+) -> list[Problem]:
+    layout = layout_payload if isinstance(layout_payload, dict) else {}
+    coordination = coordination_payload if isinstance(coordination_payload, dict) else {}
+    out = _agreement_level_warnings(coordination, layout)
+    if isinstance(defs_payload, dict) and sector_volumes:
+        out.extend(_overlap_warnings(defs_payload, layout, sector_catalog or {}, sector_volumes))
+    return out
+
+
+def check_bundle_warnings(bundle_dir: Path) -> list[str]:
+    """Every warning sentence for a bundle the game would load, from the same files the game reads."""
+    def read(name: str) -> object:
+        path = bundle_dir / name
+        try:
+            return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else None
+        except (OSError, ValueError):
+            return None
+
+    layout = read(str(RULES.get("layout_file_name", "tma_layout.json")))
+    if not isinstance(layout, dict):
+        return []
+    sectors = read("sector_definitions.json")
+    volumes = sectors.get("volumes") if isinstance(sectors, dict) else None
+    _, catalog = _sector_ids_and_catalog(bundle_dir)
+    acc_dir = _ancestor_acc_dir(bundle_dir)
+    if acc_dir is not None:
+        catalog.update(_sector_ids_and_catalog(acc_dir)[1])
+    problems = warnings(
+        read(str(RULES.get("file_name", "tma_definitions.json"))),
+        layout,
+        read(str(RULES.get("coordination_file_name", "tma_coordination.json"))),
+        catalog,
+        volumes if isinstance(volumes, list) else None,
+    )
+    return [problem.message(bundle_dir.name) for problem in problems]
+
+
+def _level_ft(value: object) -> float:
+    text = str(value).strip().upper()
+    if len(text) != 4 or text[0] not in "FA" or not text[1:].isdigit():
+        return -1.0
+    return float(int(text[1:])) * 100.0
+
+
+def _end_configs(layout: dict) -> dict[str, set[str]]:
+    out: dict[str, set[str]] = {}
+    configs = layout.get("configurations")
+    if not isinstance(configs, dict):
+        return out
+    for unit_id, unit_cfgs in configs.items():
+        uid = str(unit_id).strip().upper()
+        if not uid or not isinstance(unit_cfgs, dict):
+            continue
+        for cfg_name, cfg in unit_cfgs.items():
+            name = str(cfg_name).strip().upper()
+            if not name or not isinstance(cfg, dict):
+                continue
+            out.setdefault(uid, set()).add(name)
+            positions = cfg.get("positions")
+            if isinstance(positions, dict):
+                for pos in positions:
+                    pid = str(pos).strip().upper()
+                    if pid:
+                        out.setdefault(pid, set()).add(name)
+    return out
+
+
+def _agreement_direction(row: dict) -> str:
+    parts = []
+    for key in ("arrives", "departs"):
+        raw = row.get(key)
+        if isinstance(raw, list) and any(str(code).strip() for code in raw):
+            parts.append(key)
+    return "|".join(parts)
+
+
+def _agreement_level_warnings(coordination: dict, layout: dict) -> list[Problem]:
+    agreements = coordination.get("agreements")
+    if not isinstance(agreements, list):
+        return []
+    end_configs = _end_configs(layout)
+    legs: list[dict] = []
+    for index, row in enumerate(agreements):
+        if not isinstance(row, dict):
+            continue
+        raw_fix = row.get("fix")
+        fixes = list(dict.fromkeys(
+            str(item).strip().upper() for item in raw_fix if str(item).strip()
+        )) if isinstance(raw_fix, list) else []
+        level = _level_ft(row.get("level", ""))
+        if not fixes or level <= 0.0:
+            continue
+        raw_runways = row.get("runways")
+        runways = sorted({
+            ident for ident in (_normalize_runway_ident(r) for r in raw_runways) if ident
+        }) if isinstance(raw_runways, list) else []
+        start = str(row.get("from", "")).strip().upper()
+        end = str(row.get("to", "")).strip().upper()
+        configs = end_configs.get(start, set()) | end_configs.get(end, set())
+        for fix in fixes:
+            legs.append({
+                "row": index, "name": _text(row.get("name", "")), "fix": fix, "from": start, "to": end,
+                "direction": _agreement_direction(row), "runway": ",".join(runways),
+                "level": level, "configs": configs,
+            })
+    out = []
+    for i, a in enumerate(legs):
+        for b in legs[i + 1:]:
+            if a["row"] == b["row"] or a["fix"] != b["fix"] or a["level"] != b["level"]:
+                continue
+            same_dir = a["direction"] == b["direction"]
+            same_flow = same_dir and a["from"] == b["from"] and a["to"] == b["to"]
+            # The receiving unit sequences one stream at one level per fix, whoever sends it.
+            same_stream = same_dir and a["to"] == b["to"] and a["runway"] == b["runway"]
+            # One flight handed on twice over the fix, not two flows meeting.
+            chained = same_dir and (a["to"] == b["from"] or b["to"] == a["from"])
+            never_together = bool(a["configs"]) and bool(b["configs"]) and not (a["configs"] & b["configs"])
+            if same_flow or same_stream or chained or never_together:
+                continue
+            out.append(Problem(
+                "TMA_AGREEMENT_LEVEL_SHARED", "", a["name"], b["name"],
+                file_name=str(RULES.get("coordination_file_name", "tma_coordination.json")), fix=a["fix"],
+            ))
+    return out
+
+
+def _float_or_none(raw: object) -> float | None:
+    if raw is None or isinstance(raw, bool):
+        return None
+    if isinstance(raw, (int, float)):
+        return float(raw)
+    try:
+        return float(str(raw).strip())
+    except ValueError:
+        return None
+
+
+def _projected_sector_volumes(sector_volumes: list) -> dict[str, list[tuple[float, float, object]]]:
+    from shapely import make_valid
+    from shapely.geometry import Polygon
+
+    origin: tuple[float, float] | None = None
+    by_sector: dict[str, list[tuple[float, float, object]]] = {}
+    for vol in sector_volumes:
+        if not isinstance(vol, dict):
+            continue
+        points = []
+        for point in vol.get("polygon") if isinstance(vol.get("polygon"), list) else []:
+            if isinstance(point, list) and len(point) >= 2:
+                lat, lon = _float_or_none(point[0]), _float_or_none(point[1])
+            elif isinstance(point, dict):
+                lat, lon = _float_or_none(point.get("lat")), _float_or_none(point.get("lon"))
+            else:
+                continue
+            if lat is not None and lon is not None:
+                points.append((lat, lon))
+        raw_ids = vol.get("sector_ids")
+        sids = [str(s).strip().upper() for s in raw_ids if str(s).strip()] if isinstance(raw_ids, list) else []
+        if len(points) < 3 or not sids:
+            continue
+        lo = _float_or_none(vol.get("lower_limit"))
+        hi = _float_or_none(vol.get("higher_limit"))
+        lo = float("-inf") if lo is None else lo
+        hi = float("inf") if hi is None else hi
+        if lo >= hi:
+            continue
+        if origin is None:
+            origin = points[0]
+        cos_lat = max(abs(math.cos(math.radians(origin[0]))), 0.01)
+        shape = Polygon([((lon - origin[1]) * 60.0 * cos_lat, (origin[0] - lat) * 60.0) for lat, lon in points])
+        if not shape.is_valid:
+            shape = make_valid(shape)
+        if shape.is_empty:
+            continue
+        for sid in sids:
+            by_sector.setdefault(sid, []).append((lo, hi, shape))
+    return by_sector
+
+
+def _leaf_sectors(raw_sids: list, catalog: dict[str, dict], volumes: dict, zone_kinds: dict[str, str]) -> list[str]:
+    leaves: list[str] = []
+    seen: set[str] = set()
+    queue = [str(s).strip().upper() for s in raw_sids]
+    while queue:
+        sid = queue.pop(0)
+        if not sid or sid in seen:
+            continue
+        seen.add(sid)
+        made_of = (catalog.get(sid) or {}).get("made_of") if isinstance(catalog.get(sid), dict) else None
+        if isinstance(made_of, list) and made_of:
+            queue.extend(str(child).strip().upper() for child in made_of)
+        elif sid in volumes and zone_kinds.get(sid) != "ATZ":
+            leaves.append(sid)
+    return leaves
+
+
+def _seat_jobs(roles: object, services: list[str]) -> set[str]:
+    if isinstance(roles, list) and roles:
+        return {str(r).strip().lower() for r in roles if str(r).strip()}
+    if "approach_radar" in services:
+        return {"feeder", "final", "departure"}
+    if "approach_conventional" in services:
+        return {"approach_conventional", "tower"} if "tower" in services else {"approach_conventional"}
+    if "tower" in services:
+        return {"tower"}
+    if "center" in services:
+        return {"center"}
+    return set()
+
+
+def _overlap_candidate_pairs(defs: dict, layout: dict, catalog: dict[str, dict], volumes: dict) -> list[tuple[str, str]]:
+    """Two seats of one configuration sharing a job, and an approach unit's sector against a tower CTR."""
+    zone_kinds = {
+        str(z.get("sector", "")).strip().upper(): str(z.get("kind", "")).strip().upper()
+        for z in defs.get("zones") or [] if isinstance(z, dict)
+    }
+    services = {
+        str(u.get("id", "")).strip(): [str(s) for s in u.get("services") or []]
+        for u in defs.get("units") or [] if isinstance(u, dict) and str(u.get("id", "")).strip()
+    }
+    positions = {
+        str(p.get("call_sign", "")).strip(): p
+        for p in defs.get("positions") or [] if isinstance(p, dict) and str(p.get("call_sign", "")).strip()
+    }
+    upper_catalog = {str(k).strip().upper(): v for k, v in catalog.items()}
+    pairs: dict[tuple[str, str], None] = {}
+
+    def record(a: str, b: str) -> None:
+        if a != b:
+            pairs.setdefault((min(a, b), max(a, b)))
+
+    approach_leaves: dict[str, None] = {}
+    ctr_leaves: dict[str, None] = {}
+    configs = layout.get("configurations")
+    for uid, unit_cfgs in (configs.items() if isinstance(configs, dict) else []):
+        uid = str(uid)
+        if uid not in services or "center" in services[uid] or not isinstance(unit_cfgs, dict):
+            continue
+        is_tower = "tower" in services[uid]
+        is_approach = not is_tower and bool({"approach_radar", "approach_conventional"} & set(services[uid]))
+        for cfg in unit_cfgs.values():
+            seat_map = cfg.get("positions") if isinstance(cfg, dict) else None
+            if not isinstance(seat_map, dict):
+                continue
+            seats = []
+            for call_sign, raw_sids in seat_map.items():
+                if not isinstance(raw_sids, list):
+                    continue
+                leaves = _leaf_sectors(raw_sids, upper_catalog, volumes, zone_kinds)
+                if not leaves:
+                    continue
+                for leaf in leaves:
+                    if is_approach:
+                        approach_leaves.setdefault(leaf)
+                    elif is_tower and zone_kinds.get(leaf) == "CTR":
+                        ctr_leaves.setdefault(leaf)
+                pdef = positions.get(str(call_sign), {})
+                owner = str(pdef.get("unit", "")).strip()
+                owner = owner if owner in services else uid
+                seats.append((_seat_jobs(pdef.get("roles"), services.get(owner, [])), leaves))
+            for i, (jobs_a, leaves_a) in enumerate(seats):
+                for jobs_b, leaves_b in seats[i + 1:]:
+                    if jobs_a and jobs_b and not (jobs_a & jobs_b):
+                        continue  # a departure-only seat inside arrival air works other traffic
+                    for la in leaves_a:
+                        for lb in leaves_b:
+                            record(la, lb)
+    for app_leaf in approach_leaves:
+        for ctr_leaf in ctr_leaves:
+            record(app_leaf, ctr_leaf)
+    return list(pairs)
+
+
+def _volumes_overlap(vols_a: list, vols_b: list) -> bool:
+    for lo_a, hi_a, poly_a in vols_a:
+        for lo_b, hi_b, poly_b in vols_b:
+            if max(lo_a, lo_b) >= min(hi_a, hi_b):
+                continue
+            ax0, ay0, ax1, ay1 = poly_a.bounds
+            bx0, by0, bx1, by1 = poly_b.bounds
+            if ax0 >= bx1 or bx0 >= ax1 or ay0 >= by1 or by0 >= ay1:
+                continue
+            area = 0.0
+            for part in _polygons(poly_a.intersection(poly_b)):
+                if 2.0 * part.area < OVERLAP_MIN_WIDTH_NM * part.length:
+                    continue
+                area += part.area
+                if area > OVERLAP_MIN_AREA_NM2:
+                    return True
+    return False
+
+
+def _polygons(shape: object) -> list:
+    if shape.geom_type == "Polygon":
+        return [] if shape.is_empty else [shape]
+    return [p for g in getattr(shape, "geoms", []) for p in _polygons(g)]
+
+
+def _overlap_warnings(defs: dict, layout: dict, catalog: dict[str, dict], sector_volumes: list) -> list[Problem]:
+    volumes = _projected_sector_volumes(sector_volumes)
+    if not volumes:
+        return []
+    layout_file = str(RULES.get("layout_file_name", "tma_layout.json"))
+    return [
+        Problem("TMA_SECTOR_OVERLAP", "", a, b, file_name=layout_file)
+        for a, b in _overlap_candidate_pairs(defs, layout, catalog, volumes)
+        if _volumes_overlap(volumes[a], volumes[b])
+    ]
