@@ -37,6 +37,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      # The sector-overlap check intersects sector polygons (tools/tma_checker.py).
+      - name: Install shapely
+        run: pip install shapely==2.1.2
       - name: Run tests
         run: python -m unittest discover -s tests -p "test_*.py"
       - name: Validate content hierarchy
