@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "3b46219a21058b572452ba14f5c68450cc830e01",
+  "commit_sha": "29da9b2a00fa285b67b5df163880acadad9ff9c6",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-02/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-04/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -559,8 +559,8 @@
         "definitions": {
           "repo_path": "airac_variants/E/ED/EDMM/EDDM_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "4c90ddb2958c9cdd09c7c6d67e39052f1d48a174c203b5011587730ef0f27307",
-          "size_bytes": 15218
+          "sha256": "dfe4be6b7801ef669776bd5555d7d05142ae7f801d18517ae56514bc15ee2231",
+          "size_bytes": 16905
         },
         "tma_coordination": {
           "repo_path": "airac_variants/E/ED/EDMM/EDDM_TMA/tma_coordination.json",
@@ -577,8 +577,8 @@
         "tma_layout": {
           "repo_path": "airac_variants/E/ED/EDMM/EDDM_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "837f54b25311059e82fd365b8a2bbf82089935efca40a2a80c3d0dc5747b6d4f",
-          "size_bytes": 3585
+          "sha256": "47d6f52e850fc1ca3a2264949ad22c9a3c8d640e77358986c9f742fdace12d17",
+          "size_bytes": 3283
         }
       },
       "id": "E/ED/EDMM/EDDM_TMA",
@@ -983,8 +983,8 @@
         "definitions": {
           "repo_path": "airac_variants/E/EH/EHAA/AMSTERDAM_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "283a041c2d5c5071bdfc68f849959843903aa429803273f2620b48622bd3995a",
-          "size_bytes": 20745
+          "sha256": "ff6232961bee242d851a1deb71399a3f19802527befa2ad47e3c1d60349b6725",
+          "size_bytes": 19774
         },
         "tma_coordination": {
           "repo_path": "airac_variants/E/EH/EHAA/AMSTERDAM_TMA/tma_coordination.json",
@@ -1707,8 +1707,8 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZBW/BOSTON_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "079bc87196e4a092f5707bc7aac144b4f3a61b8836e853d4288c4d47eb66c5d4",
-          "size_bytes": 6137
+          "sha256": "ccf4cfa8a2da5973aa0d4930d0a03f76eb62e31329779357142a244252046e76",
+          "size_bytes": 6318
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZBW/BOSTON_TMA/tma_coordination.json",
@@ -2231,8 +2231,8 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "26392141964dd313dabfc80a274425e60201e42ef2de25f2a0a6fcff347e7ba9",
-          "size_bytes": 100394
+          "sha256": "f7bc256f32bc0bd98b000f1f65f0bbcd22b38a483d27776b83161b7f51c2945b",
+          "size_bytes": 100626
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/tma_coordination.json",
@@ -2391,8 +2391,8 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZTL/ATLANTA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "1cd437846b73a55258d7313a2f1cb85ff05b7486227494ceb210b2920249e843",
-          "size_bytes": 16412
+          "sha256": "e89ec86afb77e737995a52d2b38cba3fb64914bf5e3cd2181c63cee1721afb7e",
+          "size_bytes": 18149
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZTL/ATLANTA_TMA/tma_coordination.json",
@@ -2550,8 +2550,8 @@
         "definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "72d49eb9700efe2364fa33db4bab98450f333c348d931f7e9f0b73f0c082c92e",
-          "size_bytes": 188466
+          "sha256": "a8eeb57f0804204a519dbcb6bee03d4f877888a00de217cf6e5afe49fd07539f",
+          "size_bytes": 194829
         },
         "tma_coordination": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_coordination.json",
@@ -2688,8 +2688,8 @@
         "definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "a121e42b4b19b5c8ba6754333bd28ef1ecb02247bf7fe831133b456b90edabe1",
-          "size_bytes": 120115
+          "sha256": "66c8c3af7cafb050c9b3e6a3f2527c70966e2e487996c0f51b339457fceefb61",
+          "size_bytes": 124134
         },
         "tma_coordination": {
           "repo_path": "feature_variants/L/LE/LECB/LECP/PALMA_TMA/tma_coordination.json",
@@ -2992,8 +2992,8 @@
         "definitions": {
           "repo_path": "feature_variants/L/LE/LECM/LECM_R2/MADRID_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "b9a682707e72382dab27e0cb329af24e6870e4d0b612605776105fd8553eb8e8",
-          "size_bytes": 109634
+          "sha256": "8bf14a3f708a439a1cf5c127d289e5457d370fd4584a3719f6797b2d93613ca7",
+          "size_bytes": 129385
         },
         "tma_coordination": {
           "repo_path": "feature_variants/L/LE/LECM/LECM_R2/MADRID_TMA/tma_coordination.json",
@@ -3119,8 +3119,8 @@
         "definitions": {
           "repo_path": "airac_variants/L/LE/LECM/LECS/SEVILLA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "e403437b8ec7981d0037f0b2c4278f81f6e710edfb8227c49bb328e714290aa2",
-          "size_bytes": 12254
+          "sha256": "ff09992662bad02059f89775e2529abc112659607f76293ff15e90e98140a417",
+          "size_bytes": 7337
         },
         "tma_definitions": {
           "repo_path": "airac_variants/L/LE/LECM/LECS/SEVILLA_TMA/tma_definitions.json",
@@ -3143,8 +3143,8 @@
         "definitions": {
           "repo_path": "airac_variants/L/LE/LECM/LECS/SEVILLA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "e403437b8ec7981d0037f0b2c4278f81f6e710edfb8227c49bb328e714290aa2",
-          "size_bytes": 12254
+          "sha256": "ff09992662bad02059f89775e2529abc112659607f76293ff15e90e98140a417",
+          "size_bytes": 7337
         },
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECM/LECS/SEVILLA_TMA/tma_definitions.json",
@@ -3245,8 +3245,8 @@
         "definitions": {
           "repo_path": "airac_variants/L/LF/LFFF/PARIS_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "fe3e15135ac9c97949d14e57930bd16adae249dbfcd88da0f0edb4cc56b18576",
-          "size_bytes": 98487
+          "sha256": "a24dd7cf9e2967ef69f2c99eef5a09fc5d2741d181fed9085e174e88c826b5d1",
+          "size_bytes": 101510
         },
         "tma_coordination": {
           "repo_path": "airac_variants/L/LF/LFFF/PARIS_TMA/tma_coordination.json",
@@ -3693,8 +3693,8 @@
         "definitions": {
           "repo_path": "airac_variants/L/LO/LOVV/VIENNA_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "042f0cacecb321c2794c2027a2737260c40fffd12da57ebee985df98db968599",
-          "size_bytes": 54525
+          "sha256": "b7a11c8c33f2b075581787be31eb27dbe702425915732e5bce503d0f5c907d43",
+          "size_bytes": 94159
         },
         "tma_coordination": {
           "repo_path": "airac_variants/L/LO/LOVV/VIENNA_TMA/tma_coordination.json",
@@ -6815,8 +6815,8 @@
         "definitions": {
           "repo_path": "airac_variants/U/UU/UUWV/MOSCOW_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "ca83fe2e2c72fb6cb21e79d00798f9a1a8f69d998108c5f4309bc92c866272f1",
-          "size_bytes": 1583
+          "sha256": "09c822c77647b2793de57afe912f609fe4a0b936ba505baef65390cc5d1b62b2",
+          "size_bytes": 3289
         },
         "tma_definitions": {
           "repo_path": "airac_variants/U/UU/UUWV/MOSCOW_TMA/tma_definitions.json",
@@ -7144,10 +7144,10 @@
     }
   ],
   "entry_count": 306,
-  "generated_at": "2026-12-02T22:41:26Z",
-  "published_at": "2026-12-02T22:41:26Z",
-  "release_tag": "daily-2026-12-02",
+  "generated_at": "2026-12-04T11:19:35Z",
+  "published_at": "2026-12-04T11:19:35Z",
+  "release_tag": "daily-2026-12-04",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "85cf5c6b0de212e010c250ff7fd4f3f8bbd6a98a62863edeb77bfc26499bac1a",
-  "size_bytes": 1727937
+  "sha256": "f43bbbe95e9a0c4588c4f9b07174233aef5b17a238a628a5da0c7471f1f6c920",
+  "size_bytes": 1729887
 }
