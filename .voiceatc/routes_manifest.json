@@ -1,10 +1,10 @@
 {
   "airac": "2612",
   "asset_name": "routes-2612.tsv",
-  "commit_sha": "116af4de739b32bb0520b5679bb7ffa19aa52c54",
+  "commit_sha": "406772b76d761805c5236a5fd552a2f84e7b4b28",
   "compatibility_fallback": false,
   "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-05/routes-2612.tsv",
-  "published_at": "2026-12-05T08:59:45Z",
+  "published_at": "2026-12-05T21:06:05Z",
   "release_tag": "daily-2026-12-05",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "rich_routes_tsv": {
