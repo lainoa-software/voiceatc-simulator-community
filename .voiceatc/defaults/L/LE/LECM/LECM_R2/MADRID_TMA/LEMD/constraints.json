@@ -1,0 +1,13 @@
+{
+  "airport": "LEMD",
+  "approach_speeds": [
+    {
+      "dist": 10,
+      "ias": "180-"
+    },
+    {
+      "dist": 6,
+      "ias": "160-"
+    }
+  ]
+}
