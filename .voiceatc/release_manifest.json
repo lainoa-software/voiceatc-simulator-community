@@ -4,7 +4,7 @@
     "color_profiles_zip": {
       "asset_name": "color-profiles-2612.zip",
       "content_type": "application/zip",
-      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-04/color-profiles-2612.zip",
+      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-05/color-profiles-2612.zip",
       "preserves_repo_paths": true,
       "profile_count": 51,
       "sha256": "bc303b895bcf324cdd3071aa5fd5f28ea78e040d373edb78f6f4e4453e625c91",
@@ -14,7 +14,7 @@
       "airport_count": 53,
       "asset_name": "misc-drawings-2612.zip",
       "content_type": "application/zip",
-      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-04/misc-drawings-2612.zip",
+      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-05/misc-drawings-2612.zip",
       "preserves_repo_paths": true,
       "sha256": "4f8ad2a112217a5de0355ee2fdcc91cfae7c9772930f91bca1fb228c420569d2",
       "size_bytes": 425966
@@ -23,7 +23,7 @@
       "airport_count": 100,
       "asset_name": "mva-2612.zip",
       "content_type": "application/zip",
-      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-04/mva-2612.zip",
+      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-05/mva-2612.zip",
       "preserves_repo_paths": true,
       "sha256": "f359ddb06e1edb794721c4ae3f4cbf118333a657d885d3987e56d37ab4c09e0d",
       "size_bytes": 1726390
@@ -32,7 +32,7 @@
       "airac": "2612",
       "asset_name": "routes-rich-2612.tsv",
       "content_type": "text/tab-separated-values; charset=utf-8",
-      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-04/routes-rich-2612.tsv",
+      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-05/routes-rich-2612.tsv",
       "projection_id": "rich_route_coordinates_v1",
       "repo_path": "ROUTES/routes.tsv",
       "route_count": 100273,
@@ -44,7 +44,7 @@
       "asset_name": "routes-2612.tsv",
       "compatibility_fallback": false,
       "content_type": "text/tab-separated-values; charset=utf-8",
-      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-04/routes-2612.tsv",
+      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-05/routes-2612.tsv",
       "repo_path": "ROUTES/routes_legacy.tsv",
       "route_count": 100273,
       "sha256": "64caa55bda2f961cb5429a57827cf3f5f539527b3899f99c006d55de6d2ffade",
@@ -55,7 +55,7 @@
       "airport_count": 263,
       "asset_name": "runway-configs-2612.zip",
       "content_type": "application/zip",
-      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-04/runway-configs-2612.zip",
+      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-05/runway-configs-2612.zip",
       "preserves_repo_paths": true,
       "sha256": "b38689ac161440dd406313b2d86a667c9fdfb8159fe9e2c0ea315f4be625260c",
       "size_bytes": 81918
@@ -64,16 +64,16 @@
       "asset_name": "sector-data-2612.zip",
       "bundle_count": 134,
       "content_type": "application/zip",
-      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-04/sector-data-2612.zip",
+      "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-05/sector-data-2612.zip",
       "preserves_repo_paths": true,
       "sha256": "c078be5b7e09c827470a11d8e9ad8fe48ef7bd2e8b98cb04241b3a62302497b4",
       "size_bytes": 578153
     }
   },
-  "commit_sha": "29da9b2a00fa285b67b5df163880acadad9ff9c6",
-  "published_at": "2026-12-04T11:19:35Z",
-  "release_tag": "daily-2026-12-04",
-  "release_title": "Daily Community Release - Friday 2026-12-04",
+  "commit_sha": "116af4de739b32bb0520b5679bb7ffa19aa52c54",
+  "published_at": "2026-12-05T08:59:45Z",
+  "release_tag": "daily-2026-12-05",
+  "release_title": "Daily Community Release - Saturday 2026-12-05",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 4
 }

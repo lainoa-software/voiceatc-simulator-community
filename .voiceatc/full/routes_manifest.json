@@ -1,10 +1,10 @@
 {
-  "commit_sha": "29da9b2a00fa285b67b5df163880acadad9ff9c6",
+  "commit_sha": "116af4de739b32bb0520b5679bb7ffa19aa52c54",
   "dataset": "routes",
   "entries": [],
   "entry_count": 0,
-  "generated_at": "2026-12-04T11:19:35Z",
-  "published_at": "2026-12-04T11:19:35Z",
-  "release_tag": "daily-2026-12-04",
+  "generated_at": "2026-12-05T08:59:45Z",
+  "published_at": "2026-12-05T08:59:45Z",
+  "release_tag": "daily-2026-12-05",
   "repo": "lainoa-software/voiceatc-simulator-community"
 }
