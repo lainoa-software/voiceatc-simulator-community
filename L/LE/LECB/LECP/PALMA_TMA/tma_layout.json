@@ -4,9 +4,9 @@
     "LEPAAPP": {
       "1A": {
         "positions": {
-          "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
+          "LECPALP": ["LECPALP"]
         },
-        "airports": ["LEPA"]
+        "airports": ["LEIB", "LEMH", "LEPA"]
       },
       "2A": {
         "positions": {
