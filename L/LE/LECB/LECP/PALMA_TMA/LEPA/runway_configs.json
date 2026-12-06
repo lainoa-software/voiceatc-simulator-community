@@ -16,31 +16,31 @@
     },
     {
       "id": "WEST_DUAL",
-      "name": "WEST DUAL",
+      "name": "WRRL",
       "arr": "24R 24L",
       "dep": "24R"
     },
     {
       "id": "WEST_24L_SINGLE",
-      "name": "WEST 24L Single",
+      "name": "WLL",
       "arr": "24L",
       "dep": "24L"
     },
     {
       "id": "WEST_24R_SINGLE",
-      "name": "WEST 24R Single",
+      "name": "WRR",
       "arr": "24R",
       "dep": "24R"
     },
     {
       "id": "EAST_06L_SINGLE",
-      "name": "EAST 06L Single",
+      "name": "ELL",
       "arr": "06L",
       "dep": "06L"
     },
     {
       "id": "EAST_06R_SINGLE",
-      "name": "EAST 06R Single",
+      "name": "ERR",
       "arr": "06R",
       "dep": "06R"
     }
