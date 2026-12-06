@@ -5,63 +5,11 @@
       "3D": {
         "positions": {
           "LECPAPR": ["LECPAPR"],
-          "LECPIXX": ["LECPIXX"],
+          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
           "LECMGTM": ["LECPGTM"],
-          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"],
-          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
+          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
-      },
-      "4F": {
-        "positions": {
-          "LECPGTX": ["LECPGTX"],
-          "LECPAPR": ["LECPAPR"],
-          "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
-        },
-        "airports": ["LEPA", "LEIB", "LEMH"]
-      },
-      "7G": {
-        "positions": {
-          "LECPGXX": ["LECPGXX"],
-          "LECPIXX": ["LECPIXX"],
-          "LECPMXX": ["LECPMXX"],
-          "LECPAPP": ["LECPAPP"],
-          "LECPF1X": ["LECPF1X"],
-          "LECPF2X": ["LECPF2X"],
-          "LECPTXX": ["LECPTXX"],
-          "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
-        },
-        "airports": ["LEPA", "LEIB", "LEMH"]
-      },
-      "8A": {
-        "positions": {
-          "LECPAPP": ["LECPAPP"],
-          "LECPDWX": ["LECPDWX"],
-          "LECPL1W": ["LECPL1W"],
-          "LECPL2W": ["LECPL2W"],
-          "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
-        },
-        "airports": ["LEPA"],
-        "valid_for_runways": {
-          "LEPA": ["WLR", "WEST_DUAL"]
-        }
-      },
-      "8B": {
-        "positions": {
-          "LECPAPP": ["LECPAPP"],
-          "LECPDEX": ["LECPDEX"],
-          "LECPL1E": ["LECPL1E"],
-          "LECPL2E": ["LECPL2E"],
-          "LECPMXX": ["LECPMXX"],
-          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"]
-        },
-        "airports": ["LEPA"],
-        "valid_for_runways": {
-          "LEPA": ["ELR"]
-        }
       },
       "1A": {
         "positions": {
@@ -72,7 +20,14 @@
       "2A": {
         "positions": {
           "LECPAPR": ["LECPAPR"],
-          "LECPRUT": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW", "LECPMXX"]
+          "LECPRUT": [
+            "LECPGXX",
+            "LECPTXX",
+            "LECPIXX",
+            "LECPIAE",
+            "LECPIAW",
+            "LECPMXX"
+          ]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
       }
