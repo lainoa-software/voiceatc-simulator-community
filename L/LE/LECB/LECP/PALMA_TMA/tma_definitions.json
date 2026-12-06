@@ -279,7 +279,6 @@
       "roles": ["center"],
       "map_kind": "center"
     }
-    }
   ],
   "zones": [
     {
@@ -299,3 +298,4 @@
     }
   ]
 }
+

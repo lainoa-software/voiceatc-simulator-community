@@ -113,7 +113,6 @@
       "name": "MRX",
       "title": "Menorca Route"
     }
-    }
   },
   "volumes": [
     {
@@ -3358,19 +3357,6 @@
         [39.730555556, 2.861388889]
       ],
       "sector_ids": ["LECPDEX"]
-      ],
-      "sector_ids": ["LECPDEX"]
-    },
-    {
-      "higher_limit": 14500.0,
-      "lower_limit": 4500.0,
-      "polygon": [
-        [39.730555556, 2.861388889],
-        [39.740492423, 2.885026587],
-        [39.6953518, 2.920402655],
-        [39.730555556, 2.861388889]
-      ],
-      "sector_ids": ["LECPDEX"]
     },
     {
       "higher_limit": 4500.0,
@@ -3390,6 +3376,6 @@
       ],
       "sector_ids": ["LEPACTR"]
     }
-    }
   ]
 }
+
