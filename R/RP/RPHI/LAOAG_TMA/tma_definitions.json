@@ -11,7 +11,8 @@
     {
       "call_sign": "RPLI_APP",
       "unit": "RPLI_APP",
-      "frequency": "122.300"
+      "frequency": "122.300",
+      "seat_kind": "approach"
     }
   ]
 }

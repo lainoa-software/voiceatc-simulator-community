@@ -11,7 +11,8 @@
     {
       "call_sign": "YMML_APP",
       "unit": "YMML_APP",
-      "frequency": "132.000"
+      "frequency": "132.000",
+      "seat_kind": "approach"
     }
   ]
 }

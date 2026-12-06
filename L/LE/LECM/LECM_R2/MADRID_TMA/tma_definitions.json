@@ -19,7 +19,8 @@
       "call_sign": "LEMDALN",
       "unit": "LEMDAPP",
       "frequency": "136.105",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDTWR",
@@ -31,187 +32,218 @@
       "call_sign": "LEMDALS",
       "unit": "LEMDAPP",
       "frequency": "136.105",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDARN",
       "unit": "LEMDAPP",
       "frequency": "127.505",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDTEN",
       "unit": "LEMDAPP",
       "frequency": "118.400",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDTWN",
       "unit": "LEMDAPP",
       "frequency": "136.105",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDARS",
       "unit": "LEMDAPP",
       "frequency": "127.505",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDTES",
       "unit": "LEMDAPP",
       "frequency": "118.400",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDTWS",
       "unit": "LEMDAPP",
       "frequency": "136.105",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDAPN",
       "unit": "LEMDAPP",
       "frequency": "127.505",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDRNN",
       "unit": "LEMDAPP",
       "frequency": "118.400",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDRSN",
       "unit": "LEMDAPP",
       "frequency": "136.105",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDTNN",
       "unit": "LEMDAPP",
       "frequency": "124.230",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDAPS",
       "unit": "LEMDAPP",
       "frequency": "127.505",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDRNS",
       "unit": "LEMDAPP",
       "frequency": "136.105",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDRSS",
       "unit": "LEMDAPP",
       "frequency": "118.400",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDTSS",
       "unit": "LEMDAPP",
       "frequency": "124.230",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDAWN",
       "unit": "LEMDAPP",
       "frequency": "127.505",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDAEN",
       "unit": "LEMDAPP",
       "frequency": "127.100",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDRWN",
       "unit": "LEMDAPP",
       "frequency": "128.700",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDREN",
       "unit": "LEMDAPP",
       "frequency": "134.955",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDDWN",
       "unit": "LEMDAPP",
       "frequency": "124.230",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDDEN",
       "unit": "LEMDAPP",
       "frequency": "131.175",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDWIN",
       "unit": "LEMDAPP",
       "frequency": "136.105",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDEIN",
       "unit": "LEMDAPP",
       "frequency": "118.400",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDAWS",
       "unit": "LEMDAPP",
       "frequency": "127.505",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDAES",
       "unit": "LEMDAPP",
       "frequency": "127.100",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDRWS",
       "unit": "LEMDAPP",
       "frequency": "128.700",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDRES",
       "unit": "LEMDAPP",
       "frequency": "134.955",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDDWS",
       "unit": "LEMDAPP",
       "frequency": "124.230",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDDES",
       "unit": "LEMDAPP",
       "frequency": "131.175",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDWIS",
       "unit": "LEMDAPP",
       "frequency": "136.105",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEMDEIS",
       "unit": "LEMDAPP",
       "frequency": "118.400",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     }
   ],
   "zones": [

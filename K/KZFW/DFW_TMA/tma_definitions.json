@@ -50,67 +50,78 @@
       "call_sign": "KDFW_APP",
       "unit": "KDFW_APP",
       "frequency": "125.025",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDFW_FE_APP",
       "unit": "KDFW_APP",
       "frequency": "125.025",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDFW_FW_APP",
       "unit": "KDFW_APP",
       "frequency": "119.875",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDFW_AR1_APP",
       "unit": "KDFW_APP",
       "frequency": "119.400",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDFW_AR3_APP",
       "unit": "KDFW_APP",
       "frequency": "118.425",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDFW_DR1_APP",
       "unit": "KDFW_APP",
       "frequency": "118.550",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDFW_DR2_APP",
       "unit": "KDFW_APP",
       "frequency": "125.125",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KACT_APP",
       "unit": "KACT_APP",
       "frequency": "126.125",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KGGG_APP",
       "unit": "KGGG_APP",
       "frequency": "124.275",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSPS_APP",
       "unit": "KSPS_APP",
       "frequency": "118.200",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KGRK_APP",
       "unit": "KGRK_APP",
       "frequency": "120.075",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

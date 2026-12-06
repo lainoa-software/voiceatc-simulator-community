@@ -11,7 +11,8 @@
     {
       "call_sign": "LOWG_APP",
       "unit": "LOWG_APP",
-      "frequency": "119.300"
+      "frequency": "119.300",
+      "seat_kind": "approach"
     }
   ]
 }

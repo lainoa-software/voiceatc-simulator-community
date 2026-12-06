@@ -40,6 +40,7 @@ SECTOR_RE = re.compile(r"^[A-Z0-9_]+$")
 ZONE_KINDS: list[str] = list(RULES.get("zone_kinds", []))
 POSITION_ROLES: list[str] = list(RULES.get("position_roles", []))
 MAP_KINDS: tuple[str, ...] = ("tower", "approach", "center")
+SEAT_KINDS: tuple[str, ...] = ("approach", "center")
 FREQ_RE = re.compile(r"^\d{3}\.\d{3}$")
 LEVEL_RE = re.compile(r"^(?:[FA]\d{3}|EVEN|ODD)$")
 CODE_RE = re.compile(RULES["code_pattern"])
@@ -49,7 +50,7 @@ KEYS = {
     "layout_root": {"configurations", "runway_combinations"},
     "coordination_root": {"agreements"},
     "unit": {"id", "call_sign", "part_of", "title", "services", "airport", "unassigned_frequencies"},
-    "position": {"call_sign", "unit", "frequency", "roles", "airports", "map_kind"},
+    "position": {"call_sign", "unit", "frequency", "roles", "airports", "map_kind", "seat_kind", "name"},
     "zone": {"sector", "kind", "airport"},
     "configuration_entry": {"positions", "airports", "valid_for_runways", "acc_configurations", "preferred"},
     "runway_combination": {"id", "title", "airports"},
@@ -175,6 +176,8 @@ def check(
     coordination_payload: object = None,
     sector_catalog: dict[str, dict] | None = None,
     acc_configurations: dict[str, dict] | None = None,
+    *,
+    require_seat_kind: bool = False,
 ) -> list[Problem]:
     w = _Walk(bundle_key, sector_ids, str(RULES.get("file_name", "tma_definitions.json")))
     if not isinstance(defs_payload, dict):
@@ -203,7 +206,14 @@ def check(
     catalog = sector_catalog or {}
     if layout and not lw.problems:
         _check_layout(
-            lw, layout, units, positions, catalog, acc_configurations or {}, allow_acc_links=True
+            lw,
+            layout,
+            units,
+            positions,
+            catalog,
+            acc_configurations or {},
+            allow_acc_links=True,
+            defs_walk=w if require_seat_kind else None,
         )
         _check_runway_combinations(lw, layout, airports)
     w.problems.extend(lw.problems)
@@ -396,9 +406,15 @@ def _check_positions(w: _Walk, payload: dict, units: dict[str, dict]) -> dict[st
             for a_index, code in enumerate(w.array(pos, "airports", where)):
                 if not isinstance(code, str) or not ICAO_RE.search(code):
                     w.add("TMA_AIRPORT_INVALID", f"{where}.airports[{a_index}]", code)
+        if "name" in pos:
+            w.text(pos, "name", where)
         _check_map_kind(w, pos, where)
+        _check_seat_kind(w, pos, where)
         if cs:
-            positions[cs] = {"call_sign": cs, "unit": unit_id, "frequency": freq}
+            entry: dict[str, object] = {"call_sign": cs, "unit": unit_id, "frequency": freq, "where": where}
+            if "seat_kind" in pos:
+                entry["seat_kind"] = pos["seat_kind"]
+            positions[cs] = entry
     return positions
 
 
@@ -408,6 +424,14 @@ def _check_map_kind(w: _Walk, node: dict, where: str) -> None:
     value = node["map_kind"]
     if not isinstance(value, str) or value not in MAP_KINDS:
         w.add("TMA_FIELD_SHAPE", f"{where}.map_kind", f"one of: {', '.join(MAP_KINDS)}")
+
+
+def _check_seat_kind(w: _Walk, node: dict, where: str) -> None:
+    if "seat_kind" not in node:
+        return
+    value = node["seat_kind"]
+    if not isinstance(value, str) or value not in SEAT_KINDS:
+        w.add("TMA_FIELD_SHAPE", f"{where}.seat_kind", f"one of: {', '.join(SEAT_KINDS)}")
 
 
 def _check_services(w: _Walk, unit: dict, where: str, *, required: bool = True) -> list[str]:
@@ -464,11 +488,13 @@ def _check_layout(
     acc_configurations: dict[str, dict] | None = None,
     *,
     allow_acc_links: bool = False,
+    defs_walk: _Walk | None = None,
 ) -> None:
     if "configurations" not in layout or not isinstance(layout["configurations"], dict):
         w.add("TMA_FIELD_MISSING", "", "configurations")
         return
     cfgs = layout["configurations"]
+    missing_seat_kind: set[str] = set()
     for uid_var, ucfgs in cfgs.items():
         uid = str(uid_var)
         uwhere = f"configurations.{uid}"
@@ -504,6 +530,13 @@ def _check_layout(
                 cs = str(cs_var)
                 if cs not in positions:
                     w.add("TMA_POSITION_UNKNOWN", f"{cwhere}.positions.{cs}", cs)
+                elif defs_walk is not None and cs not in missing_seat_kind:
+                    pos_info = positions[cs]
+                    owner_uid = str(pos_info.get("unit") or uid)
+                    owner_services = units.get(owner_uid, {}).get("services", [])
+                    if "approach_radar" in owner_services and "seat_kind" not in pos_info:
+                        missing_seat_kind.add(cs)
+                        defs_walk.add("TMA_FIELD_MISSING", str(pos_info.get("where") or f"{cwhere}.positions.{cs}"), "seat_kind")
                 if not isinstance(sids, list) or not sids:
                     w.add("TMA_FIELD_SHAPE", f"{cwhere}.positions.{cs}", "a non-empty list of sector ids")
                     continue
@@ -1046,6 +1079,7 @@ def check_bundle(bundle_dir: Path) -> list[str]:
         coordination_payload,
         sector_catalog,
         acc_configurations,
+        require_seat_kind=True,
     )
     problems.extend(_unknown_runway_presets(layout_payload, bundle_dir))
     return [problem.message(bundle_key) for problem in problems]

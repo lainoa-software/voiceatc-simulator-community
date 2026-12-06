@@ -11,12 +11,14 @@
     {
       "call_sign": "UUEE_MSK_APP",
       "unit": "UUEE_APP",
-      "frequency": "134.000"
+      "frequency": "134.000",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "UUEE_APP",
       "unit": "UUEE_APP",
-      "frequency": "122.700"
+      "frequency": "122.700",
+      "seat_kind": "approach"
     }
   ]
 }

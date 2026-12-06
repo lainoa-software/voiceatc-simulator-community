@@ -25,37 +25,43 @@
       "call_sign": "KBOS_APP",
       "unit": "KBOS_APP",
       "frequency": "118.250",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KBOS_N_APP",
       "unit": "KBOS_APP",
       "frequency": "118.250",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KBOS_S_APP",
       "unit": "KBOS_APP",
       "frequency": "120.600",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KBOS_F_APP",
       "unit": "KBOS_APP",
       "frequency": "126.500",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KBOS_DEP",
       "unit": "KBOS_APP",
       "frequency": "133.000",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KMHT_APP",
       "unit": "KMHT_APP",
       "frequency": "124.900",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

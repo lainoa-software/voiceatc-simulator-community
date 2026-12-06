@@ -11,7 +11,8 @@
     {
       "call_sign": "CYVR_APP",
       "unit": "CYVR_APP",
-      "frequency": "133.100"
+      "frequency": "133.100",
+      "seat_kind": "approach"
     }
   ]
 }

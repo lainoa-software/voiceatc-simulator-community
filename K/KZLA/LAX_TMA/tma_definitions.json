@@ -45,49 +45,57 @@
       "call_sign": "KLAX_APP",
       "unit": "KLAX_APP",
       "frequency": "124.900",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KLAX_F_APP",
       "unit": "KLAX_APP",
       "frequency": "124.050",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KLAX_Z_APP",
       "unit": "KLAX_APP",
       "frequency": "124.500",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KLAX_D_APP",
       "unit": "KLAX_APP",
       "frequency": "124.900",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KLAX_S_DEP",
       "unit": "KLAX_APP",
       "frequency": "124.300",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KBUR_APP",
       "unit": "KBUR_APP",
       "frequency": "124.600",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KONT_APP",
       "unit": "KONT_APP",
       "frequency": "125.500",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSNA_APP",
       "unit": "KSNA_APP",
       "frequency": "127.200",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

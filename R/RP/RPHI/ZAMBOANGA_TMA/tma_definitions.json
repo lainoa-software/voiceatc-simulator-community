@@ -11,7 +11,8 @@
     {
       "call_sign": "RPMZ_APP",
       "unit": "RPMZ_APP",
-      "frequency": "122.700"
+      "frequency": "122.700",
+      "seat_kind": "approach"
     }
   ]
 }

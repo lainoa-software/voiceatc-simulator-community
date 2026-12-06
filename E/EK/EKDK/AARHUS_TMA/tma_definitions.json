@@ -11,7 +11,8 @@
     {
       "call_sign": "EKAH_APP",
       "unit": "EKAH_APP",
-      "frequency": "119.280"
+      "frequency": "119.280",
+      "seat_kind": "approach"
     }
   ]
 }

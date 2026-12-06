@@ -11,7 +11,8 @@
     {
       "call_sign": "RKPD_APP",
       "unit": "RKPD_APP",
-      "frequency": "121.200"
+      "frequency": "121.200",
+      "seat_kind": "approach"
     }
   ]
 }

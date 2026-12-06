@@ -32,43 +32,50 @@
       "call_sign": "KDCA_APP",
       "unit": "KDCA_APP",
       "frequency": "119.850",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDCA_J_APP",
       "unit": "KDCA_APP",
       "frequency": "119.850",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDCA_D_APP",
       "unit": "KDCA_APP",
       "frequency": "128.350",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDCA_V_APP",
       "unit": "KDCA_APP",
       "frequency": "124.700",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDCA_DEP",
       "unit": "KDCA_APP",
       "frequency": "121.050",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KIAD_APP",
       "unit": "KIAD_APP",
       "frequency": "126.750",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KBWI_APP",
       "unit": "KBWI_APP",
       "frequency": "119.700",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

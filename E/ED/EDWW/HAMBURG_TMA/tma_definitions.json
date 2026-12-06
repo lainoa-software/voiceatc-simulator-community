@@ -11,7 +11,8 @@
     {
       "call_sign": "EDDH_APP",
       "unit": "EDDH_APP",
-      "frequency": "120.540"
+      "frequency": "120.540",
+      "seat_kind": "approach"
     }
   ]
 }

@@ -37,43 +37,50 @@
       "call_sign": "LEBLCORE",
       "unit": "LEBLAPP",
       "frequency": "131.125",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEBL_F_APP",
       "unit": "LEBLAPP",
       "frequency": "119.105",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEBL_1_APP",
       "unit": "LEBLAPP",
       "frequency": "131.125",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEBL_2_APP",
       "unit": "LEBLAPP",
       "frequency": "121.155",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEBL_3_APP",
       "unit": "LEBLAPP",
       "frequency": "126.505",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEBL_4_APP",
       "unit": "LEBLAPP",
       "frequency": "127.700",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEBL_D_APP",
       "unit": "LEBLAPP",
       "frequency": "135.280",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEBLTWR",

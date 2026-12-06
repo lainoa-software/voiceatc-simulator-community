@@ -11,7 +11,8 @@
     {
       "call_sign": "RCQC_APP",
       "unit": "RCQC_APP",
-      "frequency": "128.100"
+      "frequency": "128.100",
+      "seat_kind": "approach"
     }
   ]
 }

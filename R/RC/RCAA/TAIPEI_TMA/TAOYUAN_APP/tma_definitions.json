@@ -11,7 +11,8 @@
     {
       "call_sign": "RCTP_APP",
       "unit": "RCTP_APP",
-      "frequency": "125.100"
+      "frequency": "125.100",
+      "seat_kind": "approach"
     }
   ]
 }

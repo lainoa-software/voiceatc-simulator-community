@@ -11,7 +11,8 @@
     {
       "call_sign": "RPVA_APP",
       "unit": "RPVA_APP",
-      "frequency": "120.800"
+      "frequency": "120.800",
+      "seat_kind": "approach"
     }
   ]
 }

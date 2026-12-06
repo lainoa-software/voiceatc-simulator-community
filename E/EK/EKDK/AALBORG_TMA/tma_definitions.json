@@ -11,7 +11,8 @@
     {
       "call_sign": "EKYT_APP",
       "unit": "EKYT_APP",
-      "frequency": "123.980"
+      "frequency": "123.980",
+      "seat_kind": "approach"
     }
   ]
 }

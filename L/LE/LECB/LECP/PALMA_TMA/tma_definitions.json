@@ -38,14 +38,16 @@
       "call_sign": "LECPAPR",
       "unit": "LEPAAPP",
       "frequency": "119.155",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LECPIXX",
       "unit": "LEPAAPP",
       "frequency": "118.125",
       "roles": ["feeder", "final", "departure"],
-      "airports": ["LEIB"]
+      "airports": ["LEIB"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LECPIAE",
@@ -126,7 +128,8 @@
     {
       "call_sign": "LECPALP",
       "unit": "LEPAAPP",
-      "frequency": "119.155"
+      "frequency": "119.155",
+      "seat_kind": "center"
     },
     {
       "call_sign": "LEMHTWR",
@@ -167,7 +170,8 @@
       "unit": "LEPAAPP",
       "frequency": "121.300",
       "roles": ["center"],
-      "map_kind": "center"
+      "map_kind": "center",
+      "seat_kind": "center"
     },
     {
       "call_sign": "LECPTXX",
@@ -182,7 +186,8 @@
       "frequency": "129.255",
       "roles": ["feeder", "final", "departure"],
       "airports": ["LEIB", "LEMH"],
-      "map_kind": "center"
+      "map_kind": "center",
+      "seat_kind": "center"
     },
     {
       "call_sign": "LECPF12",
@@ -196,7 +201,8 @@
       "frequency": "121.300",
       "roles": ["feeder", "final", "departure"],
       "airports": ["LEIB"],
-      "map_kind": "center"
+      "map_kind": "center",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LECPGIRE",
@@ -218,7 +224,8 @@
       "frequency": "129.255",
       "roles": ["feeder", "final", "departure"],
       "airports": ["LEMH"],
-      "map_kind": "center"
+      "map_kind": "center",
+      "seat_kind": "center"
     },
     {
       "call_sign": "LECPIRE",

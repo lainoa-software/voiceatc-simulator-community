@@ -11,7 +11,8 @@
     {
       "call_sign": "RPVR_APP",
       "unit": "RPVR_APP",
-      "frequency": "120.400"
+      "frequency": "120.400",
+      "seat_kind": "approach"
     }
   ]
 }

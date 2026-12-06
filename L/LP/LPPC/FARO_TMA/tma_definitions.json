@@ -11,7 +11,8 @@
     {
       "call_sign": "LPFR_APP",
       "unit": "LPFR_APP",
-      "frequency": "119.405"
+      "frequency": "119.405",
+      "seat_kind": "approach"
     }
   ]
 }

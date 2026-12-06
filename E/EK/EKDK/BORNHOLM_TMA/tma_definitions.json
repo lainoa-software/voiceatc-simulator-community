@@ -11,7 +11,8 @@
     {
       "call_sign": "EKRN_APP",
       "unit": "EKRN_APP",
-      "frequency": "118.330"
+      "frequency": "118.330",
+      "seat_kind": "approach"
     }
   ]
 }

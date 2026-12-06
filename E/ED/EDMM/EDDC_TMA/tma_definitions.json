@@ -11,7 +11,8 @@
     {
       "call_sign": "EDAB_APP",
       "unit": "EDAB_APP",
-      "frequency": "125.875"
+      "frequency": "125.875",
+      "seat_kind": "approach"
     }
   ]
 }

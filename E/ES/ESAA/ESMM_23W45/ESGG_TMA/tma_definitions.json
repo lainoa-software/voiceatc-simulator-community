@@ -11,7 +11,8 @@
     {
       "call_sign": "ESGG_APP",
       "unit": "ESGG_APP",
-      "frequency": "124.680"
+      "frequency": "124.680",
+      "seat_kind": "approach"
     }
   ]
 }

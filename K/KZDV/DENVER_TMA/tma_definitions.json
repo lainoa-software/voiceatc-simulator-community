@@ -29,79 +29,92 @@
       "call_sign": "KDEN_APP",
       "unit": "KDEN_APP",
       "frequency": "126.550",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_AR1_APP",
       "unit": "KDEN_APP",
       "frequency": "120.350",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_AR2_APP",
       "unit": "KDEN_APP",
       "frequency": "119.300",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_AR3_APP",
       "unit": "KDEN_APP",
       "frequency": "124.950",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_AR4_APP",
       "unit": "KDEN_APP",
       "frequency": "126.550",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_FR1_APP",
       "unit": "KDEN_APP",
       "frequency": "123.850",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_FR2_APP",
       "unit": "KDEN_APP",
       "frequency": "120.800",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_DR1_APP",
       "unit": "KDEN_APP",
       "frequency": "126.100",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_DR2_APP",
       "unit": "KDEN_APP",
       "frequency": "127.050",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_DR3_APP",
       "unit": "KDEN_APP",
       "frequency": "128.250",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KDEN_DR4_APP",
       "unit": "KDEN_APP",
       "frequency": "128.450",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KCOS_APP",
       "unit": "KCOS_APP",
       "frequency": "124.000",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KCYS_APP",
       "unit": "KCYS_APP",
       "frequency": "124.550",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

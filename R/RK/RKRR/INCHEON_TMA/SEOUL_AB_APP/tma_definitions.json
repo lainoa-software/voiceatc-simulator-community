@@ -11,7 +11,8 @@
     {
       "call_sign": "RKSM_APP",
       "unit": "RKSM_APP",
-      "frequency": "123.800"
+      "frequency": "123.800",
+      "seat_kind": "approach"
     }
   ]
 }

@@ -11,7 +11,8 @@
     {
       "call_sign": "LOXZ_APP",
       "unit": "LOXZ_APP",
-      "frequency": "129.480"
+      "frequency": "129.480",
+      "seat_kind": "approach"
     }
   ]
 }

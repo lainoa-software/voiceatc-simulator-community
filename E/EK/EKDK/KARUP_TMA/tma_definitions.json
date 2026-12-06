@@ -11,7 +11,8 @@
     {
       "call_sign": "EKKA_APP",
       "unit": "EKKA_APP",
-      "frequency": "120.430"
+      "frequency": "120.430",
+      "seat_kind": "approach"
     }
   ]
 }

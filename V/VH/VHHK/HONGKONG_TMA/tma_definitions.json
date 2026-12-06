@@ -11,7 +11,8 @@
     {
       "call_sign": "VHHH_APP",
       "unit": "VHHH_APP",
-      "frequency": "119.100"
+      "frequency": "119.100",
+      "seat_kind": "approach"
     }
   ]
 }

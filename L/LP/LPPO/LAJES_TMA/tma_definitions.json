@@ -11,7 +11,8 @@
     {
       "call_sign": "LPGR_APP",
       "unit": "LPGR_APP",
-      "frequency": "135.000"
+      "frequency": "135.000",
+      "seat_kind": "approach"
     }
   ]
 }

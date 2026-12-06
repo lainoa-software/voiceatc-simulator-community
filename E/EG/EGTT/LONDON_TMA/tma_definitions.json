@@ -44,25 +44,29 @@
       "call_sign": "EGLL_INT_APP",
       "unit": "EGLL_APP",
       "frequency": "119.730",
-      "roles": ["feeder", "final"]
+      "roles": ["feeder", "final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EGLL_N_APP",
       "unit": "EGLL_APP",
       "frequency": "119.730",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EGLL_S_APP",
       "unit": "EGLL_APP",
       "frequency": "134.980",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EGLL_F_APP",
       "unit": "EGLL_APP",
       "frequency": "120.400",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EGLL_TWR",
@@ -74,25 +78,29 @@
       "call_sign": "EGKK_APP",
       "unit": "EGKK_APP",
       "frequency": "126.825",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EGSS_APP",
       "unit": "EGSS_APP",
       "frequency": "120.625",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EGGW_APP",
       "unit": "EGGW_APP",
       "frequency": "129.550",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EGLC_APP",
       "unit": "EGLC_APP",
       "frequency": "128.025",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ],
   "zones": [

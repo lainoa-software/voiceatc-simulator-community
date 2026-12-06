@@ -43,31 +43,36 @@
       "call_sign": "EDDF_APP",
       "unit": "EDDF_APP",
       "frequency": "120.805",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDF_N_APP",
       "unit": "EDDF_APP",
       "frequency": "120.805",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDF_S_APP",
       "unit": "EDDF_APP",
       "frequency": "125.355",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDS_APP",
       "unit": "EDDS_APP",
       "frequency": "125.050",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDL_APP",
       "unit": "EDDL_APP",
       "frequency": "121.355",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

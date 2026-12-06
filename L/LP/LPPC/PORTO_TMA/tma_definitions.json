@@ -11,17 +11,20 @@
     {
       "call_sign": "LPPR_PR_APP",
       "unit": "LPPR_APP",
-      "frequency": "120.910"
+      "frequency": "120.910",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LPPR_PRTMA_APP",
       "unit": "LPPR_APP",
-      "frequency": "120.430"
+      "frequency": "120.430",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LPPR_APP",
       "unit": "LPPR_APP",
-      "frequency": "120.910"
+      "frequency": "120.910",
+      "seat_kind": "approach"
     }
   ]
 }

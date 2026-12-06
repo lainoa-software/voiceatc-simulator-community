@@ -144,7 +144,11 @@ class TmaCheckerTests(unittest.TestCase):
             shutil.copyfile(CASES_DIR / acc_layout_fixture, fir_dir / "acc_layout.json")
         target = fir_dir / bundle_name
         shutil.copytree(source_bundle, target)
-        shutil.copyfile(CASES_DIR / tma_defs_fixture, target / "tma_definitions.json")
+        defs_payload = json.loads((CASES_DIR / tma_defs_fixture).read_text(encoding="utf-8"))
+        for pos in defs_payload.get("positions", []):
+            if isinstance(pos, dict) and "seat_kind" not in pos:
+                pos["seat_kind"] = "approach"
+        (target / "tma_definitions.json").write_text(json.dumps(defs_payload, indent=2) + "\n", encoding="utf-8")
         shutil.copyfile(CASES_DIR / tma_layout_fixture, target / "tma_layout.json")
         coord_path = target / "tma_coordination.json"
         if coord_fixture is not None:
@@ -627,6 +631,71 @@ class TmaCheckerTests(unittest.TestCase):
                                  [(p.code, p.where) for p in problems])
                 self.assertIn("one of: tower, approach, center", problems[0].value)
 
+    def test_position_seat_kind_and_name_are_validated_and_required_for_approach_radar(self) -> None:
+        base_defs = {
+            "schema": 3,
+            "units": [
+                {"id": "LEPAAPP", "call_sign": "Palma Control", "services": ["approach_radar"]},
+                {"id": "LEPATWR", "call_sign": "Palma Tower", "services": ["tower"], "airport": "LEPA"},
+            ],
+            "positions": [
+                {"call_sign": "LECPMXX", "unit": "LEPAAPP", "frequency": "120.700"},
+                {"call_sign": "LEPATWR_P", "unit": "LEPATWR", "frequency": "118.300"},
+                {"call_sign": "LECP_UNUSED", "unit": "LEPAAPP", "frequency": "121.000"},
+            ],
+        }
+        layout = {
+            "schema": 3,
+            "configurations": {
+                "LEPAAPP": {"1": {"positions": {"LECPMXX": ["SECMXX"]}, "airports": ["LEPA"]}},
+                "LEPATWR": {"1": {"positions": {"LEPATWR_P": ["SECTWR"]}, "airports": ["LEPA"]}},
+            },
+        }
+        for kind in ("approach", "center"):
+            defs = {
+                **base_defs,
+                "positions": [
+                    {**base_defs["positions"][0], "seat_kind": kind, "name": "Palma Approach"},
+                    *base_defs["positions"][1:],
+                ],
+            }
+            with self.subTest(seat_kind=kind):
+                self.assertEqual(
+                    [],
+                    MODULE.check(defs, layout, "PALMA_TMA", {"SECMXX", "SECTWR"}, require_seat_kind=True),
+                )
+        for bad in ("tower", 123, ""):
+            defs = {
+                **base_defs,
+                "positions": [{**base_defs["positions"][0], "seat_kind": bad}, *base_defs["positions"][1:]],
+            }
+            with self.subTest(bad_seat_kind=bad):
+                problems = MODULE.check(defs, layout, "PALMA_TMA", {"SECMXX", "SECTWR"})
+                self.assertEqual(
+                    [("TMA_FIELD_SHAPE", 'positions[0] "LECPMXX".seat_kind')],
+                    [(p.code, p.where) for p in problems],
+                )
+        for bad_name in ("", "   ", 123):
+            defs = {
+                **base_defs,
+                "positions": [
+                    {**base_defs["positions"][0], "seat_kind": "approach", "name": bad_name},
+                    *base_defs["positions"][1:],
+                ],
+            }
+            with self.subTest(bad_name=bad_name):
+                problems = MODULE.check(defs, layout, "PALMA_TMA", {"SECMXX", "SECTWR"})
+                self.assertEqual(
+                    [("TMA_FIELD_SHAPE", 'positions[0] "LECPMXX".name')],
+                    [(p.code, p.where) for p in problems],
+                )
+        missing = MODULE.check(base_defs, layout, "PALMA_TMA", {"SECMXX", "SECTWR"}, require_seat_kind=True)
+        self.assertEqual(
+            [("TMA_FIELD_MISSING", 'positions[0] "LECPMXX"')],
+            [(p.code, p.where) for p in missing],
+        )
+        self.assertEqual("seat_kind", missing[0].value)
+
     def test_parent_acc_sectors_and_part_of_pass_check_bundle(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
@@ -690,8 +759,8 @@ class TmaCheckerTests(unittest.TestCase):
                             }
                         ],
                         "positions": [
-                            {"call_sign": "LECP_APR_APP", "unit": "LEPA_APP", "frequency": "119.155"},
-                            {"call_sign": "LECP_GTX_APP", "unit": "LEPA_APP", "frequency": "129.255"},
+                            {"call_sign": "LECP_APR_APP", "unit": "LEPA_APP", "frequency": "119.155", "seat_kind": "approach"},
+                            {"call_sign": "LECP_GTX_APP", "unit": "LEPA_APP", "frequency": "129.255", "seat_kind": "center"},
                         ],
                     },
                     indent=2,

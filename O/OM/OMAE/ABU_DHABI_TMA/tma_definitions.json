@@ -11,17 +11,20 @@
     {
       "call_sign": "OMAA_APP",
       "unit": "OMAA_APP",
-      "frequency": "124.400"
+      "frequency": "124.400",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "OMAA_CW_APP",
       "unit": "OMAA_APP",
-      "frequency": "124.625"
+      "frequency": "124.625",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "OMAA_NE_APP",
       "unit": "OMAA_APP",
-      "frequency": "135.350"
+      "frequency": "135.350",
+      "seat_kind": "approach"
     }
   ]
 }

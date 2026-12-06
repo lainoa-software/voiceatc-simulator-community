@@ -11,7 +11,8 @@
     {
       "call_sign": "RKSI_APP",
       "unit": "RKSI_APP",
-      "frequency": "119.750"
+      "frequency": "119.750",
+      "seat_kind": "approach"
     }
   ]
 }

@@ -30,31 +30,36 @@
       "call_sign": "LSZH_APP",
       "unit": "LSZH_APP",
       "frequency": "135.230",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LSZH_E_APP",
       "unit": "LSZH_APP",
       "frequency": "135.230",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LSZH_W_APP",
       "unit": "LSZH_APP",
       "frequency": "130.560",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LSZH_DEP",
       "unit": "LSZH_APP",
       "frequency": "125.955",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LSZH_F_APP",
       "unit": "LSZH_APP",
       "frequency": "125.330",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LSZH_TWR",
@@ -66,13 +71,15 @@
       "call_sign": "LSZB_APP",
       "unit": "LSZB_APP",
       "frequency": "127.325",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LSFA_APP",
       "unit": "LSFA_APP",
       "frequency": "119.925",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ],
   "zones": [

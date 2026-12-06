@@ -11,17 +11,20 @@
     {
       "call_sign": "OERK_APP",
       "unit": "OERK_APP",
-      "frequency": "120.000"
+      "frequency": "120.000",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "OERK_E_APP",
       "unit": "OERK_APP",
-      "frequency": "120.000"
+      "frequency": "120.000",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "OERK_W_APP",
       "unit": "OERK_APP",
-      "frequency": "128.500"
+      "frequency": "128.500",
+      "seat_kind": "approach"
     }
   ]
 }

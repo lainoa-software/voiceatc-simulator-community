@@ -12,7 +12,8 @@
     {
       "call_sign": "LTBA_APP",
       "unit": "LTBA_APP",
-      "frequency": "127.100"
+      "frequency": "127.100",
+      "seat_kind": "approach"
     }
   ]
 }

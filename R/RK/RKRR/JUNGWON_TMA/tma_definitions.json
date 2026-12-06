@@ -11,7 +11,8 @@
     {
       "call_sign": "RKTU_APP",
       "unit": "RKTU_APP",
-      "frequency": "134.000"
+      "frequency": "134.000",
+      "seat_kind": "approach"
     }
   ]
 }
