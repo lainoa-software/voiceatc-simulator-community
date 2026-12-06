@@ -1,10 +1,12 @@
 import importlib.util
+import io
 import json
 import sys
 import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest import mock
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -341,6 +343,85 @@ class CapabilityFallbacksValidationTests(unittest.TestCase):
             for payload in bad_payloads:
                 with self.subTest(payload=payload), self.assertRaises(ValueError):
                     GATES.validate_capability_fallbacks(payload, root=root)
+
+
+TMA = "L/LE/LECB/LECP/PALMA_TMA"
+POSITION = {"call_sign": "LECPAPR", "unit": "LEPA_APP", "frequency": "119.400"}
+
+
+def _write_json(path: Path, payload: object) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload), encoding="utf-8")
+
+
+def _bundle_with_seat_kind(root: Path, fallback: dict | None, requires: list[str]) -> None:
+    _write_json(root / TMA / "tma_definitions.json", {"positions": [{**POSITION, "seat_kind": "approach"}]})
+    if fallback is not None:
+        _write_json(root / "release" / "capability_fallbacks" / TMA / "tma_definitions.json", fallback)
+        _write_json(
+            root / "release" / "capability_fallbacks" / "index.json",
+            {TMA: {"requires": requires, "files": ["tma_definitions.json"]}},
+        )
+
+
+class GatedKeyTests(unittest.TestCase):
+    def _problems(self, root: Path) -> list[str]:
+        return GATES.check_gated_keys(root, GATES.load_capability_fallbacks(root))
+
+    def test_new_position_field_without_fallback_fails_validation(self) -> None:
+        # Community PR 419's shape: seat_kind added to a TMA with no copy for older builds.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _bundle_with_seat_kind(root, None, [])
+            with mock.patch.object(GATES, "ROOT", root), mock.patch("sys.argv", ["release_gates.py"]), mock.patch(
+                "sys.stderr", io.StringIO()
+            ) as err:
+                self.assertEqual(1, GATES.main())
+            self.assertIn(f"{TMA}/tma_definitions.json uses position.seat_kind", err.getvalue())
+            self.assertIn("requiring community.seat_kind", err.getvalue())
+
+    def test_field_behind_its_capability_with_an_unmarked_copy_passes(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _bundle_with_seat_kind(root, {"positions": [POSITION]}, ["community.seat_kind"])
+            self.assertEqual([], self._problems(root))
+
+    def test_copy_that_still_carries_the_field_or_a_gate_without_its_capability_fails(self) -> None:
+        cases = {
+            "still carries position.seat_kind": (
+                {"positions": [{**POSITION, "seat_kind": "approach"}]},
+                ["community.seat_kind"],
+            ),
+            "must also require community.seat_kind": ({"positions": [POSITION]}, ["community.seat_handoffs"]),
+        }
+        for expected, (fallback, requires) in cases.items():
+            with self.subTest(expected), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                _bundle_with_seat_kind(root, fallback, requires)
+                problems = self._problems(root)
+                self.assertEqual(1, len(problems), problems)
+                self.assertIn(expected, problems[0])
+
+    def test_layout_and_sub_centre_keys_are_gated(self) -> None:
+        layout = {"configurations": {"LEPA_APP": {"1": {"positions": {}, "preferred": True}}}}
+        definitions = {
+            "units": [
+                {"id": "LECP_CTR", "part_of": "LECB_CTR", "call_sign": "Palma Control"},
+                {"id": "LEPA_TWR", "part_of": "LEPA_APP", "services": ["tower"], "call_sign": "Palma Tower"},
+            ]
+        }
+        self.assertEqual(
+            {"configuration_entry.preferred": "community.preferred_configurations"}, GATES.gated_keys_used(layout)
+        )
+        self.assertEqual(
+            {"sub_centre.call_sign": "community.subcentre_call_sign"}, GATES.gated_keys_used(definitions)
+        )
+
+    def test_a_key_the_checker_learns_needs_a_capability_row(self) -> None:
+        self.assertEqual([], GATES.ungated_checker_keys())
+        keys = {**GATES.tma_checker.KEYS, "position": GATES.tma_checker.KEYS["position"] | {"desk"}}
+        with mock.patch.object(GATES.tma_checker, "KEYS", keys):
+            self.assertEqual(["position.desk"], GATES.ungated_checker_keys())
 
 
 if __name__ == "__main__":

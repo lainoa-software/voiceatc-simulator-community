@@ -21,6 +21,18 @@ meaning arrives as new optional keys gated with ``requires``.
 """
 from __future__ import annotations
 
+try:
+    from . import tma_checker
+    from .content_files import content_files
+except ImportError:  # run as a script, or loaded by file path (tests)
+    import sys
+    from pathlib import Path
+
+    if str(Path(__file__).resolve().parent) not in sys.path:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import tma_checker
+    from content_files import content_files
+
 import argparse
 import fnmatch
 import json
@@ -196,6 +208,113 @@ def load_capability_fallbacks(root: Path = ROOT) -> dict[str, dict[str, object]]
     return validate_capability_fallbacks(_read_json(path), root=root, label=str(path))
 
 
+# Keys every build that reads the airspace files (community.airspace_files) accepts. Frozen: a
+# key a build learns later never goes here; it gets a GATED_KEYS row instead.
+BASELINE_KEYS: dict[str, frozenset[str]] = {
+    "definitions_root": frozenset({"units", "positions", "zones"}),
+    "layout_root": frozenset({"configurations", "runway_combinations"}),
+    "coordination_root": frozenset({"agreements"}),
+    "unit": frozenset({"id", "call_sign", "part_of", "title", "services", "airport", "unassigned_frequencies"}),
+    "position": frozenset({"call_sign", "unit", "frequency", "roles"}),
+    "zone": frozenset({"sector", "kind", "airport"}),
+    "configuration_entry": frozenset({"positions", "airports", "valid_for_runways"}),
+    "runway_combination": frozenset({"id", "title", "airports"}),
+    "agreement": frozenset({"name", "from", "to", "arrives", "departs", "fix", "level", "runways"}),
+}
+# Keys older builds refuse, each with the capability a build that reads it declares. A file that
+# uses one ships behind that capability, with an unmarked copy in release/capability_fallbacks/.
+# "sub_centre" is a unit with part_of that works as a centre: older builds refuse its call_sign.
+GATED_KEYS: dict[str, dict[str, str]] = {
+    "position": {
+        "airports": "community.seat_airports",
+        "map_kind": "community.position_map_kind",
+        "seat_kind": "community.seat_kind",
+        "name": "community.seat_kind",
+    },
+    "configuration_entry": {
+        "acc_configurations": "community.acc_configuration_links",
+        "preferred": "community.preferred_configurations",
+    },
+    "sub_centre": {"call_sign": "community.subcentre_call_sign"},
+}
+GATED_FILES = ("tma_definitions.json", "acc_definitions.json", "tma_layout.json", "acc_layout.json")
+
+
+def ungated_checker_keys() -> list[str]:
+    """Keys tma_checker accepts that older builds may refuse but no capability covers."""
+    return sorted(
+        f"{kind}.{key}"
+        for kind, keys in tma_checker.KEYS.items()
+        for key in keys
+        if key not in BASELINE_KEYS.get(kind, frozenset()) and key not in GATED_KEYS.get(kind, {})
+    )
+
+
+def _is_sub_centre(unit: dict) -> bool:
+    services = unit.get("services")
+    return bool(str(unit.get("part_of", "")).strip()) and (
+        not isinstance(services, list) or not services or "center" in services
+    )
+
+
+def gated_keys_used(doc: object) -> dict[str, str]:
+    """``kind.key`` -> capability for every gated key a definitions or layout document uses."""
+    used: dict[str, str] = {}
+    if not isinstance(doc, dict):
+        return used
+
+    def visit(kind: str, node: object) -> None:
+        if isinstance(node, dict):
+            for key in node.keys() & GATED_KEYS[kind].keys():
+                used[f"{kind}.{key}"] = GATED_KEYS[kind][key]
+
+    for position in doc.get("positions") or []:
+        visit("position", position)
+    for unit in doc.get("units") or []:
+        if isinstance(unit, dict) and _is_sub_centre(unit):
+            visit("sub_centre", unit)
+    configurations = doc.get("configurations")
+    for by_id in (configurations.values() if isinstance(configurations, dict) else []):
+        for entry in (by_id.values() if isinstance(by_id, dict) else []):
+            visit("configuration_entry", entry)
+    return used
+
+
+def check_gated_keys(root: Path, fallbacks: dict[str, dict[str, object]]) -> list[str]:
+    """A gated key reaches only builds that declare its capability; older builds get a copy without it."""
+    problems = [
+        f"tools/tma_checker.py accepts {key}, which older builds refuse: add it to GATED_KEYS in "
+        "tools/release_gates.py with its capability"
+        for key in ungated_checker_keys()
+    ]
+    for name in GATED_FILES:
+        for path in content_files(root, name):
+            bundle = path.parent.relative_to(root).as_posix()
+            used = gated_keys_used(_read_json(path))
+            entry = fallbacks.get(bundle, {})
+            listed = name in entry.get("files", [])
+            missing = sorted(set(used.values()) - set(entry.get("requires", [])))
+            if used and not listed:
+                problems.append(
+                    f"{bundle}/{name} uses {', '.join(sorted(used))}, which older builds refuse: add a copy "
+                    f"without them at {CAPABILITY_FALLBACKS_DIR.as_posix()}/{bundle}/{name} and list it in "
+                    f"{CAPABILITY_FALLBACKS_INDEX_PATH.as_posix()} requiring {', '.join(missing)}"
+                )
+            elif missing:
+                problems.append(
+                    f"{CAPABILITY_FALLBACKS_INDEX_PATH.as_posix()}: {bundle} must also require "
+                    f"{', '.join(missing)}, which {name} uses"
+                )
+            if listed:
+                left = gated_keys_used(_read_json(root / CAPABILITY_FALLBACKS_DIR / bundle / name))
+                if left:
+                    problems.append(
+                        f"{CAPABILITY_FALLBACKS_DIR.as_posix()}/{bundle}/{name} still carries "
+                        f"{', '.join(sorted(left))}; older builds refuse it"
+                    )
+    return problems
+
+
 def is_default_visible(rule: dict[str, object]) -> bool:
     """True when a build that knows no capabilities, on any channel, keeps this entry.
 
@@ -359,6 +478,11 @@ def main() -> int:
         fallbacks = load_capability_fallbacks(ROOT)
     except Exception as exc:
         print(str(exc), file=sys.stderr)
+        return 1
+    problems = check_gated_keys(ROOT, fallbacks)
+    for problem in problems:
+        print(problem, file=sys.stderr)
+    if problems:
         return 1
     print(f"Validated {len(gates)} gates and {len(fallbacks)} capability fallback bundle(s).")
     return 0

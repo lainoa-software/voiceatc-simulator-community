@@ -100,8 +100,7 @@
       "call_sign": "KATL_SAT_P",
       "unit": "KATL_APP",
       "frequency": "126.975",
-      "roles": ["feeder", "final", "departure"],
-      "airports": ["KPDK"]
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "KBHM_APP",
