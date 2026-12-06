@@ -70,6 +70,9 @@ only. The release never reads that column.
 | `community.position_map_kind` | Reads `positions[].map_kind` (`tower`, `approach`, or `center`), which beats its unit's `map_kind` on the sector map; older builds keep the fallback copy without it. | closed beta (0.6.4 line, not shipped yet) |
 | `community.subcentre_call_sign` | Reads `call_sign` on a sub-centre unit (a unit with `part_of` and the `center` service), spoken when a flight is handed to that sub-centre; older builds refuse it, so a bundle using one keeps a fallback copy in `release/capability_fallbacks/`. | closed beta (0.6.4 line, not shipped yet) |
 | `community.seat_kind` | Reads `positions[].seat_kind` (`approach` or `center`) and `positions[].name`; older builds refuse an unknown position key, so every bundle carrying one keeps a fallback copy in `release/capability_fallbacks/`. | closed beta (0.6.4 line, not shipped yet) |
+| `community.seat_airports` | Reads `positions[].airports`, the airports a seat works; older builds keep the fallback copy without it. | closed beta (0.6.4 line, not shipped yet) |
+| `community.acc_configuration_links` | Reads `acc_configurations` on a configuration entry, the centre configurations that open with it; older builds keep the fallback copy without it. | closed beta (0.6.4 line, not shipped yet) |
+| `community.preferred_configurations` | Reads the boolean `preferred` on a configuration entry; older builds keep the fallback copy without it. | closed beta (0.6.4 line, not shipped yet) |
 | `routes.starless_arrivals` | Flies an arrival filed to an approach transition's first fix (no STAR) and reads `.voiceatc/full/routes_manifest.json`. | closed beta (0.6.2 line) |
 | `routes.route_rules` | Reads the contributor route rules overlay `ROUTES/full/route_rules.tsv` (rows rebuilt from `ROUTES/rules/`). Its gate is `closed-beta` only and comes after the starless gate, so the starless-only variant stays open to every channel. | closed beta (0.6.3 line) |
 
@@ -197,6 +200,11 @@ gate new content with `requires`.
 - **New file kind or field:** pick a capability name, add a registry row, and gate the kind
   with `"requires": ["<name>"]`. Builds that have the capability read it from the full feed; the default
   feed never carries it.
+- **New key in an airspace file** (`tma_`/`acc_definitions.json`, `tma_`/`acc_layout.json`): add a registry
+  row and a `GATED_KEYS` row in `tools/release_gates.py`. Each bundle that uses the key keeps a copy without
+  it in `release/capability_fallbacks/<bundle>/<file>`, listed in its `index.json` with the capability in
+  `requires`. `release_gates.py --validate-only` fails a checker key with no row, a file that uses a gated key
+  without that listing, and a fallback copy that still carries one.
 - **Overlay (different routes for capable builds):** put the replacement rows in
   `ROUTES/full/<id>.tsv` (same header and `airac` as `routes.tsv`), add a registry row and
   `{"dataset": "routes", "path": "ROUTES/full/<id>.tsv", "requires": ["<name>"]}`, and run

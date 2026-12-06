@@ -164,7 +164,7 @@
     "files": ["tma_definitions.json"]
   },
   "K/KZTL/ATLANTA_TMA": {
-    "requires": ["community.seat_kind"],
+    "requires": ["community.seat_airports", "community.seat_kind"],
     "files": ["tma_definitions.json"]
   },
   "L/LE/LECB": {
