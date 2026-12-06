@@ -451,6 +451,7 @@
       "GCTS",
       "GCXO"
     ],
+    "K/KZAB/ALBUQUERQUE_TMA": ["KABQ"],
     "K/KZAB/PHOENIX_TMA": ["KPHX"],
     "K/KZAU/CHICAGO_MDW_TMA": ["KMDW"],
     "K/KZAU/CHICAGO_ORD_TMA": ["KORD"],
@@ -502,6 +503,7 @@
     "K/KZSE/SEATTLE_TMA": ["KBFI", "KSEA"],
     "K/KZTL/ATLANTA_TMA": ["KATL", "KPDK"],
     "K/KZTL/CHARLOTTE_TMA": ["KCLT"],
+    "K/KZTL/TRI_CITIES_TMA": ["KTRI"],
     "L/LC/LCCC/LARNACA_TMA": ["LCLK"],
     "L/LC/LCCC/PAPHOS_TMA": ["LCPH"],
     "L/LE/LECB/LECP/PALMA_TMA": ["LEIB", "LEMH", "LEPA"],
