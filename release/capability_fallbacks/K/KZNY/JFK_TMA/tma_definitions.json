@@ -1,0 +1,93 @@
+{
+  "schema": 3,
+  "units": [
+    {
+      "id": "KJFK_APP",
+      "call_sign": "New York Approach",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["118.400", "123.700", "126.800", "134.350"]
+    },
+    {
+      "id": "KJFK_TWR",
+      "call_sign": "Kennedy Tower",
+      "services": ["tower"],
+      "airport": "KJFK",
+      "unassigned_frequencies": ["119.100", "123.900"]
+    },
+    {
+      "id": "KFRG_TWR",
+      "call_sign": "Republic Tower",
+      "services": ["tower"],
+      "airport": "KFRG",
+      "unassigned_frequencies": ["118.800", "125.200"]
+    },
+    {
+      "id": "KLGA_APP",
+      "call_sign": "New York Approach",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["120.400", "126.400", "127.300", "134.900"]
+    },
+    {
+      "id": "KEWR_APP",
+      "call_sign": "Newark Approach",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["119.200", "125.500", "127.600", "132.800"]
+    },
+    {
+      "id": "KISP_APP",
+      "call_sign": "New York Approach",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["120.050", "125.975"]
+    }
+  ],
+  "positions": [
+    {
+      "call_sign": "KJFK_APP",
+      "unit": "KJFK_APP",
+      "frequency": "125.700",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KJFK_G_APP",
+      "unit": "KJFK_APP",
+      "frequency": "128.125",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KJFK_K_APP",
+      "unit": "KJFK_APP",
+      "frequency": "125.700",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KJFK_F_APP",
+      "unit": "KJFK_APP",
+      "frequency": "132.400",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "KJFK_DEP",
+      "unit": "KJFK_APP",
+      "frequency": "135.900",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "KLGA_APP",
+      "unit": "KLGA_APP",
+      "frequency": "120.800",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KEWR_APP",
+      "unit": "KEWR_APP",
+      "frequency": "128.550",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KISP_APP",
+      "unit": "KISP_APP",
+      "frequency": "134.550",
+      "roles": ["feeder", "final", "departure"]
+    }
+  ]
+}

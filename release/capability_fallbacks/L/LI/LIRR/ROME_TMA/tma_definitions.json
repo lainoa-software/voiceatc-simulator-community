@@ -1,0 +1,130 @@
+{
+  "schema": 3,
+  "units": [
+    {
+      "id": "LIRF_APP",
+      "call_sign": "Roma Arrivals",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "LIRF_TWR",
+      "call_sign": "Fiumicino Tower",
+      "services": ["tower"],
+      "airport": "LIRF",
+      "unassigned_frequencies": ["123.725", "127.625"]
+    },
+    {
+      "id": "LIRA_TWR",
+      "call_sign": "Ciampino Tower",
+      "services": ["tower"],
+      "airport": "LIRA",
+      "unassigned_frequencies": ["119.405"]
+    },
+    {
+      "id": "LIRL_APP",
+      "call_sign": "Latina Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "LIRH_APP",
+      "call_sign": "Frosinone Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "LIRZ_APP",
+      "call_sign": "Perugia Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "LIRS_APP",
+      "call_sign": "Grosseto Approach",
+      "services": ["approach_radar"]
+    }
+  ],
+  "positions": [
+    {
+      "call_sign": "LIRF_APP",
+      "unit": "LIRF_APP",
+      "frequency": "125.500",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LIRF_E_APP",
+      "unit": "LIRF_APP",
+      "frequency": "127.950",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "LIRF_W_APP",
+      "unit": "LIRF_APP",
+      "frequency": "125.500",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "LIRF_DEP",
+      "unit": "LIRF_APP",
+      "frequency": "130.900",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "LIRF_FE_APP",
+      "unit": "LIRF_APP",
+      "frequency": "131.250",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LIRF_FW_APP",
+      "unit": "LIRF_APP",
+      "frequency": "119.200",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "LIRF_TWR",
+      "unit": "LIRF_TWR",
+      "frequency": "118.700",
+      "roles": ["tower"]
+    },
+    {
+      "call_sign": "LIRA_TWR",
+      "unit": "LIRA_TWR",
+      "frequency": "120.500",
+      "roles": ["tower"]
+    },
+    {
+      "call_sign": "LIRL_APP",
+      "unit": "LIRL_APP",
+      "frequency": "126.550",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LIRH_APP",
+      "unit": "LIRH_APP",
+      "frequency": "122.600",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LIRZ_APP",
+      "unit": "LIRZ_APP",
+      "frequency": "125.600",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LIRS_APP",
+      "unit": "LIRS_APP",
+      "frequency": "124.525",
+      "roles": ["feeder", "final", "departure"]
+    }
+  ],
+  "zones": [
+    {
+      "sector": "LIRFCTR",
+      "kind": "CTR",
+      "airport": "LIRF"
+    },
+    {
+      "sector": "LIRAATZ",
+      "kind": "ATZ",
+      "airport": "LIRA"
+    }
+  ]
+}

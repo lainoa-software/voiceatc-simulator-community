@@ -1,4 +1,172 @@
 {
+  "C/CZ/CZUL/MONTREAL_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "C/CZ/CZVR/VANCOUVER_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "C/CZ/CZYZ/TORONTO_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDGG/DUESSELDORF_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDGG/FRANKFURT_MAIN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDGG/HAHN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDGG/KOELN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDGG/MUENSTER_OSNABRUECK_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDGG/STUTTGART_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDMM/EDDC_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDMM/EDDM_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDMM/EDDN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDWW/BERLIN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDWW/BREMEN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDWW/HAMBURG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ED/EDWW/HANNOVER_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EF/EFIN/EFIN_S/HELSINKI_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EG/EGTT/LONDON_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EH/EHAA/AMSTERDAM_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EK/EKDK/AALBORG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EK/EKDK/AARHUS_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EK/EKDK/BILLUND_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EK/EKDK/BORNHOLM_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EK/EKDK/COPENHAGEN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EK/EKDK/KARUP_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EK/EKDK/SKRYDSTRUP_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/EN/ENOR/ENOS/OSLO_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ES/ESAA/ESMM_23W45/ESGG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "E/ES/ESAA/ESOS_Y/ESOS_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "G/GC/GCCC/GCCC_MAIN/CANARIAS_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZAU/CHICAGO_ORD_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZAU/MILWAUKEE_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZBW/BOSTON_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZDC/WASHINGTON_DCA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZDV/DENVER_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZFW/DFW_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZLA/LAX_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZNY/JFK_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZNY/LAGUARDIA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZOA/SFO_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZSE/SEATTLE_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "K/KZTL/ATLANTA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
   "L/LE/LECB": {
     "requires": [
       "community.acc_configuration_links",
@@ -15,7 +183,8 @@
     "requires": [
       "community.acc_configuration_links",
       "community.seat_handoffs",
-      "community.setup_follows_player"
+      "community.setup_follows_player",
+      "community.seat_kind"
     ],
     "files": [
       "sector_definitions.json",
@@ -25,7 +194,11 @@
     ]
   },
   "L/LE/LECB/LECL/VALENCIA_TMA": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.seat_handoffs",
+      "community.setup_follows_player",
+      "community.seat_kind"
+    ],
     "files": ["tma_definitions.json", "tma_layout.json"]
   },
   "L/LE/LECB/LECP/PALMA_TMA": {
@@ -34,7 +207,8 @@
       "community.preferred_configurations",
       "community.seat_airports",
       "community.seat_handoffs",
-      "community.setup_follows_player"
+      "community.setup_follows_player",
+      "community.seat_kind"
     ],
     "files": [
       "sector_definitions.json",
@@ -57,7 +231,11 @@
     ]
   },
   "L/LE/LECM/LECM_R1/BILBAO_TMA": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.seat_handoffs",
+      "community.setup_follows_player",
+      "community.seat_kind"
+    ],
     "files": [
       "sector_definitions.json",
       "tma_coordination.json",
@@ -66,14 +244,19 @@
     ]
   },
   "L/LE/LECM/LECM_R1/GALICIA_TMA": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.seat_handoffs",
+      "community.setup_follows_player",
+      "community.seat_kind"
+    ],
     "files": ["tma_definitions.json", "tma_layout.json"]
   },
   "L/LE/LECM/LECM_R2/MADRID_TMA": {
     "requires": [
       "community.seat_handoffs",
       "community.setup_follows_player",
-      "community.acc_configuration_links"
+      "community.acc_configuration_links",
+      "community.seat_kind"
     ],
     "files": [
       "sector_definitions.json",
@@ -83,11 +266,363 @@
     ]
   },
   "L/LE/LECM/LECS/MALAGA_TMA": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.seat_handoffs",
+      "community.setup_follows_player",
+      "community.seat_kind"
+    ],
     "files": ["tma_definitions.json", "tma_layout.json"]
   },
   "L/LE/LECM/LECS/SEVILLA_TMA": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.seat_handoffs",
+      "community.setup_follows_player",
+      "community.seat_kind"
+    ],
     "files": ["tma_definitions.json", "tma_layout.json"]
+  },
+  "L/LF/LFFF/PARIS_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LI/LIRR/ROME_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LO/LOVV/GRAZ_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LO/LOVV/INNSBRUCK_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LO/LOVV/KLAGENFURT_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LO/LOVV/LINZ_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LO/LOVV/SALZBURG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LO/LOVV/TULLN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LO/LOVV/VIENNA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LO/LOVV/ZELTWEG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LP/LPPC/FARO_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LP/LPPC/LISBOA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LP/LPPC/MADEIRA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LP/LPPC/PORTO_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LP/LPPO/FLORES_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LP/LPPO/HORTA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LP/LPPO/LAJES_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LP/LPPO/PONTA_DELGADA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LS/LSAS/ZURICH_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "L/LT/LTBB/ISTANBUL_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "O/OE/OEJD/JEDDAH_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "O/OE/OEJD/RIYADH_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "O/OM/OMAE/ABU_DHABI_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "O/OM/OMAE/DUBAI_TERMINAL": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "O/OT/OTDF/DOHA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/HUALIEN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/KAOHSIUNG_TMA/CHIAYI_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/KAOHSIUNG_TMA/KAOHSIUNG_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/KAOHSIUNG_TMA/MAGONG_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/KAOHSIUNG_TMA/PINGTUNG_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/KAOHSIUNG_TMA/TAINAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/KINMEN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/MATSU_TMA/BEIGAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/MATSU_TMA/NANGAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/TAIPEI_TMA/SONGSHAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/TAIPEI_TMA/TAICHUNG_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/TAIPEI_TMA/TAOYUAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RC/RCAA/TAITUNG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/DAEGU_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/GANGNEUNG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/GIMHAE_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/GUNSAN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/GWANGJU_TMA/GWANGJU_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/GWANGJU_TMA/MUAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/INCHEON_TMA/GIMPO_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/INCHEON_TMA/INCHEON_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/INCHEON_TMA/SEOUL_AB_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/JEJU_TMA/JEJU_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/JEJU_TMA/JEONGSEOK_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/JUNGWON_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/OSAN_TMA/HUMPHREYS_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/OSAN_TMA/OSAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/POHANG_TMA/POHANG_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/POHANG_TMA/ULSAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/SACHEON_TMA/SACHEON_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/SACHEON_TMA/YEOSU_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RK/RKRR/WONJU_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/BACOLOD_ILOILO_TMA/BACOLOD_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/BACOLOD_ILOILO_TMA/ILOILO_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/BICOL_TMA/BICOL_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/BICOL_TMA/NAGA_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/BUTUAN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/CLARK_TMA/CLARK_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/CLARK_TMA/SUBIC_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/DAVAO_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/KALIBO_TMA/CATICLAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/KALIBO_TMA/KALIBO_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/KALIBO_TMA/ROXAS_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/LAGUINDINGAN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/LAOAG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/MACTAN_TMA/BOHOL_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/MACTAN_TMA/DUMAGUETE_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/MACTAN_TMA/MACTAN_APP": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/MANILA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/PUERTO_PRINCESA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/TACLOBAN_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/TAMBLER_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "R/RP/RPHI/ZAMBOANGA_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "U/UU/UUWV/MOSCOW_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "V/VA/VABF/MUMBAI_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "V/VH/VHHK/HONGKONG_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "V/VT/VTBB/Bangkok_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "W/WS/WSJC/Singapore_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "Y/YM/YMMM/MELBOURNE_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "Y/YM/YMMM/SYDNEY_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
+  },
+  "Z/ZG/ZGZU/ZHUHAI_TMA": {
+    "requires": ["community.seat_kind"],
+    "files": ["tma_definitions.json"]
   }
 }
