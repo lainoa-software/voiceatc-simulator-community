@@ -13,7 +13,12 @@
           "EDMM_STA_CTR": ["EDMMSTA"],
           "EDMM_TEG_CTR": ["EDMMTEG"],
           "EDMM_FUE_CTR": ["EDMMFUE"],
-          "EDMM_ZUG_CTR": ["EDMMZUG"]
+          "EDMM_ZUG_CTR": ["EDMMZUG"],
+          "EDMM_BBG_CTR": ["EDMMBBG"],
+          "EDMM_GER_CTR": ["EDMMGER"],
+          "EDMM_HAL_CTR": ["EDMMHAL"],
+          "EDMM_HOF_CTR": ["EDMMHOF"],
+          "EDMM_MEI_CTR": ["EDMMMEI"]
         }
       }
     }
