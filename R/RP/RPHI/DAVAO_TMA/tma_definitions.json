@@ -11,7 +11,8 @@
     {
       "call_sign": "RPMD_APP",
       "unit": "RPMD_APP",
-      "frequency": "122.400"
+      "frequency": "122.400",
+      "seat_kind": "approach"
     }
   ]
 }

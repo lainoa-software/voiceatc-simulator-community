@@ -11,7 +11,8 @@
     {
       "call_sign": "RKNW_APP",
       "unit": "RKNW_APP",
-      "frequency": "130.200"
+      "frequency": "130.200",
+      "seat_kind": "approach"
     }
   ]
 }

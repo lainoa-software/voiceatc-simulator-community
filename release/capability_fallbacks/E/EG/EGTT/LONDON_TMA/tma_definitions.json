@@ -1,0 +1,110 @@
+{
+  "schema": 3,
+  "units": [
+    {
+      "id": "EGLL_APP",
+      "call_sign": "Heathrow Director",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["127.525"]
+    },
+    {
+      "id": "EGLL_TWR",
+      "call_sign": "Heathrow Tower",
+      "services": ["tower"],
+      "airport": "EGLL",
+      "unassigned_frequencies": ["118.705", "124.480"]
+    },
+    {
+      "id": "EGKK_APP",
+      "call_sign": "Gatwick Director",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["118.950"]
+    },
+    {
+      "id": "EGSS_APP",
+      "call_sign": "Stansted Radar",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["136.200"]
+    },
+    {
+      "id": "EGGW_APP",
+      "call_sign": "Luton Radar",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["128.750"]
+    },
+    {
+      "id": "EGLC_APP",
+      "call_sign": "Thames Director",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["132.700"]
+    }
+  ],
+  "positions": [
+    {
+      "call_sign": "EGLL_INT_APP",
+      "unit": "EGLL_APP",
+      "frequency": "119.730",
+      "roles": ["feeder", "final"]
+    },
+    {
+      "call_sign": "EGLL_N_APP",
+      "unit": "EGLL_APP",
+      "frequency": "119.730",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "EGLL_S_APP",
+      "unit": "EGLL_APP",
+      "frequency": "134.980",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "EGLL_F_APP",
+      "unit": "EGLL_APP",
+      "frequency": "120.400",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "EGLL_TWR",
+      "unit": "EGLL_TWR",
+      "frequency": "118.505",
+      "roles": ["tower"]
+    },
+    {
+      "call_sign": "EGKK_APP",
+      "unit": "EGKK_APP",
+      "frequency": "126.825",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "EGSS_APP",
+      "unit": "EGSS_APP",
+      "frequency": "120.625",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "EGGW_APP",
+      "unit": "EGGW_APP",
+      "frequency": "129.550",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "EGLC_APP",
+      "unit": "EGLC_APP",
+      "frequency": "128.025",
+      "roles": ["feeder", "final", "departure"]
+    }
+  ],
+  "zones": [
+    {
+      "sector": "EGLLATZ",
+      "kind": "ATZ",
+      "airport": "EGLL"
+    },
+    {
+      "sector": "EGLLCTR",
+      "kind": "CTR",
+      "airport": "EGLL"
+    }
+  ]
+}

@@ -11,7 +11,8 @@
     {
       "call_sign": "LPAZ_APP",
       "unit": "LPAZ_APP",
-      "frequency": "119.400"
+      "frequency": "119.400",
+      "seat_kind": "approach"
     }
   ]
 }

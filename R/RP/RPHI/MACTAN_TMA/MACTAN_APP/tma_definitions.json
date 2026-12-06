@@ -11,7 +11,8 @@
     {
       "call_sign": "RPVM_APP",
       "unit": "RPVM_APP",
-      "frequency": "124.700"
+      "frequency": "124.700",
+      "seat_kind": "approach"
     }
   ]
 }

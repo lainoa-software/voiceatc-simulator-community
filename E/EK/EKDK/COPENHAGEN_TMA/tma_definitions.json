@@ -11,7 +11,8 @@
     {
       "call_sign": "EKCH_APP",
       "unit": "EKCH_APP",
-      "frequency": "119.805"
+      "frequency": "119.805",
+      "seat_kind": "approach"
     }
   ]
 }

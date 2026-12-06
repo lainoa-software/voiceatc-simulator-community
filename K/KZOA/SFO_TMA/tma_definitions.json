@@ -32,55 +32,64 @@
       "call_sign": "KSFO_APP",
       "unit": "KSFO_APP",
       "frequency": "133.950",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSFO_F_APP",
       "unit": "KSFO_APP",
       "frequency": "120.350",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSFO_W_APP",
       "unit": "KSFO_APP",
       "frequency": "135.650",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSFO_B_APP",
       "unit": "KSFO_APP",
       "frequency": "133.950",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSFO_N_APP",
       "unit": "KSFO_APP",
       "frequency": "134.500",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSFO_Z_APP",
       "unit": "KSFO_APP",
       "frequency": "128.325",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSFO_D_APP",
       "unit": "KSFO_APP",
       "frequency": "135.100",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KOAK_APP",
       "unit": "KOAK_APP",
       "frequency": "125.350",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSJC_APP",
       "unit": "KSJC_APP",
       "frequency": "120.100",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

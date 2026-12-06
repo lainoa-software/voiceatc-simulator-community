@@ -11,7 +11,8 @@
     {
       "call_sign": "LOXT_APP",
       "unit": "LOXT_APP",
-      "frequency": "136.130"
+      "frequency": "136.130",
+      "seat_kind": "approach"
     }
   ]
 }

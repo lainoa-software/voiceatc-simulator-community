@@ -11,7 +11,8 @@
     {
       "call_sign": "LOWS_APP",
       "unit": "LOWS_APP",
-      "frequency": "123.725"
+      "frequency": "123.725",
+      "seat_kind": "approach"
     }
   ]
 }

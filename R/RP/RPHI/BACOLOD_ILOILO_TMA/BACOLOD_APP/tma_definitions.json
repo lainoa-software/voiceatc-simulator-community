@@ -11,7 +11,8 @@
     {
       "call_sign": "RPVB_APP",
       "unit": "RPVB_APP",
-      "frequency": "121.000"
+      "frequency": "121.000",
+      "seat_kind": "approach"
     }
   ]
 }

@@ -40,43 +40,50 @@
       "call_sign": "EDDM_APP",
       "unit": "EDDM_APP",
       "frequency": "128.030",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDM_DMNAT_APP",
       "unit": "EDDM_APP",
       "frequency": "123.905",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDM_DMNH_APP",
       "unit": "EDDM_APP",
       "frequency": "128.030",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDM_DMNL_APP",
       "unit": "EDDM_APP",
       "frequency": "123.905",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDM_DMSH_APP",
       "unit": "EDDM_APP",
       "frequency": "120.780",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDM_DMSL_APP",
       "unit": "EDDM_APP",
       "frequency": "127.955",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDM_SWA_APP",
       "unit": "EDDM_APP",
       "frequency": "136.525",
-      "roles": ["feeder", "departure"]
+      "roles": ["feeder", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDM_TWR",
@@ -88,25 +95,29 @@
       "call_sign": "EDJA_APP",
       "unit": "EDJA_APP",
       "frequency": "129.450",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "EDDN_APP",
       "unit": "EDDN_APP",
       "frequency": "129.525",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWI_APP",
       "unit": "LOWI_APP",
       "frequency": "128.975",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWS_APP",
       "unit": "LOWS_APP",
       "frequency": "123.725",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ],
   "zones": [

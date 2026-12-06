@@ -11,7 +11,8 @@
     {
       "call_sign": "RCBS_APP",
       "unit": "RCBS_APP",
-      "frequency": "124.600"
+      "frequency": "124.600",
+      "seat_kind": "approach"
     }
   ]
 }

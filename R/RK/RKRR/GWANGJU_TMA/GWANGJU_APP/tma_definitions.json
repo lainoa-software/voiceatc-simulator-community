@@ -11,7 +11,8 @@
     {
       "call_sign": "RKJJ_APP",
       "unit": "RKJJ_APP",
-      "frequency": "130.000"
+      "frequency": "130.000",
+      "seat_kind": "approach"
     }
   ]
 }

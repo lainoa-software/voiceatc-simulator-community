@@ -11,7 +11,8 @@
     {
       "call_sign": "ENGM_APP",
       "unit": "ENGM_APP",
-      "frequency": "120.455"
+      "frequency": "120.455",
+      "seat_kind": "approach"
     }
   ]
 }

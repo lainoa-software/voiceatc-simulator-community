@@ -11,7 +11,8 @@
     {
       "call_sign": "RKJK_APP",
       "unit": "RKJK_APP",
-      "frequency": "124.100"
+      "frequency": "124.100",
+      "seat_kind": "approach"
     }
   ]
 }

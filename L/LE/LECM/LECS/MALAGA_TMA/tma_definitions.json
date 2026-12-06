@@ -11,7 +11,8 @@
     {
       "call_sign": "LEMGALL",
       "unit": "LEMGAPP",
-      "frequency": "118.455"
+      "frequency": "118.455",
+      "seat_kind": "approach"
     }
   ]
 }

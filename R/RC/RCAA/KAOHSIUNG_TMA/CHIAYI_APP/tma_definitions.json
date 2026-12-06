@@ -11,7 +11,8 @@
     {
       "call_sign": "RCKU_APP",
       "unit": "RCKU_APP",
-      "frequency": "120.600"
+      "frequency": "120.600",
+      "seat_kind": "approach"
     }
   ]
 }

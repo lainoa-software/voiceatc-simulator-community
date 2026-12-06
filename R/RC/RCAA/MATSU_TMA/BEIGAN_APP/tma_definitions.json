@@ -11,7 +11,8 @@
     {
       "call_sign": "RCFG_APP",
       "unit": "RCFG_APP",
-      "frequency": "121.000"
+      "frequency": "121.000",
+      "seat_kind": "approach"
     }
   ]
 }

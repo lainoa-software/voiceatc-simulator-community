@@ -47,7 +47,8 @@
     {
       "call_sign": "LEBBAPP",
       "unit": "LEBBAPP",
-      "frequency": "127.450"
+      "frequency": "127.450",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LEBBTWR",

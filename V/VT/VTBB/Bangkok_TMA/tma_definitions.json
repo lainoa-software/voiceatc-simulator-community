@@ -11,42 +11,50 @@
     {
       "call_sign": "VTBD_APP",
       "unit": "VTBD_APP",
-      "frequency": "125.200"
+      "frequency": "125.200",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "VTBS_APP",
       "unit": "VTBD_APP",
-      "frequency": "125.200"
+      "frequency": "125.200",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "VTBS_DEPS_APP",
       "unit": "VTBD_APP",
-      "frequency": "119.250"
+      "frequency": "119.250",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "VTBS_ARRS_APP",
       "unit": "VTBD_APP",
-      "frequency": "121.100"
+      "frequency": "121.100",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "VTBD_VTBBAPPS_APP",
       "unit": "VTBD_APP",
-      "frequency": "125.200"
+      "frequency": "125.200",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "VTBS_DEPN_APP",
       "unit": "VTBD_APP",
-      "frequency": "119.250"
+      "frequency": "119.250",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "VTBS_ARRN_APP",
       "unit": "VTBD_APP",
-      "frequency": "121.100"
+      "frequency": "121.100",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "VTBD_VTBBAPPN_APP",
       "unit": "VTBD_APP",
-      "frequency": "125.200"
+      "frequency": "125.200",
+      "seat_kind": "approach"
     }
   ]
 }

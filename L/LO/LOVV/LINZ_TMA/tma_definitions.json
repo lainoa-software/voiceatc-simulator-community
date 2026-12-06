@@ -11,7 +11,8 @@
     {
       "call_sign": "LOWL_APP",
       "unit": "LOWL_APP",
-      "frequency": "125.685"
+      "frequency": "125.685",
+      "seat_kind": "approach"
     }
   ]
 }

@@ -11,7 +11,8 @@
     {
       "call_sign": "CYUL_APP",
       "unit": "CYUL_APP",
-      "frequency": "118.900"
+      "frequency": "118.900",
+      "seat_kind": "approach"
     }
   ]
 }

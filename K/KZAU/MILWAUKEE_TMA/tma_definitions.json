@@ -11,17 +11,20 @@
     {
       "call_sign": "KMKE_APP",
       "unit": "KMKE_APP",
-      "frequency": "118.000"
+      "frequency": "118.000",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KMKE_MKEE_APP",
       "unit": "KMKE_APP",
-      "frequency": "118.000"
+      "frequency": "118.000",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KMKE_MKEW_APP",
       "unit": "KMKE_APP",
-      "frequency": "126.500"
+      "frequency": "126.500",
+      "seat_kind": "approach"
     }
   ]
 }

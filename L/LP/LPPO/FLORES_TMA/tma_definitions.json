@@ -11,7 +11,8 @@
     {
       "call_sign": "LPCR_APP",
       "unit": "LPCR_APP",
-      "frequency": "118.800"
+      "frequency": "118.800",
+      "seat_kind": "approach"
     }
   ]
 }

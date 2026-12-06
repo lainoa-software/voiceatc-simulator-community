@@ -46,37 +46,43 @@
       "call_sign": "LIRF_APP",
       "unit": "LIRF_APP",
       "frequency": "125.500",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRF_E_APP",
       "unit": "LIRF_APP",
       "frequency": "127.950",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRF_W_APP",
       "unit": "LIRF_APP",
       "frequency": "125.500",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRF_DEP",
       "unit": "LIRF_APP",
       "frequency": "130.900",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRF_FE_APP",
       "unit": "LIRF_APP",
       "frequency": "131.250",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRF_FW_APP",
       "unit": "LIRF_APP",
       "frequency": "119.200",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRF_TWR",
@@ -94,25 +100,29 @@
       "call_sign": "LIRL_APP",
       "unit": "LIRL_APP",
       "frequency": "126.550",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRH_APP",
       "unit": "LIRH_APP",
       "frequency": "122.600",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRZ_APP",
       "unit": "LIRZ_APP",
       "frequency": "125.600",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LIRS_APP",
       "unit": "LIRS_APP",
       "frequency": "124.525",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ],
   "zones": [

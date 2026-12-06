@@ -11,7 +11,8 @@
     {
       "call_sign": "RCSS_APP",
       "unit": "RCSS_APP",
-      "frequency": "119.700"
+      "frequency": "119.700",
+      "seat_kind": "approach"
     }
   ]
 }

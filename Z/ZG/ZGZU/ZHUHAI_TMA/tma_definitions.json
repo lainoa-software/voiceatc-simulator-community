@@ -12,7 +12,8 @@
     {
       "call_sign": "VMMC_APP",
       "unit": "VMMC_APP",
-      "frequency": "119.025"
+      "frequency": "119.025",
+      "seat_kind": "approach"
     }
   ]
 }

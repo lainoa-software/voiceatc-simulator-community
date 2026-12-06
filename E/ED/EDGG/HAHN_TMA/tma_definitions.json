@@ -11,7 +11,8 @@
     {
       "call_sign": "EDDR_APP",
       "unit": "EDDR_APP",
-      "frequency": "125.600"
+      "frequency": "125.600",
+      "seat_kind": "approach"
     }
   ]
 }

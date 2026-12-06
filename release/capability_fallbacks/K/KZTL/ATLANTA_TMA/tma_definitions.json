@@ -1,0 +1,137 @@
+{
+  "schema": 3,
+  "units": [
+    {
+      "id": "KATL_APP",
+      "call_sign": "Atlanta Approach",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["135.375"]
+    },
+    {
+      "id": "KATL_TWR",
+      "call_sign": "Atlanta Tower",
+      "services": ["tower"],
+      "airport": "KATL",
+      "unassigned_frequencies": [
+        "119.100",
+        "119.300",
+        "119.500",
+        "123.850",
+        "125.325"
+      ]
+    },
+    {
+      "id": "KPDK_TWR",
+      "call_sign": "Peachtree Tower",
+      "services": ["tower"],
+      "airport": "KPDK",
+      "unassigned_frequencies": ["120.900", "127.200"]
+    },
+    {
+      "id": "KBHM_APP",
+      "call_sign": "Birmingham Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "KCHA_APP",
+      "call_sign": "Chattanooga Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "KGSP_APP",
+      "call_sign": "Greer Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "KAGS_APP",
+      "call_sign": "Augusta Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "KMGM_APP",
+      "call_sign": "Montgomery Approach",
+      "services": ["approach_radar"]
+    }
+  ],
+  "positions": [
+    {
+      "call_sign": "KATL_APP",
+      "unit": "KATL_APP",
+      "frequency": "128.000",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KATL_TAR_H",
+      "unit": "KATL_APP",
+      "frequency": "134.725",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KATL_TAR_D",
+      "unit": "KATL_APP",
+      "frequency": "128.000",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KATL_AR_O",
+      "unit": "KATL_APP",
+      "frequency": "124.600",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "KATL_AR_V",
+      "unit": "KATL_APP",
+      "frequency": "127.250",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "KATL_DR_N",
+      "unit": "KATL_APP",
+      "frequency": "133.475",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "KATL_DR_S",
+      "unit": "KATL_APP",
+      "frequency": "125.650",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "KATL_SAT_P",
+      "unit": "KATL_APP",
+      "frequency": "126.975",
+      "roles": ["feeder", "final", "departure"],
+      "airports": ["KPDK"]
+    },
+    {
+      "call_sign": "KBHM_APP",
+      "unit": "KBHM_APP",
+      "frequency": "127.675",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KCHA_APP",
+      "unit": "KCHA_APP",
+      "frequency": "125.100",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KGSP_APP",
+      "unit": "KGSP_APP",
+      "frequency": "120.600",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KAGS_APP",
+      "unit": "KAGS_APP",
+      "frequency": "119.150",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KMGM_APP",
+      "unit": "KMGM_APP",
+      "frequency": "132.450",
+      "roles": ["feeder", "final", "departure"]
+    }
+  ]
+}

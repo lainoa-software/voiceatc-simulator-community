@@ -35,31 +35,36 @@
       "call_sign": "LOWW_APP",
       "unit": "LOWW_APP",
       "frequency": "134.675",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWW_B_APP",
       "unit": "LOWW_APP",
       "frequency": "134.675",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWW_N_APP",
       "unit": "LOWW_APP",
       "frequency": "118.775",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWW_M_APP",
       "unit": "LOWW_APP",
       "frequency": "125.175",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWW_P_APP",
       "unit": "LOWW_APP",
       "frequency": "129.050",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWW_TWR",
@@ -71,19 +76,22 @@
       "call_sign": "LZIB_APP",
       "unit": "LZIB_APP",
       "frequency": "134.930",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWG_APP",
       "unit": "LOWG_APP",
       "frequency": "119.300",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LOWL_APP",
       "unit": "LOWL_APP",
       "frequency": "125.685",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ],
   "zones": [

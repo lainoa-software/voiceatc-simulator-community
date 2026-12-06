@@ -11,7 +11,8 @@
     {
       "call_sign": "LOWI_APP",
       "unit": "LOWI_APP",
-      "frequency": "128.975"
+      "frequency": "128.975",
+      "seat_kind": "approach"
     }
   ]
 }

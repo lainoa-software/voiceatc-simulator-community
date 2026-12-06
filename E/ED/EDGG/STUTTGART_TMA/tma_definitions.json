@@ -12,7 +12,8 @@
     {
       "call_sign": "EDDS_APP",
       "unit": "EDDS_APP",
-      "frequency": "125.050"
+      "frequency": "125.050",
+      "seat_kind": "approach"
     }
   ]
 }

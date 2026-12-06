@@ -11,17 +11,20 @@
     {
       "call_sign": "YSSY_APP",
       "unit": "YSSY_APP",
-      "frequency": "124.400"
+      "frequency": "124.400",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "YSSY_N_APP",
       "unit": "YSSY_APP",
-      "frequency": "124.400"
+      "frequency": "124.400",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "YSSY_S_APP",
       "unit": "YSSY_APP",
-      "frequency": "128.300"
+      "frequency": "128.300",
+      "seat_kind": "approach"
     }
   ]
 }

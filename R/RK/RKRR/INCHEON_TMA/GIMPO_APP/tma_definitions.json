@@ -11,7 +11,8 @@
     {
       "call_sign": "RKSS_APP",
       "unit": "RKSS_APP",
-      "frequency": "119.100"
+      "frequency": "119.100",
+      "seat_kind": "approach"
     }
   ]
 }

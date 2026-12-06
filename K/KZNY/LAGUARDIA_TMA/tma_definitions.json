@@ -11,7 +11,8 @@
     {
       "call_sign": "KLGA_APP",
       "unit": "KLGA_APP",
-      "frequency": "120.800"
+      "frequency": "120.800",
+      "seat_kind": "approach"
     }
   ]
 }

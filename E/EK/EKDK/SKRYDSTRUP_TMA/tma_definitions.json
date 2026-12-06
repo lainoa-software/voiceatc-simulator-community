@@ -11,7 +11,8 @@
     {
       "call_sign": "EKSP_APP",
       "unit": "EKSP_APP",
-      "frequency": "124.105"
+      "frequency": "124.105",
+      "seat_kind": "approach"
     }
   ]
 }

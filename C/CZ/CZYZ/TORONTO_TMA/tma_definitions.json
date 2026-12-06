@@ -11,7 +11,8 @@
     {
       "call_sign": "CYYZ_APP",
       "unit": "CYYZ_APP",
-      "frequency": "124.475"
+      "frequency": "124.475",
+      "seat_kind": "approach"
     }
   ]
 }

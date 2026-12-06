@@ -11,7 +11,8 @@
     {
       "call_sign": "OEJN_APP",
       "unit": "OEJN_APP",
-      "frequency": "124.000"
+      "frequency": "124.000",
+      "seat_kind": "approach"
     }
   ]
 }

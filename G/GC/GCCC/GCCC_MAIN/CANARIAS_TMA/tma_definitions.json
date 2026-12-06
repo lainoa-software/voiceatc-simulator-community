@@ -11,17 +11,20 @@
     {
       "call_sign": "GCHI_GCCCINB_APP",
       "unit": "GCHI_APP",
-      "frequency": "126.100"
+      "frequency": "126.100",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "GCLP_GCCCIGC_APP",
       "unit": "GCHI_APP",
-      "frequency": "124.300"
+      "frequency": "124.300",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "GCFV_GCCCAAC_APP",
       "unit": "GCHI_APP",
-      "frequency": "129.300"
+      "frequency": "129.300",
+      "seat_kind": "approach"
     }
   ]
 }

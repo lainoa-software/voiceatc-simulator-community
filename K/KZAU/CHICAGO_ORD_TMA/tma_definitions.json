@@ -45,91 +45,106 @@
       "call_sign": "KORD_APP",
       "unit": "KORD_APP",
       "frequency": "119.000",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_FARMM_APP",
       "unit": "KORD_APP",
       "frequency": "135.025",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_KUBBS_APP",
       "unit": "KORD_APP",
       "frequency": "125.700",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_PLANO_APP",
       "unit": "KORD_APP",
       "frequency": "135.075",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_OKK_APP",
       "unit": "KORD_APP",
       "frequency": "118.925",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_F_APP",
       "unit": "KORD_APP",
       "frequency": "124.350",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_H_APP",
       "unit": "KORD_APP",
       "frequency": "132.175",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_Z_APP",
       "unit": "KORD_APP",
       "frequency": "119.000",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_N_DEP",
       "unit": "KORD_APP",
       "frequency": "134.400",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_S_DEP",
       "unit": "KORD_APP",
       "frequency": "126.625",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_W_DEP",
       "unit": "KORD_APP",
       "frequency": "135.275",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KORD_E_DEP",
       "unit": "KORD_APP",
       "frequency": "128.575",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KRFD_APP",
       "unit": "KRFD_APP",
       "frequency": "121.000",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSBN_APP",
       "unit": "KSBN_APP",
       "frequency": "118.550",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KAZO_APP",
       "unit": "KAZO_APP",
       "frequency": "128.400",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

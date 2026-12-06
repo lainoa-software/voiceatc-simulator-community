@@ -11,7 +11,8 @@
     {
       "call_sign": "RPME_APP",
       "unit": "RPME_APP",
-      "frequency": "121.300"
+      "frequency": "121.300",
+      "seat_kind": "approach"
     }
   ]
 }

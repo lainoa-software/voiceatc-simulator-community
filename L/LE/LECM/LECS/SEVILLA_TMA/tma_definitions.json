@@ -11,12 +11,14 @@
     {
       "call_sign": "LECSAPT",
       "unit": "LEJRAPP",
-      "frequency": "120.800"
+      "frequency": "120.800",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LECSASN",
       "unit": "LEJRAPP",
-      "frequency": "128.600"
+      "frequency": "128.600",
+      "seat_kind": "approach"
     }
   ]
 }

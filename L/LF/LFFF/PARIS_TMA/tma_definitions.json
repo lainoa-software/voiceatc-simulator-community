@@ -33,43 +33,50 @@
       "call_sign": "LFPG_APP",
       "unit": "LFPG_APP",
       "frequency": "125.830",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LFPG_N_APP",
       "unit": "LFPG_APP",
       "frequency": "121.155",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LFPG_S_APP",
       "unit": "LFPG_APP",
       "frequency": "125.830",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LFPG_FN_APP",
       "unit": "LFPG_APP",
       "frequency": "126.430",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LFPG_FS_APP",
       "unit": "LFPG_APP",
       "frequency": "118.155",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LFPG_DN_APP",
       "unit": "LFPG_APP",
       "frequency": "124.355",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LFPG_DS_APP",
       "unit": "LFPG_APP",
       "frequency": "133.380",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "LFPG_TWR",
@@ -81,7 +88,8 @@
       "call_sign": "LFPO_APP",
       "unit": "LFPO_APP",
       "frequency": "123.880",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ],
   "zones": [

@@ -23,17 +23,20 @@
     {
       "call_sign": "ESOS TMA",
       "unit": "ESOS_TMA",
-      "frequency": "126.655"
+      "frequency": "126.655",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "ESOS ARR-E",
       "unit": "ESOS_TMA",
-      "frequency": "126.655"
+      "frequency": "126.655",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "ESOS ARR-W",
       "unit": "ESOS_TMA",
-      "frequency": "123.755"
+      "frequency": "123.755",
+      "seat_kind": "approach"
     },
     {
       "call_sign": "ESSA TWR",

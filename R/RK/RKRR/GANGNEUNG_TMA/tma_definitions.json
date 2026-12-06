@@ -11,7 +11,8 @@
     {
       "call_sign": "RKNY_APP",
       "unit": "RKNY_APP",
-      "frequency": "124.600"
+      "frequency": "124.600",
+      "seat_kind": "approach"
     }
   ]
 }

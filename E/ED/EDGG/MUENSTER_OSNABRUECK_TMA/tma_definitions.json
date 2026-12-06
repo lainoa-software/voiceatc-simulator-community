@@ -11,7 +11,8 @@
     {
       "call_sign": "EDDG_APP",
       "unit": "EDDG_APP",
-      "frequency": "129.300"
+      "frequency": "129.300",
+      "seat_kind": "approach"
     }
   ]
 }

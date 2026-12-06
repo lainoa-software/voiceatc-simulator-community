@@ -45,49 +45,57 @@
       "call_sign": "KJFK_APP",
       "unit": "KJFK_APP",
       "frequency": "125.700",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KJFK_G_APP",
       "unit": "KJFK_APP",
       "frequency": "128.125",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KJFK_K_APP",
       "unit": "KJFK_APP",
       "frequency": "125.700",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KJFK_F_APP",
       "unit": "KJFK_APP",
       "frequency": "132.400",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KJFK_DEP",
       "unit": "KJFK_APP",
       "frequency": "135.900",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KLGA_APP",
       "unit": "KLGA_APP",
       "frequency": "120.800",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KEWR_APP",
       "unit": "KEWR_APP",
       "frequency": "128.550",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KISP_APP",
       "unit": "KISP_APP",
       "frequency": "134.550",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

@@ -11,7 +11,8 @@
     {
       "call_sign": "VABB_APP",
       "unit": "VABB_APP",
-      "frequency": "127.900"
+      "frequency": "127.900",
+      "seat_kind": "approach"
     }
   ]
 }

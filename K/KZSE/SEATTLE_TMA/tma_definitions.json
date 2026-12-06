@@ -42,55 +42,64 @@
       "call_sign": "KSEA_APP",
       "unit": "KSEA_APP",
       "frequency": "125.600",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSEA_ARR_W_APP",
       "unit": "KSEA_APP",
       "frequency": "125.600",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSEA_ARR_E_APP",
       "unit": "KSEA_APP",
       "frequency": "123.900",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSEA_F_APP",
       "unit": "KSEA_APP",
       "frequency": "133.650",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSEA_DEP_W_APP",
       "unit": "KSEA_APP",
       "frequency": "120.400",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KSEA_DEP_E_APP",
       "unit": "KSEA_APP",
       "frequency": "119.200",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KPDX_APP",
       "unit": "KPDX_APP",
       "frequency": "118.100",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KNUW_APP",
       "unit": "KNUW_APP",
       "frequency": "118.200",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KGEG_APP",
       "unit": "KGEG_APP",
       "frequency": "123.750",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

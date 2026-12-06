@@ -11,7 +11,8 @@
     {
       "call_sign": "EDDV_APP",
       "unit": "EDDV_APP",
-      "frequency": "118.055"
+      "frequency": "118.055",
+      "seat_kind": "approach"
     }
   ]
 }

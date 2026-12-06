@@ -11,7 +11,8 @@
     {
       "call_sign": "RKTH_APP",
       "unit": "RKTH_APP",
-      "frequency": "124.250"
+      "frequency": "124.250",
+      "seat_kind": "approach"
     }
   ]
 }

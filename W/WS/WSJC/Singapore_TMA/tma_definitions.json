@@ -11,7 +11,8 @@
     {
       "call_sign": "WSSS_APP",
       "unit": "WSSS_APP",
-      "frequency": "124.050"
+      "frequency": "124.050",
+      "seat_kind": "approach"
     }
   ]
 }

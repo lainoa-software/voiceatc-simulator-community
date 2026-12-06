@@ -58,80 +58,93 @@
       "call_sign": "KATL_APP",
       "unit": "KATL_APP",
       "frequency": "128.000",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KATL_TAR_H",
       "unit": "KATL_APP",
       "frequency": "134.725",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KATL_TAR_D",
       "unit": "KATL_APP",
       "frequency": "128.000",
-      "roles": ["feeder"]
+      "roles": ["feeder"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KATL_AR_O",
       "unit": "KATL_APP",
       "frequency": "124.600",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KATL_AR_V",
       "unit": "KATL_APP",
       "frequency": "127.250",
-      "roles": ["final"]
+      "roles": ["final"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KATL_DR_N",
       "unit": "KATL_APP",
       "frequency": "133.475",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KATL_DR_S",
       "unit": "KATL_APP",
       "frequency": "125.650",
-      "roles": ["departure"]
+      "roles": ["departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KATL_SAT_P",
       "unit": "KATL_APP",
       "frequency": "126.975",
       "roles": ["feeder", "final", "departure"],
-      "airports": ["KPDK"]
+      "airports": ["KPDK"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KBHM_APP",
       "unit": "KBHM_APP",
       "frequency": "127.675",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KCHA_APP",
       "unit": "KCHA_APP",
       "frequency": "125.100",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KGSP_APP",
       "unit": "KGSP_APP",
       "frequency": "120.600",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KAGS_APP",
       "unit": "KAGS_APP",
       "frequency": "119.150",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     },
     {
       "call_sign": "KMGM_APP",
       "unit": "KMGM_APP",
       "frequency": "132.450",
-      "roles": ["feeder", "final", "departure"]
+      "roles": ["feeder", "final", "departure"],
+      "seat_kind": "approach"
     }
   ]
 }

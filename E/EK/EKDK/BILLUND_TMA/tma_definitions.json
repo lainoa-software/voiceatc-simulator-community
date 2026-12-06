@@ -11,7 +11,8 @@
     {
       "call_sign": "EKBI_APP",
       "unit": "EKBI_APP",
-      "frequency": "127.580"
+      "frequency": "127.580",
+      "seat_kind": "approach"
     }
   ]
 }

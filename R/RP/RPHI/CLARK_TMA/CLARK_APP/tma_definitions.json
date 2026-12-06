@@ -11,7 +11,8 @@
     {
       "call_sign": "RPLC_APP",
       "unit": "RPLC_APP",
-      "frequency": "119.200"
+      "frequency": "119.200",
+      "seat_kind": "approach"
     }
   ]
 }

@@ -11,7 +11,8 @@
     {
       "call_sign": "RPMR_APP",
       "unit": "RPMR_APP",
-      "frequency": "119.100"
+      "frequency": "119.100",
+      "seat_kind": "approach"
     }
   ]
 }

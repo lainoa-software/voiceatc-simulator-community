@@ -11,7 +11,8 @@
     {
       "call_sign": "OTHH_APP",
       "unit": "OTHH_APP",
-      "frequency": "119.725"
+      "frequency": "119.725",
+      "seat_kind": "approach"
     }
   ]
 }

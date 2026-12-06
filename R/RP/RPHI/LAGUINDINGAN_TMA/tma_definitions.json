@@ -11,7 +11,8 @@
     {
       "call_sign": "RPMY_APP",
       "unit": "RPMY_APP",
-      "frequency": "125.500"
+      "frequency": "125.500",
+      "seat_kind": "approach"
     }
   ]
 }
