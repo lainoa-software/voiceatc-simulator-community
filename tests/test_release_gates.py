@@ -417,6 +417,15 @@ class GatedKeyTests(unittest.TestCase):
             {"sub_centre.call_sign": "community.subcentre_call_sign"}, GATES.gated_keys_used(definitions)
         )
 
+    def test_a_gated_key_inside_an_airac_override_counts(self) -> None:
+        doc = {"positions": [POSITION], "airac_overrides": {"latest": {"positions": [{**POSITION, "seat_kind": "center"}]}}}
+        self.assertEqual({"position.seat_kind": "community.seat_kind"}, GATES.gated_keys_used(doc))
+
+    def test_a_gated_kind_the_walker_never_visits_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(GATES.GATED_KEYS, {"zone": {"band": "community.zone_band"}}):
+            problems = GATES.check_gated_keys(Path(tmp), {})
+        self.assertTrue(any("GATED_KEYS gates zone keys" in problem for problem in problems), problems)
+
     def test_a_key_the_checker_learns_needs_a_capability_row(self) -> None:
         self.assertEqual([], GATES.ungated_checker_keys())
         keys = {**GATES.tma_checker.KEYS, "position": GATES.tma_checker.KEYS["position"] | {"desk"}}

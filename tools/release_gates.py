@@ -22,7 +22,7 @@ meaning arrives as new optional keys gated with ``requires``.
 from __future__ import annotations
 
 try:
-    from . import tma_checker
+    from . import airac_overrides, tma_checker
     from .content_files import content_files
 except ImportError:  # run as a script, or loaded by file path (tests)
     import sys
@@ -30,6 +30,7 @@ except ImportError:  # run as a script, or loaded by file path (tests)
 
     if str(Path(__file__).resolve().parent) not in sys.path:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import airac_overrides
     import tma_checker
     from content_files import content_files
 
@@ -238,6 +239,8 @@ GATED_KEYS: dict[str, dict[str, str]] = {
     "sub_centre": {"call_sign": "community.subcentre_call_sign"},
 }
 GATED_FILES = ("tma_definitions.json", "acc_definitions.json", "tma_layout.json", "acc_layout.json")
+# The object kinds gated_keys_used visits; a GATED_KEYS row of another kind would go unchecked.
+WALKED_KINDS = frozenset({"position", "sub_centre", "configuration_entry"})
 
 
 def ungated_checker_keys() -> list[str]:
@@ -258,7 +261,7 @@ def _is_sub_centre(unit: dict) -> bool:
 
 
 def gated_keys_used(doc: object) -> dict[str, str]:
-    """``kind.key`` -> capability for every gated key a definitions or layout document uses."""
+    """``kind.key`` -> capability for every gated key a definitions or layout document uses, in any AIRAC tier."""
     used: dict[str, str] = {}
     if not isinstance(doc, dict):
         return used
@@ -268,15 +271,16 @@ def gated_keys_used(doc: object) -> dict[str, str]:
             for key in node.keys() & GATED_KEYS[kind].keys():
                 used[f"{kind}.{key}"] = GATED_KEYS[kind][key]
 
-    for position in doc.get("positions") or []:
-        visit("position", position)
-    for unit in doc.get("units") or []:
-        if isinstance(unit, dict) and _is_sub_centre(unit):
-            visit("sub_centre", unit)
-    configurations = doc.get("configurations")
-    for by_id in (configurations.values() if isinstance(configurations, dict) else []):
-        for entry in (by_id.values() if isinstance(by_id, dict) else []):
-            visit("configuration_entry", entry)
+    for _tier, variant in airac_overrides.documents(doc):
+        for position in variant.get("positions") or []:
+            visit("position", position)
+        for unit in variant.get("units") or []:
+            if isinstance(unit, dict) and _is_sub_centre(unit):
+                visit("sub_centre", unit)
+        configurations = variant.get("configurations")
+        for by_id in (configurations.values() if isinstance(configurations, dict) else []):
+            for entry in (by_id.values() if isinstance(by_id, dict) else []):
+                visit("configuration_entry", entry)
     return used
 
 
@@ -286,6 +290,10 @@ def check_gated_keys(root: Path, fallbacks: dict[str, dict[str, object]]) -> lis
         f"tools/tma_checker.py accepts {key}, which older builds refuse: add it to GATED_KEYS in "
         "tools/release_gates.py with its capability"
         for key in ungated_checker_keys()
+    ]
+    problems += [
+        f"tools/release_gates.py: GATED_KEYS gates {kind} keys, which gated_keys_used never visits"
+        for kind in sorted(GATED_KEYS.keys() - WALKED_KINDS)
     ]
     for name in GATED_FILES:
         for path in content_files(root, name):
@@ -476,10 +484,10 @@ def main() -> int:
     try:
         gates = load_gates(ROOT)
         fallbacks = load_capability_fallbacks(ROOT)
+        problems = check_gated_keys(ROOT, fallbacks)
     except Exception as exc:
         print(str(exc), file=sys.stderr)
         return 1
-    problems = check_gated_keys(ROOT, fallbacks)
     for problem in problems:
         print(problem, file=sys.stderr)
     if problems:
