@@ -2,20 +2,17 @@
   "schema": 3,
   "configurations": {
     "LEPAAPP": {
-      "3D": {
-        "positions": {
-          "LECPAPR": ["LECPAPR"],
-          "LECPIXX": ["LECPIXX", "LECPIAE", "LECPIAW"],
-          "LECMGTM": ["LECPGTM"],
-          "LECPGTM": ["LECPGXX", "LECPTXX", "LECPMXX"]
-        },
-        "airports": ["LEPA", "LEIB", "LEMH"]
-      },
       "1A": {
         "positions": {
-          "LECPALP": ["LECPALP"]
+          "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
         },
         "airports": ["LEPA"]
+      },
+      "1B": {
+        "positions": {
+          "LECPALP": ["LECPALP", "LECPGXX", "LECPTXX"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
       },
       "2A": {
         "positions": {
@@ -30,6 +27,14 @@
           ]
         },
         "airports": ["LEPA", "LEIB", "LEMH"]
+      },
+      "2B": {
+        "positions": {
+          "LECPAPM": ["LECPAPR", "LECPMXX"],
+          "LECPGTI": ["LECPGXX", "LECPTXX", "LECPIXX", "LECPIAE", "LECPIAW"]
+        },
+        "airports": ["LEPA", "LEIB", "LEMH"]
+      }
       }
     },
     "LEMHTWR": {

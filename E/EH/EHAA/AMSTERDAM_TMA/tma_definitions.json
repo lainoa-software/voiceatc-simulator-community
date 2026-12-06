@@ -5,21 +5,70 @@
       "id": "EHAM_APP",
       "call_sign": "Schiphol Approach",
       "services": ["approach_radar"],
-      "unassigned_frequencies": ["118.080", "119.055", "131.155"]
+      "unassigned_frequencies": ["118.080", "131.155"]
     },
     {
       "id": "EHAM_TWR",
       "call_sign": "Schiphol Tower",
       "services": ["tower"],
       "airport": "EHAM",
-      "unassigned_frequencies": ["119.230", "118.105", "118.280", "135.110"]
+      "unassigned_frequencies": ["118.105", "118.280", "135.110"]
+    },
+    {
+      "id": "EHLE_APP",
+      "call_sign": "Lelystad Arrival",
+      "services": ["approach_radar"]
     }
   ],
   "positions": [
     {
       "call_sign": "EHAM_APP",
       "unit": "EHAM_APP",
-      "frequency": "121.205"
+      "frequency": "121.205",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "EHAM_1_APP",
+      "unit": "EHAM_APP",
+      "frequency": "121.205",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "EHAM_2_APP",
+      "unit": "EHAM_APP",
+      "frequency": "119.055",
+      "roles": ["feeder", "departure"]
+    },
+    {
+      "call_sign": "EHAM_A1_APP",
+      "unit": "EHAM_APP",
+      "frequency": "118.405",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "EHAM_A2_APP",
+      "unit": "EHAM_APP",
+      "frequency": "126.680",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "EHAM_TWR",
+      "unit": "EHAM_TWR",
+      "frequency": "119.230",
+      "roles": ["tower"]
+    },
+    {
+      "call_sign": "EHLE_APP",
+      "unit": "EHLE_APP",
+      "frequency": "134.530",
+      "roles": ["feeder", "final", "departure"]
+    }
+  ],
+  "zones": [
+    {
+      "sector": "EHAMCTR",
+      "kind": "CTR",
+      "airport": "EHAM"
     }
   ]
 }

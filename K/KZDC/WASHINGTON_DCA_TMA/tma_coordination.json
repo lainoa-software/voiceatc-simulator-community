@@ -144,6 +144,55 @@
       "departs": ["KDCA"],
       "fix": ["REBLL"],
       "level": "F230"
+    },
+    {
+      "name": "KDCA_J_TO_V",
+      "from": "KDCA_J_APP",
+      "to": "KDCA_V_APP",
+      "arrives": ["KDCA"],
+      "level": "A050"
+    },
+    {
+      "name": "KDCA_D_TO_V",
+      "from": "KDCA_D_APP",
+      "to": "KDCA_V_APP",
+      "arrives": ["KDCA"],
+      "level": "A050"
+    },
+    {
+      "name": "KDCA_DEP_DEFAULT",
+      "from": "KDCA_APP",
+      "to": "KZDC_CTR",
+      "departs": ["KDCA"],
+      "level": "A190"
+    },
+    {
+      "name": "KIAD_INBOUND",
+      "from": "KZDC_CTR",
+      "to": "KIAD_APP",
+      "arrives": ["KIAD"],
+      "level": "A120"
+    },
+    {
+      "name": "KIAD_OUTBOUND",
+      "from": "KIAD_APP",
+      "to": "KZDC_CTR",
+      "departs": ["KIAD"],
+      "level": "A190"
+    },
+    {
+      "name": "KBWI_INBOUND",
+      "from": "KZDC_CTR",
+      "to": "KBWI_APP",
+      "arrives": ["KBWI"],
+      "level": "A110"
+    },
+    {
+      "name": "KBWI_OUTBOUND",
+      "from": "KBWI_APP",
+      "to": "KZDC_CTR",
+      "departs": ["KBWI"],
+      "level": "A190"
     }
   ]
 }

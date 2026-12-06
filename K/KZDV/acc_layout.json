@@ -1,0 +1,17 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZDV_CTR": {
+      "1": {
+        "positions": {
+          "KZDV_21_CTR": ["KZDV21"],
+          "KZDV_06_CTR": ["KZDV06"],
+          "KZDV_41_CTR": ["KZDV41"],
+          "KZDV_07_CTR": ["KZDV07"],
+          "KZDV_16_CTR": ["KZDV16"],
+          "KZDV_61_CTR": ["KZDV61"]
+        }
+      }
+    }
+  }
+}

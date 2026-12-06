@@ -182,6 +182,45 @@ class TmaCheckerTests(unittest.TestCase):
         self.assertEqual([], MODULE.check_bundle(BARCELONA))
         self.assertEqual([], MODULE.check_bundle(MADRID))
 
+    def test_every_warning_case_matches_in_order(self) -> None:
+        block = CORPUS["warning_cases"]
+        self.assertGreater(len(block["cases"]), 0)
+        for case in block["cases"]:
+            got = MODULE.warnings(
+                block["defs"], case["layout"], case["coordination"],
+                block["sector_catalog"], case["sector_volumes"],
+            )
+            self.assertEqual(case["expect"], [p.message(block["bundle_key"]) for p in got], case["name"])
+
+    def test_a_bundle_with_two_flows_at_one_level_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            palma = REPO_ROOT / "L" / "LE" / "LECB" / "LECP" / "PALMA_TMA"
+            bundle = Path(tmp_dir) / "L" / "LE" / "LECB" / "LECP" / "PALMA_TMA"
+            shutil.copytree(palma, bundle)
+            self.assertEqual([], MODULE.check_bundle_warnings(bundle))
+            coord = json.loads((bundle / "tma_coordination.json").read_text(encoding="utf-8"))
+            row = next(r for r in coord["agreements"] if r["name"] == "LEIB_ARR_RUXET")
+            row["departs"] = row.pop("arrives")
+            row["from"], row["to"] = row["to"], row["from"]
+            (bundle / "tma_coordination.json").write_text(json.dumps(coord), encoding="utf-8")
+            self.assertEqual(
+                ['PALMA_TMA/tma_coordination.json: agreements "LEPA_ARR_RUXET_ENTRY" and "LEIB_ARR_RUXET" '
+                 "meet at RUXET at the same level; give each flow its own level."],
+                MODULE.check_bundle_warnings(bundle),
+            )
+
+    def test_live_tma_bundles_have_no_warnings(self) -> None:
+        """A shared agreement level or two sectors worked together over the same air fails here, before release."""
+        checked = 0
+        found: list[str] = []
+        for layout in sorted(REPO_ROOT.rglob("tma_layout.json")):
+            if any(part.startswith(".") or part in ("tests", "release") for part in layout.relative_to(REPO_ROOT).parts):
+                continue
+            checked += 1
+            found.extend(MODULE.check_bundle_warnings(layout.parent))
+        self.assertGreaterEqual(checked, 100)
+        self.assertEqual([], found)
+
     def test_live_acc_bundles_pass(self) -> None:
         checked = 0
         for acc_defs in sorted(REPO_ROOT.rglob("acc_definitions.json")):
@@ -695,6 +734,23 @@ class TmaCheckerTests(unittest.TestCase):
                 MODULE.check_bundle(bundle),
             )
 
+    def test_preferred_must_be_a_boolean(self) -> None:
+        defs = {
+            "schema": 3,
+            "units": [{"id": "ZZAA_APP", "call_sign": "Alpha Approach", "services": ["approach_radar"]}],
+            "positions": [{"call_sign": "ZZAA_APP", "unit": "ZZAA_APP", "frequency": "119.100"}],
+        }
+
+        def layout_with(preferred: object) -> dict:
+            entry = {"positions": {"ZZAA_APP": ["ZZAA_CORE"]}, "airports": ["ZZAA"], "preferred": preferred}
+            return {"schema": 3, "configurations": {"ZZAA_APP": {"8AN": entry}}}
+
+        self.assertEqual([], MODULE.check(defs, layout_with(True), "ZZ_TMA", {"ZZAA_CORE"}, [], [], None, {}))
+        problems = MODULE.check(defs, layout_with("yes"), "ZZ_TMA", {"ZZAA_CORE"}, [], [], None, {})
+        self.assertEqual(
+            [("TMA_FIELD_SHAPE", "configurations.ZZAA_APP.8AN.preferred")], [(p.code, p.where) for p in problems]
+        )
+
     def test_acc_configurations_valid_and_invalid_links(self) -> None:
         acc_units = [
             {"id": "ZZCC_CTR", "call_sign": "Zed Control", "services": ["center"]},
@@ -798,7 +854,7 @@ class TmaCheckerTests(unittest.TestCase):
         self.assertEqual([("TMA_UNKNOWN_KEY", "configurations.ZZCC_R1_CTR.8A")], [(p.code, p.where) for p in acc_problems])
         self.assertEqual(
             'ZZCC/acc_layout.json configurations.ZZCC_R1_CTR.8A: unknown field "acc_configurations". '
-            'Allowed here: airports, positions, valid_for_runways.',
+            'Allowed here: airports, positions, preferred, valid_for_runways.',
             acc_problems[0].message("ZZCC"),
         )
 

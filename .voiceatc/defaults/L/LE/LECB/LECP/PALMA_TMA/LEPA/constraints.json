@@ -1,0 +1,17 @@
+{
+  "airport": "LEPA",
+  "approach_speeds": [
+    {
+      "dist": 12,
+      "ias": "200-"
+    },
+    {
+      "dist": 9,
+      "ias": "180-"
+    },
+    {
+      "dist": 4,
+      "ias": "160-"
+    }
+  ]
+}

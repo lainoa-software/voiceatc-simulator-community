@@ -38,6 +38,13 @@
           "status": "ok"
         }
       },
+      "EDDF_EDDH": {
+        "ef3084f3": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
       "EDDF_LIPZ": {
         "36753612": {
           "checked_airac": "2612",
@@ -47,6 +54,13 @@
       },
       "EDDF_RKSI": {
         "948a9e66": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
+      "EDDH_EDDF": {
+        "d4ee5eb3": {
           "checked_airac": "2612",
           "reasons": [],
           "status": "ok"
@@ -5053,7 +5067,7 @@
       }
     }
   },
-  "generated_at": "2026-11-30T09:49:47Z",
+  "generated_at": "2026-12-06T08:50:21Z",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 1
 }

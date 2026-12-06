@@ -1,0 +1,38 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZSE_CTR": {
+      "1": {
+        "positions": {
+          "KZSE_01_CTR": ["KZSE01"],
+          "KZSE_02_CTR": ["KZSE02"],
+          "KZSE_03_CTR": ["KZSE03"],
+          "KZSE_04_CTR": ["KZSE04"],
+          "KZSE_05_CTR": ["KZSE05"],
+          "KZSE_06_CTR": ["KZSE06"],
+          "KZSE_07_CTR": ["KZSE07"],
+          "KZSE_08_CTR": ["KZSE08"],
+          "KZSE_09_CTR": ["KZSE09"],
+          "KZSE_10_CTR": ["KZSE10"],
+          "KZSE_11_CTR": ["KZSE11"],
+          "KZSE_12_CTR": ["KZSE12"],
+          "KZSE_13_CTR": ["KZSE13"],
+          "KZSE_14_CTR": ["KZSE14"],
+          "KZSE_15_CTR": ["KZSE15"],
+          "KZSE_16_CTR": ["KZSE16"],
+          "KZSE_18_CTR": ["KZSE18"],
+          "KZSE_30_CTR": ["KZSE30"],
+          "KZSE_31_CTR": ["KZSE31"],
+          "KZSE_32_CTR": ["KZSE32"],
+          "KZSE_34_CTR": ["KZSE34"],
+          "KZSE_35_CTR": ["KZSE35"],
+          "KZSE_36_CTR": ["KZSE36"],
+          "KZSE_42_CTR": ["KZSE42"],
+          "KZSE_46_CTR": ["KZSE46"],
+          "KZSE_47_CTR": ["KZSE47"],
+          "KZSE_48_CTR": ["KZSE48"]
+        }
+      }
+    }
+  }
+}

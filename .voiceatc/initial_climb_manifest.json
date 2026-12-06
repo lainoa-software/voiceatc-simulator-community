@@ -1,0 +1,397 @@
+{
+  "airports": {
+    "EDDB": {
+      "repo_path": "E/ED/EDWW/BERLIN_TMA/EDDB/initial_climb.json",
+      "sha256": "a00039d15a2a4e498f0a2b46831f765c271bc30451d53ec51f6ad2637e4b95e0",
+      "size_bytes": 250
+    },
+    "EDDF": {
+      "repo_path": "E/ED/EDGG/FRANKFURT_MAIN_TMA/EDDF/initial_climb.json",
+      "sha256": "cfa3261de70466d9dcdc41ef889e01dd77fe25ad50f733655b96b7b1d65d54fa",
+      "size_bytes": 1197
+    },
+    "EDDG": {
+      "repo_path": "E/ED/EDGG/MUENSTER_OSNABRUECK_TMA/EDDG/initial_climb.json",
+      "sha256": "d60962df8a558c34a3cd5adc258cd4f2dfa36fe65fdeb853218049db5ad3dde7",
+      "size_bytes": 88
+    },
+    "EDDH": {
+      "repo_path": "E/ED/EDWW/HAMBURG_TMA/EDDH/initial_climb.json",
+      "sha256": "068dbad5a3eccb3cccf1473f5819fc4b6345ec45e508beda56d390646b2c85ef",
+      "size_bytes": 88
+    },
+    "EDDK": {
+      "repo_path": "E/ED/EDGG/KOELN_TMA/EDDK/initial_climb.json",
+      "sha256": "8f0b4ee90df0193c98caa10c93268d364215a3e3b08d6b341828b9cf500de3d8",
+      "size_bytes": 88
+    },
+    "EDDL": {
+      "repo_path": "E/ED/EDGG/DUESSELDORF_TMA/EDDL/initial_climb.json",
+      "sha256": "54ab7ffadfa6e27a45ea09736b6b1c83bf07235a856e4f15f243db3e3dab8be3",
+      "size_bytes": 88
+    },
+    "EDDM": {
+      "repo_path": "E/ED/EDMM/EDDM_TMA/EDDM/initial_climb.json",
+      "sha256": "19f838c332cfc61e31d88bdaedf8a23f089f3369de406a48dca9225d02f37350",
+      "size_bytes": 88
+    },
+    "EDDN": {
+      "repo_path": "E/ED/EDMM/EDDN_TMA/EDDN/initial_climb.json",
+      "sha256": "9c291249beb7f7e7ebb6de97a46b431357e65563362fe93b341480929f96750f",
+      "size_bytes": 298
+    },
+    "EDDR": {
+      "repo_path": "E/ED/EDGG/HAHN_TMA/EDDR/initial_climb.json",
+      "sha256": "43c82648dfccf2a39d5f2ead515759d8e29a76107b45a06e7b5753e86b8849fe",
+      "size_bytes": 248
+    },
+    "EDDS": {
+      "repo_path": "E/ED/EDGG/STUTTGART_TMA/EDDS/initial_climb.json",
+      "sha256": "09e61221da4323d9c03cc9e38c93536aadf78bbbc132774915eb9e6e44b23f3c",
+      "size_bytes": 88
+    },
+    "EDDV": {
+      "repo_path": "E/ED/EDWW/HANNOVER_TMA/EDDV/initial_climb.json",
+      "sha256": "f986853d59f644cd0767a8f02edcd071ff300fd9d3708efdcaf64ddd78558eb2",
+      "size_bytes": 88
+    },
+    "EDDW": {
+      "repo_path": "E/ED/EDWW/BREMEN_TMA/EDDW/initial_climb.json",
+      "sha256": "82a2b075ec1055b2039d8df2151ba864a0ee3b5b396e006527d7b0d696a4b147",
+      "size_bytes": 88
+    },
+    "EDFH": {
+      "repo_path": "E/ED/EDGG/HAHN_TMA/EDFH/initial_climb.json",
+      "sha256": "798fdbb6d0f93ec40402b2aec0c4bb314137b9a5de63029ee95934a39b1a4923",
+      "size_bytes": 180
+    },
+    "EDLN": {
+      "repo_path": "E/ED/EDGG/DUESSELDORF_TMA/EDLN/initial_climb.json",
+      "sha256": "566af49295ccbde26179a66129383d49f08882a96cbf9759e2506e382984877d",
+      "size_bytes": 88
+    },
+    "EDLP": {
+      "repo_path": "E/ED/EDGG/PADERBORN_LIPPSTADT_TMA/EDLP/initial_climb.json",
+      "sha256": "4270e0203b397de0476b5717351e4e192c19b3df82c63b49fad0713f482f92cd",
+      "size_bytes": 88
+    },
+    "EDLV": {
+      "repo_path": "E/ED/EDGG/DUESSELDORF_TMA/EDLV/initial_climb.json",
+      "sha256": "b5c84568634155873d1842bce973f61a38d3663ebc5c007eaa57272c14166139",
+      "size_bytes": 88
+    },
+    "EDLW": {
+      "repo_path": "E/ED/EDGG/PADERBORN_LIPPSTADT_TMA/EDLW/initial_climb.json",
+      "sha256": "5328a7f4159b7d4a0f834098cef31c89c87bba29881b6b8eff064f00d668b0f4",
+      "size_bytes": 88
+    },
+    "EDSB": {
+      "repo_path": "E/ED/EDGG/STUTTGART_TMA/EDSB/initial_climb.json",
+      "sha256": "7161be24dce28d7dbc56232f7acb0b12af6c5fe5985d17a502457a4279f73226",
+      "size_bytes": 88
+    },
+    "EDTL": {
+      "repo_path": "E/ED/EDGG/STUTTGART_TMA/EDTL/initial_climb.json",
+      "sha256": "f5e897540c1b0587ac02393209bea6b457fbd265d9a76bb6c833326a7b1f8a73",
+      "size_bytes": 180
+    },
+    "EDVE": {
+      "repo_path": "E/ED/EDWW/HANNOVER_TMA/EDVE/initial_climb.json",
+      "sha256": "220bbe05af040a7565e0cff2bbf29430183a8c63287c69c116c1deb91438710c",
+      "size_bytes": 88
+    },
+    "EGLL": {
+      "repo_path": "E/EG/EGTT/LONDON_TMA/EGLL/initial_climb.json",
+      "sha256": "3078d0f8ad955f4178114e69812b81cdda78164dba4a14c50df48e5b7a0f2aef",
+      "size_bytes": 88
+    },
+    "EHAM": {
+      "repo_path": "E/EH/EHAA/AMSTERDAM_TMA/EHAM/initial_climb.json",
+      "sha256": "52fba1c56bd6591844984f47f8fab081d98d55766d830166fbe6aadbb08ebbb6",
+      "size_bytes": 88
+    },
+    "EKAH": {
+      "repo_path": "E/EK/EKDK/AARHUS_TMA/EKAH/initial_climb.json",
+      "sha256": "539e9a5a2772743e7f2fcb64eee4619e8c5230f0bfed19564e1526af38f01c13",
+      "size_bytes": 88
+    },
+    "EKBI": {
+      "repo_path": "E/EK/EKDK/BILLUND_TMA/EKBI/initial_climb.json",
+      "sha256": "fc4146c2df0c27f4291fb63d256dc44c64daf98a4b5951a2cf867bdcfb2874da",
+      "size_bytes": 88
+    },
+    "EKCH": {
+      "repo_path": "E/EK/EKDK/COPENHAGEN_TMA/EKCH/initial_climb.json",
+      "sha256": "f16075247e283c4a1bf10382cd5143e66e14b0d949391d831a58c46ef80c3cf9",
+      "size_bytes": 500
+    },
+    "EKKA": {
+      "repo_path": "E/EK/EKDK/KARUP_TMA/EKKA/initial_climb.json",
+      "sha256": "38a5afbc3ea67fbd9af021cf04742eb9270565e0b9c01e9b4b49f6f669d7ae3d",
+      "size_bytes": 89
+    },
+    "EKRN": {
+      "repo_path": "E/EK/EKDK/BORNHOLM_TMA/EKRN/initial_climb.json",
+      "sha256": "de7fef9eee29e78ededf516cc121b9b6c7e52271729fc20770b68f900ea5ffb0",
+      "size_bytes": 88
+    },
+    "EKSP": {
+      "repo_path": "E/EK/EKDK/SKRYDSTRUP_TMA/EKSP/initial_climb.json",
+      "sha256": "85c04f63cacae9f7212b157cbf3a660492928b8c01c55c6e88f6bbeaf426b013",
+      "size_bytes": 88
+    },
+    "EKYT": {
+      "repo_path": "E/EK/EKDK/AALBORG_TMA/EKYT/initial_climb.json",
+      "sha256": "e53bc3b08c4e3fbe230e6b753c8d9070082e0c777c59bd4bdf837a9d9025bd51",
+      "size_bytes": 89
+    },
+    "ENGM": {
+      "repo_path": "E/EN/ENOR/ENOS/OSLO_TMA/ENGM/initial_climb.json",
+      "sha256": "380310a608f0b75fa1faf9b9c253eade645596af66e8838e8a25b0f1e1251618",
+      "size_bytes": 88
+    },
+    "ESSA": {
+      "repo_path": "E/ES/ESAA/ESOS_Y/ESOS_APP/ESSA/initial_climb.json",
+      "sha256": "1384f09d68d8c6fc76800f30c5435bad981bb3beb82077bfd003936b095fec0c",
+      "size_bytes": 88
+    },
+    "ESSB": {
+      "repo_path": "E/ES/ESAA/ESOS_Y/ESOS_APP/ESSB/initial_climb.json",
+      "sha256": "3303bfe715c897f7cbb8492baac10ddb81d891f777b81e6ad0d01a4c4a98cdef",
+      "size_bytes": 88
+    },
+    "KATL": {
+      "repo_path": "K/KZTL/ATLANTA_TMA/KATL/initial_climb.json",
+      "sha256": "be015b0b2aea8c16fa21971dfb38d7aa8801d178a0b319cc47cedd337358fa1c",
+      "size_bytes": 179
+    },
+    "KBOS": {
+      "repo_path": "K/KZBW/BOSTON_TMA/KBOS/initial_climb.json",
+      "sha256": "b2e6a57b4f903dae21f91cc4f606a0d98257642e82bb7b4087be5a13574a29e6",
+      "size_bytes": 180
+    },
+    "KDCA": {
+      "repo_path": "K/KZDC/WASHINGTON_DCA_TMA/KDCA/initial_climb.json",
+      "sha256": "cd148630356699dff926686c79e596d27dc19d9db728e9d171df37b0d0cd479f",
+      "size_bytes": 88
+    },
+    "KDEN": {
+      "repo_path": "K/KZDV/DENVER_TMA/KDEN/initial_climb.json",
+      "sha256": "b29c29182b948ea5012a59dbb1775e5177061d48126a3bc0ff987fd1bc6a0786",
+      "size_bytes": 89
+    },
+    "KDFW": {
+      "repo_path": "K/KZFW/DFW_TMA/KDFW/initial_climb.json",
+      "sha256": "8525906ce3274d86512879a417c5fb3cfa2f549572b6bb607f0d43f627000528",
+      "size_bytes": 89
+    },
+    "KJFK": {
+      "repo_path": ".voiceatc/defaults/K/KZNY/JFK_TMA/KJFK/initial_climb.json",
+      "sha256": "bd98297d07b0916c278f709a7cf47249f3e9a24ae13d20f148608fd665bf5bae",
+      "size_bytes": 366
+    },
+    "KLAX": {
+      "repo_path": "K/KZLA/LAX_TMA/KLAX/initial_climb.json",
+      "sha256": "63fbb2f49436839442982c6b8ca3219fbf1f43cb2fb9560e003f166962a70e34",
+      "size_bytes": 272
+    },
+    "KMDW": {
+      "repo_path": "K/KZAU/CHICAGO_MDW_TMA/KMDW/initial_climb.json",
+      "sha256": "4c258564254c5f115ee75c1ea565b33a5d477abe7912a9aca5036318197cfd4f",
+      "size_bytes": 152
+    },
+    "KMKE": {
+      "repo_path": "K/KZAU/MILWAUKEE_TMA/KMKE/initial_climb.json",
+      "sha256": "1d987fea246b01f8b45f01ca3f52dc18423d36e291c4b22586a346de7a244968",
+      "size_bytes": 290
+    },
+    "KORD": {
+      "repo_path": "K/KZAU/CHICAGO_ORD_TMA/KORD/initial_climb.json",
+      "sha256": "fc905b1c4b9e83bbda7e6731369fc759e841e258e8ee54c0878b0760a9c4ad74",
+      "size_bytes": 88
+    },
+    "KSEA": {
+      "repo_path": "K/KZSE/SEATTLE_TMA/KSEA/initial_climb.json",
+      "sha256": "a3a93cbc636f9e6795b186f76bcd9de79a4637a9be2e253c2cfcfd1675105fa3",
+      "size_bytes": 201
+    },
+    "KSFO": {
+      "repo_path": "K/KZOA/SFO_TMA/KSFO/initial_climb.json",
+      "sha256": "0f236696fecffdc08589e75479013ef139a1e772b346185e1e7e422af0fca3ba",
+      "size_bytes": 88
+    },
+    "LEBL": {
+      "repo_path": "L/LE/LECB/LECB_W/BARCELONA_TMA/LEBL/initial_climb.json",
+      "sha256": "e08d389b117f96c581c03f21eb96c2230d480e2312444e41ae5edf09732f6198",
+      "size_bytes": 88
+    },
+    "LEIB": {
+      "repo_path": "L/LE/LECB/LECP/PALMA_TMA/LEIB/initial_climb.json",
+      "sha256": "af822ba9f2cc2b5ede512ac448c479d4229708146b64e30699de2cb2e56f47de",
+      "size_bytes": 213
+    },
+    "LEMD": {
+      "repo_path": "L/LE/LECM/LECM_R2/MADRID_TMA/LEMD/initial_climb.json",
+      "sha256": "094bc9737765c00ab2644ea4156e34a6144c711af80acc6991d1a483c5dbc3f7",
+      "size_bytes": 89
+    },
+    "LEMH": {
+      "repo_path": "L/LE/LECB/LECP/PALMA_TMA/LEMH/initial_climb.json",
+      "sha256": "e578fe8c54f469fe936e4182ccf7220a4d4df9e2c81c5458cb21a60e191ad57b",
+      "size_bytes": 88
+    },
+    "LEPA": {
+      "repo_path": "L/LE/LECB/LECP/PALMA_TMA/LEPA/initial_climb.json",
+      "sha256": "1e6632be0c80db32268d1f8c3162bf2f512baba0549d5fecc873ab76224d7ef7",
+      "size_bytes": 1118
+    },
+    "LFPG": {
+      "repo_path": "L/LF/LFFF/PARIS_TMA/LFPG/initial_climb.json",
+      "sha256": "f8ccb5e35555e933645b51fc6d0f7aef293ebda388277a6c12f5f15462346e6f",
+      "size_bytes": 3144
+    },
+    "LIRF": {
+      "repo_path": "L/LI/LIRR/ROME_TMA/LIRF/initial_climb.json",
+      "sha256": "8fa56afef3423bc6f81ffc98ff0cc85803023179b543ebc9313f9419cc462997",
+      "size_bytes": 88
+    },
+    "LOWW": {
+      "repo_path": ".voiceatc/defaults/L/LO/LOVV/VIENNA_TMA/LOWW/initial_climb.json",
+      "sha256": "983a223e4058ed825d88c3d7a535628c6f92cc07a5f3158e58f43c02af930d81",
+      "size_bytes": 88
+    },
+    "LPPR": {
+      "repo_path": "L/LP/LPPC/PORTO_TMA/LPPR/initial_climb.json",
+      "sha256": "227b08a762984c5f506f26358683d214f9cc34b9647f25caaf8c837567bc050a",
+      "size_bytes": 89
+    },
+    "LPPT": {
+      "repo_path": "L/LP/LPPC/LISBOA_TMA/LPPT/initial_climb.json",
+      "sha256": "134f3189c3e7face98ea065ffeec4bfe2f47355c71dc5f68911e8029ed3065f2",
+      "size_bytes": 89
+    },
+    "LSZH": {
+      "repo_path": "L/LS/LSAS/ZURICH_TMA/LSZH/initial_climb.json",
+      "sha256": "410d28db426d1534d8517539f820c78d13ee4835a7405f920d5953340d92fd6f",
+      "size_bytes": 88
+    },
+    "LTFM": {
+      "repo_path": "L/LT/LTBB/ISTANBUL_TMA/LTFM/initial_climb.json",
+      "sha256": "edb6bea9b109e992b406327d176c1a41f1e15ea5f66be41ff3b9e6b34e820991",
+      "size_bytes": 500
+    },
+    "RCSS": {
+      "repo_path": "R/RC/RCAA/TAIPEI_TMA/SONGSHAN_APP/RCSS/initial_climb.json",
+      "sha256": "8e2b04fd7a15eb422f12fd070113254153c208f83c87bfad1d1eda0de066ce4c",
+      "size_bytes": 88
+    },
+    "RCTP": {
+      "repo_path": "R/RC/RCAA/TAIPEI_TMA/TAOYUAN_APP/RCTP/initial_climb.json",
+      "sha256": "f92b38657ee7ce9fb31223fc837ed3fa53b3c1316d3ac6ec3ee84f3ebe66dc9e",
+      "size_bytes": 88
+    },
+    "RJTT": {
+      "repo_path": "R/RJ/RJJJ/Tokyo_TMA/RJTT/initial_climb.json",
+      "sha256": "81713083b326e512709c7bc5b4b60f3ba0a34d8aa435809f1f4a31844f7e9446",
+      "size_bytes": 395
+    },
+    "RKJJ": {
+      "repo_path": "R/RK/RKRR/GWANGJU_TMA/GWANGJU_APP/RKJJ/initial_climb.json",
+      "sha256": "791a96a305ed6e08291900275eeec42e17d8c79e1f41af53666feb444a675b0a",
+      "size_bytes": 150
+    },
+    "RKNW": {
+      "repo_path": "R/RK/RKRR/WONJU_TMA/RKNW/initial_climb.json",
+      "sha256": "7a3b3c266f5ecfc2b2c67e62ce7744dae524f6e71a5f45babf8a7afd6aed6261",
+      "size_bytes": 151
+    },
+    "RKPC": {
+      "repo_path": "R/RK/RKRR/JEJU_TMA/JEJU_APP/RKPC/initial_climb.json",
+      "sha256": "d4242d413023f7efa3f204e60941c87440276500fe0b777abd875f9973681613",
+      "size_bytes": 221
+    },
+    "RKPD": {
+      "repo_path": "R/RK/RKRR/JEJU_TMA/JEONGSEOK_APP/RKPD/initial_climb.json",
+      "sha256": "cf743b9e0199c66b17495f1438da9050ab9a0233cbd17983b2ea16864834a8d9",
+      "size_bytes": 222
+    },
+    "RKPK": {
+      "repo_path": "R/RK/RKRR/GIMHAE_TMA/RKPK/initial_climb.json",
+      "sha256": "d73b663764484a2dac59529d0a0ff76b6bf9bf9de5f093ec356e5f0458032c14",
+      "size_bytes": 222
+    },
+    "RKPS": {
+      "repo_path": "R/RK/RKRR/SACHEON_TMA/SACHEON_APP/RKPS/initial_climb.json",
+      "sha256": "fe08a81efdb46e640155ec6447d3ca0b9d5a7bcbfd985a648ef87deae08d0039",
+      "size_bytes": 150
+    },
+    "RKPU": {
+      "repo_path": "R/RK/RKRR/POHANG_TMA/ULSAN_APP/RKPU/initial_climb.json",
+      "sha256": "eb4ab1b707d0597e9b4e73686f772def55847c2af1d683407daf4bda50a186ae",
+      "size_bytes": 499
+    },
+    "RKSI": {
+      "repo_path": "R/RK/RKRR/INCHEON_TMA/INCHEON_APP/RKSI/initial_climb.json",
+      "sha256": "32f4f1e12f07427a00f3e40680350fff529315696698895005931eda279edc5b",
+      "size_bytes": 250
+    },
+    "RKSM": {
+      "repo_path": "R/RK/RKRR/INCHEON_TMA/SEOUL_AB_APP/RKSM/initial_climb.json",
+      "sha256": "4d1d13113dd472af082039475f91e2d6867b447a9d03af6d931498253a1960dd",
+      "size_bytes": 222
+    },
+    "RKTN": {
+      "repo_path": "R/RK/RKRR/DAEGU_TMA/RKTN/initial_climb.json",
+      "sha256": "cfd7c30766075f81d320923e779241e9ac52abdf4cbaab6b25c089eb5f7bd436",
+      "size_bytes": 222
+    },
+    "RKTU": {
+      "repo_path": "R/RK/RKRR/JUNGWON_TMA/RKTU/initial_climb.json",
+      "sha256": "84ca74079b3353add19604d93efaab38513654ead86936851767fbb1b525fabf",
+      "size_bytes": 222
+    },
+    "VABB": {
+      "repo_path": "V/VA/VABF/MUMBAI_TMA/VABB/initial_climb.json",
+      "sha256": "9c36a26ecd3d8cf71f8d55892f5706ad2053a9a03c343b9743976c852069b6c9",
+      "size_bytes": 88
+    },
+    "VHHH": {
+      "repo_path": "V/VH/VHHK/HONGKONG_TMA/VHHH/initial_climb.json",
+      "sha256": "d1b894559bf149eebd46be708e683648e79bb299989ce5db27c4a508bbdb5029",
+      "size_bytes": 88
+    },
+    "VTBD": {
+      "repo_path": "V/VT/VTBB/Bangkok_TMA/VTBD/initial_climb.json",
+      "sha256": "601d67c31d28c5adeef516747c4ab429db6c44ac3e763fd22fd10a513304caf1",
+      "size_bytes": 250
+    },
+    "VTBS": {
+      "repo_path": "V/VT/VTBB/Bangkok_TMA/VTBS/initial_climb.json",
+      "sha256": "520ed0ad27d3a8418a325d6f393cfc23c1957c4e4bd800e631ba53442a4a0041",
+      "size_bytes": 88
+    },
+    "WMKK": {
+      "repo_path": "W/WM/WMFC/Kuala_Lumpur_TMA/WMKK/initial_climb.json",
+      "sha256": "074882acc81e769cdbabc16c9c24eb9f193a1270953872bb151a4d61ac33d8d9",
+      "size_bytes": 388
+    },
+    "WSSS": {
+      "repo_path": "W/WS/WSJC/Singapore_TMA/WSSS/initial_climb.json",
+      "sha256": "4eef16ef3e2b8340e4cc383a08cec4b1c7bf236a332b7cd283846156a58412ba",
+      "size_bytes": 88
+    },
+    "YMML": {
+      "repo_path": "Y/YM/YMMM/MELBOURNE_TMA/YMML/initial_climb.json",
+      "sha256": "8f3a65ec07208742cbae88138daae59940163b354837ddd0b38203d17c947c77",
+      "size_bytes": 88
+    },
+    "YSSY": {
+      "repo_path": "Y/YM/YMMM/SYDNEY_TMA/YSSY/initial_climb.json",
+      "sha256": "417da51253bd24b6041487385fd89835a69e513996d80ab3889dcfcee3f159a3",
+      "size_bytes": 88
+    }
+  },
+  "published_at": "2026-12-06T08:50:31Z",
+  "repo": "lainoa-software/voiceatc-simulator-community",
+  "schema_version": 1
+}

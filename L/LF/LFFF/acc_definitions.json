@@ -6,30 +6,13 @@
       "call_sign": "Paris Control",
       "services": ["center"],
       "unassigned_frequencies": [
-        "120.955",
-        "118.230",
-        "118.725",
         "118.885",
-        "122.575",
         "122.615",
-        "124.630",
-        "124.850",
-        "125.080",
         "125.455",
         "125.965",
-        "127.080",
         "127.305",
         "127.560",
-        "128.105",
-        "128.140",
-        "128.275",
-        "128.875",
-        "129.005",
         "129.150",
-        "131.065",
-        "131.180",
-        "131.255",
-        "132.100",
         "132.185",
         "132.265",
         "132.380",
@@ -45,11 +28,119 @@
         "134.335",
         "134.410",
         "135.405",
-        "135.550",
         "135.965",
         "136.750"
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "LFFF_TN_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "135.550",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_TP_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "128.875",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_TE_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "128.105",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_TM_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "131.180",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_TL_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "120.955",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_DG_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "124.630",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_TH_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "124.850",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_AO_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "125.080",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_AR_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "132.100",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_RT_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "122.575",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_LOT_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "118.725",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_DODG_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "127.080",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_UZ_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "131.255",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_UK_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "129.005",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_AP_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "131.065",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_UP_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "118.230",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_US_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "128.140",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "LFFF_PAR_CTR",
+      "unit": "LFFF_CTR",
+      "frequency": "128.275",
+      "roles": ["center"]
+    }
+  ]
 }

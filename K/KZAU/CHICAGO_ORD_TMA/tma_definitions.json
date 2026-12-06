@@ -5,7 +5,7 @@
       "id": "KORD_APP",
       "call_sign": "Chicago Approach",
       "services": ["approach_radar"],
-      "unassigned_frequencies": ["124.350", "125.700", "133.625"]
+      "unassigned_frequencies": ["133.625"]
     },
     {
       "id": "KORD_TWR",
@@ -23,13 +23,113 @@
         "132.700",
         "133.000"
       ]
+    },
+    {
+      "id": "KRFD_APP",
+      "call_sign": "Rockford Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "KSBN_APP",
+      "call_sign": "South Bend Approach",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "KAZO_APP",
+      "call_sign": "Great Lakes Approach",
+      "services": ["approach_radar"]
     }
   ],
   "positions": [
     {
       "call_sign": "KORD_APP",
       "unit": "KORD_APP",
-      "frequency": "119.000"
+      "frequency": "119.000",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KORD_FARMM_APP",
+      "unit": "KORD_APP",
+      "frequency": "135.025",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KORD_KUBBS_APP",
+      "unit": "KORD_APP",
+      "frequency": "125.700",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KORD_PLANO_APP",
+      "unit": "KORD_APP",
+      "frequency": "135.075",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KORD_OKK_APP",
+      "unit": "KORD_APP",
+      "frequency": "118.925",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KORD_F_APP",
+      "unit": "KORD_APP",
+      "frequency": "124.350",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "KORD_H_APP",
+      "unit": "KORD_APP",
+      "frequency": "132.175",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "KORD_Z_APP",
+      "unit": "KORD_APP",
+      "frequency": "119.000",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "KORD_N_DEP",
+      "unit": "KORD_APP",
+      "frequency": "134.400",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "KORD_S_DEP",
+      "unit": "KORD_APP",
+      "frequency": "126.625",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "KORD_W_DEP",
+      "unit": "KORD_APP",
+      "frequency": "135.275",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "KORD_E_DEP",
+      "unit": "KORD_APP",
+      "frequency": "128.575",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "KRFD_APP",
+      "unit": "KRFD_APP",
+      "frequency": "121.000",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KSBN_APP",
+      "unit": "KSBN_APP",
+      "frequency": "118.550",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KAZO_APP",
+      "unit": "KAZO_APP",
+      "frequency": "128.400",
+      "roles": ["feeder", "final", "departure"]
     }
   ]
 }

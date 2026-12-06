@@ -5,7 +5,7 @@
       "id": "KDCA_APP",
       "call_sign": "Potomac Approach",
       "services": ["approach_radar"],
-      "unassigned_frequencies": ["124.200", "124.700"]
+      "unassigned_frequencies": ["118.950", "124.200", "125.650"]
     },
     {
       "id": "KDCA_TWR",
@@ -13,13 +13,62 @@
       "services": ["tower"],
       "airport": "KDCA",
       "unassigned_frequencies": ["119.100"]
+    },
+    {
+      "id": "KIAD_APP",
+      "call_sign": "Potomac Approach",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["126.100"]
+    },
+    {
+      "id": "KBWI_APP",
+      "call_sign": "Potomac Approach",
+      "services": ["approach_radar"],
+      "unassigned_frequencies": ["119.000"]
     }
   ],
   "positions": [
     {
       "call_sign": "KDCA_APP",
       "unit": "KDCA_APP",
-      "frequency": "119.850"
+      "frequency": "119.850",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KDCA_J_APP",
+      "unit": "KDCA_APP",
+      "frequency": "119.850",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KDCA_D_APP",
+      "unit": "KDCA_APP",
+      "frequency": "128.350",
+      "roles": ["feeder"]
+    },
+    {
+      "call_sign": "KDCA_V_APP",
+      "unit": "KDCA_APP",
+      "frequency": "124.700",
+      "roles": ["final"]
+    },
+    {
+      "call_sign": "KDCA_DEP",
+      "unit": "KDCA_APP",
+      "frequency": "121.050",
+      "roles": ["departure"]
+    },
+    {
+      "call_sign": "KIAD_APP",
+      "unit": "KIAD_APP",
+      "frequency": "126.750",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "KBWI_APP",
+      "unit": "KBWI_APP",
+      "frequency": "119.700",
+      "roles": ["feeder", "final", "departure"]
     }
   ]
 }

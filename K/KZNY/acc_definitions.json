@@ -6,9 +6,7 @@
       "call_sign": "New York Center",
       "services": ["center"],
       "unassigned_frequencies": [
-        "125.325",
         "118.550",
-        "118.975",
         "119.100",
         "120.025",
         "121.125",
@@ -20,9 +18,7 @@
         "124.900",
         "125.925",
         "126.025",
-        "127.175",
         "127.725",
-        "128.300",
         "128.500",
         "128.575",
         "128.675",
@@ -30,21 +26,72 @@
         "132.150",
         "132.175",
         "132.200",
-        "132.600",
         "132.875",
         "133.050",
-        "133.150",
         "133.175",
         "133.350",
         "133.475",
-        "133.500",
         "133.525",
         "134.325",
-        "134.450",
         "134.800",
         "135.450"
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "KZNY_56",
+      "unit": "KZNY_CTR",
+      "frequency": "125.325",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZNY_66",
+      "unit": "KZNY_CTR",
+      "frequency": "128.300",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZNY_68",
+      "unit": "KZNY_CTR",
+      "frequency": "118.975",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZNY_36",
+      "unit": "KZNY_CTR",
+      "frequency": "133.150",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZNY_35",
+      "unit": "KZNY_CTR",
+      "frequency": "132.600",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZNY_51",
+      "unit": "KZNY_CTR",
+      "frequency": "134.450",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZNY_55",
+      "unit": "KZNY_CTR",
+      "frequency": "134.600",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZNY_42",
+      "unit": "KZNY_CTR",
+      "frequency": "127.175",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZNY_86",
+      "unit": "KZNY_CTR",
+      "frequency": "133.500",
+      "roles": ["center"]
+    }
+  ]
 }

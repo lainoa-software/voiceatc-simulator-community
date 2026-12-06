@@ -10,10 +10,7 @@
         "118.805",
         "119.480",
         "120.830",
-        "123.705",
-        "123.850",
         "123.980",
-        "124.880",
         "125.930",
         "128.355",
         "128.580",
@@ -22,5 +19,24 @@
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "EHAA_E_CTR",
+      "unit": "EHAA_CTR",
+      "frequency": "124.880",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EHAA_S_CTR",
+      "unit": "EHAA_CTR",
+      "frequency": "123.850",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EHAA_W_CTR",
+      "unit": "EHAA_CTR",
+      "frequency": "123.705",
+      "roles": ["center"]
+    }
+  ]
 }

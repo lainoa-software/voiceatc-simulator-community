@@ -3,7 +3,7 @@
   "agreements": [
     {
       "name": "KATL_ARR_CHPPR",
-      "from": "KZTL_CTR",
+      "from": "KZTL_05",
       "to": "KATL_APP",
       "arrives": ["KATL"],
       "fix": ["CHPPR"],
@@ -11,7 +11,7 @@
     },
     {
       "name": "KATL_ARR_GLAVN",
-      "from": "KZTL_CTR",
+      "from": "KZTL_05",
       "to": "KATL_APP",
       "arrives": ["KATL"],
       "fix": ["GLAVN"],
@@ -19,7 +19,7 @@
     },
     {
       "name": "KATL_ARR_HOBTT",
-      "from": "KZTL_CTR",
+      "from": "KZTL_04",
       "to": "KATL_APP",
       "arrives": ["KATL"],
       "fix": ["HOBTT"],
@@ -27,7 +27,7 @@
     },
     {
       "name": "KATL_ARR_JJEDI",
-      "from": "KZTL_CTR",
+      "from": "KZTL_21",
       "to": "KATL_APP",
       "arrives": ["KATL"],
       "fix": ["JJEDI"],
@@ -35,7 +35,7 @@
     },
     {
       "name": "KATL_ARR_ONDRE",
-      "from": "KZTL_CTR",
+      "from": "KZTL_16",
       "to": "KATL_APP",
       "arrives": ["KATL"],
       "fix": ["ONDRE"],
@@ -43,7 +43,7 @@
     },
     {
       "name": "KATL_ARR_OZZZI",
-      "from": "KZTL_CTR",
+      "from": "KZTL_16",
       "to": "KATL_APP",
       "arrives": ["KATL"],
       "fix": ["OZZZI"],
@@ -51,7 +51,7 @@
     },
     {
       "name": "KATL_ARR_GNDLF",
-      "from": "KZTL_CTR",
+      "from": "KZTL_04",
       "to": "KATL_APP",
       "arrives": ["KATL"],
       "fix": ["GNDLF"],
@@ -60,7 +60,7 @@
     {
       "name": "KATL_DEP_BANNG",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_21",
       "departs": ["KATL"],
       "fix": ["BANNG"],
       "level": "A140"
@@ -68,7 +68,7 @@
     {
       "name": "KATL_DEP_CUTTN",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_04",
       "departs": ["KATL"],
       "fix": ["CUTTN"],
       "level": "A140"
@@ -76,7 +76,7 @@
     {
       "name": "KATL_DEP_HAALO",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_21",
       "departs": ["KATL"],
       "fix": ["HAALO"],
       "level": "A140"
@@ -84,7 +84,7 @@
     {
       "name": "KATL_DEP_JACCC",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_16",
       "departs": ["KATL"],
       "fix": ["JACCC"],
       "level": "A140"
@@ -92,7 +92,7 @@
     {
       "name": "KATL_DEP_KAJIN",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_04",
       "departs": ["KATL"],
       "fix": ["KAJIN"],
       "level": "A140"
@@ -100,7 +100,7 @@
     {
       "name": "KATL_DEP_NASSA",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_04",
       "departs": ["KATL"],
       "fix": ["NASSA"],
       "level": "A140"
@@ -108,7 +108,7 @@
     {
       "name": "KATL_DEP_PADGT",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_38",
       "departs": ["KATL"],
       "fix": ["PADGT"],
       "level": "A140"
@@ -116,7 +116,7 @@
     {
       "name": "KATL_DEP_PENCL",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_38",
       "departs": ["KATL"],
       "fix": ["PENCL"],
       "level": "A140"
@@ -124,7 +124,7 @@
     {
       "name": "KATL_DEP_PHIIL",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_16",
       "departs": ["KATL"],
       "fix": ["PHIIL"],
       "level": "A140"
@@ -132,7 +132,7 @@
     {
       "name": "KATL_DEP_PLMMR",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_16",
       "departs": ["KATL"],
       "fix": ["PLMMR"],
       "level": "A140"
@@ -140,7 +140,7 @@
     {
       "name": "KATL_DEP_POUNC",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_04",
       "departs": ["KATL"],
       "fix": ["POUNC"],
       "level": "A140"
@@ -148,7 +148,7 @@
     {
       "name": "KATL_DEP_SMKEY",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_38",
       "departs": ["KATL"],
       "fix": ["SMKEY"],
       "level": "A140"
@@ -156,7 +156,7 @@
     {
       "name": "KATL_DEP_SMLTZ",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_21",
       "departs": ["KATL"],
       "fix": ["SMLTZ"],
       "level": "A140"
@@ -164,7 +164,7 @@
     {
       "name": "KATL_DEP_VARNM",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_38",
       "departs": ["KATL"],
       "fix": ["VARNM"],
       "level": "A140"
@@ -172,7 +172,7 @@
     {
       "name": "KATL_DEP_VRSTY",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_21",
       "departs": ["KATL"],
       "fix": ["VRSTY"],
       "level": "A140"
@@ -180,7 +180,7 @@
     {
       "name": "KATL_DEP_GAIRY",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_16",
       "departs": ["KATL"],
       "fix": ["GAIRY"],
       "level": "A140"
@@ -188,7 +188,7 @@
     {
       "name": "KATL_DEP_ZELAN",
       "from": "KATL_APP",
-      "to": "KZTL_CTR",
+      "to": "KZTL_38",
       "departs": ["KATL"],
       "fix": ["ZELAN"],
       "level": "A140"

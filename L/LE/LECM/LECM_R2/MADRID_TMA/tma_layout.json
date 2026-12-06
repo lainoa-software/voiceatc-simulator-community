@@ -30,7 +30,7 @@
       },
       "3AND": {
         "positions": {
-          "LEMDARN": ["LEMDARN", "LEMDCTR"],
+          "LEMDARN": ["LEMDARN"],
           "LEMDTEN": ["LEMDTEN"],
           "LEMDTWN": ["LEMDTWN"]
         },
@@ -45,7 +45,7 @@
       },
       "3ASD": {
         "positions": {
-          "LEMDARS": ["LEMDARS", "LEMDCTR"],
+          "LEMDARS": ["LEMDARS"],
           "LEMDTES": ["LEMDTES"],
           "LEMDTWS": ["LEMDTWS"]
         },
@@ -60,7 +60,7 @@
       },
       "4AND": {
         "positions": {
-          "LEMDAPN": ["LEMDAPN", "LEMDCTR"],
+          "LEMDAPN": ["LEMDAPN"],
           "LEMDRNN": ["LEMDRNN"],
           "LEMDRSN": ["LEMDRSN"],
           "LEMDTNN": ["LEMDTNN"]
@@ -76,7 +76,7 @@
       },
       "4ASD": {
         "positions": {
-          "LEMDAPS": ["LEMDAPS", "LEMDCTR"],
+          "LEMDAPS": ["LEMDAPS"],
           "LEMDRNS": ["LEMDRNS"],
           "LEMDRSS": ["LEMDRSS"],
           "LEMDTSS": ["LEMDTSS"]
@@ -92,7 +92,7 @@
       },
       "8AN": {
         "positions": {
-          "LEMDAWN": ["LEMDAWN", "LEMDCTR"],
+          "LEMDAWN": ["LEMDAWN"],
           "LEMDAEN": ["LEMDAEN"],
           "LEMDRWN": ["LEMDRWN"],
           "LEMDREN": ["LEMDREN"],
@@ -112,7 +112,7 @@
       },
       "8AS": {
         "positions": {
-          "LEMDAWS": ["LEMDAWS", "LEMDCTR"],
+          "LEMDAWS": ["LEMDAWS"],
           "LEMDAES": ["LEMDAES"],
           "LEMDRWS": ["LEMDRWS"],
           "LEMDRES": ["LEMDRES"],

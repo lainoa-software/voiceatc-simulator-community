@@ -1,0 +1,17 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZLA_CTR": {
+      "1": {
+        "positions": {
+          "KZLA_25": ["KZLA25"],
+          "KZLA_16": ["KZLA16"],
+          "KZLA_26": ["KZLA26"],
+          "KZLA_27": ["KZLA27"],
+          "KZLA_28": ["KZLA28"],
+          "KZLA_30": ["KZLA30"]
+        }
+      }
+    }
+  }
+}

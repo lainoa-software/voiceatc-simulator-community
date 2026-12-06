@@ -9,7 +9,6 @@
         "118.505",
         "119.030",
         "120.155",
-        "125.355",
         "126.555",
         "127.280",
         "136.130"
@@ -27,13 +26,48 @@
         "127.330",
         "136.500"
       ]
+    },
+    {
+      "id": "EDDS_APP",
+      "call_sign": "Langen Radar",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "EDDL_APP",
+      "call_sign": "Langen Radar",
+      "services": ["approach_radar"]
     }
   ],
   "positions": [
     {
       "call_sign": "EDDF_APP",
       "unit": "EDDF_APP",
-      "frequency": "120.805"
+      "frequency": "120.805",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "EDDF_N_APP",
+      "unit": "EDDF_APP",
+      "frequency": "120.805",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "EDDF_S_APP",
+      "unit": "EDDF_APP",
+      "frequency": "125.355",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "EDDS_APP",
+      "unit": "EDDS_APP",
+      "frequency": "125.050",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "EDDL_APP",
+      "unit": "EDDL_APP",
+      "frequency": "121.355",
+      "roles": ["feeder", "final", "departure"]
     }
   ]
 }

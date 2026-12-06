@@ -201,6 +201,20 @@
       "departs": ["LFPG"],
       "fix": ["LGL"],
       "level": "F190"
+    },
+    {
+      "name": "LFPG_ARR_N_FIN",
+      "from": "LFPG_N_APP",
+      "to": "LFPG_FN_APP",
+      "arrives": ["LFPG"],
+      "level": "F080"
+    },
+    {
+      "name": "LFPG_ARR_S_FIN",
+      "from": "LFPG_S_APP",
+      "to": "LFPG_FS_APP",
+      "arrives": ["LFPG"],
+      "level": "F080"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema": 3,
   "configurations": {
     "EGLL_APP": {
-      "27": {
+      "1-27": {
         "positions": {
           "EGLL_INT_APP": ["EGLLINT27"]
         },
@@ -11,7 +11,7 @@
           "EGLL": ["27"]
         }
       },
-      "09": {
+      "1-09": {
         "positions": {
           "EGLL_INT_APP": ["EGLLINT09"]
         },
@@ -20,7 +20,7 @@
           "EGLL": ["09"]
         }
       },
-      "27_SPLIT": {
+      "3-27": {
         "positions": {
           "EGLL_N_APP": ["EGLLN27"],
           "EGLL_S_APP": ["EGLLS27"],
@@ -31,7 +31,7 @@
           "EGLL": ["27"]
         }
       },
-      "09_SPLIT": {
+      "3-09": {
         "positions": {
           "EGLL_N_APP": ["EGLLN09"],
           "EGLL_S_APP": ["EGLLS09"],

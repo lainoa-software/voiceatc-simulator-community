@@ -1,0 +1,14 @@
+{
+  "schema": 3,
+  "configurations": {
+    "EHAA_CTR": {
+      "1": {
+        "positions": {
+          "EHAA_E_CTR": ["EHAAACE"],
+          "EHAA_S_CTR": ["EHAAACS"],
+          "EHAA_W_CTR": ["EHAAACW"]
+        }
+      }
+    }
+  }
+}

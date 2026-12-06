@@ -4,13 +4,78 @@
     "LEBBAPP": {
       "1": {
         "positions": {
-          "LEBBTMA": ["LEBBTMA"]
+          "LEBBAPP": ["LEBBAPP"]
         },
-        "airports": ["LEBB"],
-        "valid_for_runways": {
-          "LEBB": ["WEST", "EAST"]
+        "airports": ["LEBB", "LEXJ", "LEVT", "LESO", "LERJ", "LEPP"]
+      }
+    },
+    "LEBBTWR": {
+      "1": {
+        "positions": {
+          "LEBBTWR": ["LEBBTWR"]
+        }
+      }
+    },
+    "LEXJTWR": {
+      "1": {
+        "positions": {
+          "LEXJTWR": ["LEXJAPP", "LEXJCTR"]
+        }
+      }
+    },
+    "LEVTTWR": {
+      "1": {
+        "positions": {
+          "LEVTTWR": ["LEVTAPP", "LEVTCTR"]
+        }
+      }
+    },
+    "LESOTWR": {
+      "1": {
+        "positions": {
+          "LESOTWR": ["LESOAPP", "LESOCTR"]
+        }
+      }
+    },
+    "LERJTWR": {
+      "1": {
+        "positions": {
+          "LERJTWR": ["LERJAPP", "LERJCTR"]
+        }
+      }
+    },
+    "LEPPTWR": {
+      "1": {
+        "positions": {
+          "LEPPTWR": ["LEPPAPP", "LEPPCTR"]
         }
       }
     }
-  }
+  },
+  "runway_combinations": [
+    {
+      "id": "WEST",
+      "title": "West",
+      "airports": {
+        "LEBB": "WEST",
+        "LEXJ": "WEST",
+        "LEVT": "SOUTH",
+        "LESO": "WEST",
+        "LERJ": "WEST",
+        "LEPP": "SOUTH"
+      }
+    },
+    {
+      "id": "EAST",
+      "title": "East",
+      "airports": {
+        "LEBB": "EAST",
+        "LEXJ": "EAST",
+        "LEVT": "NORTH",
+        "LESO": "EAST",
+        "LERJ": "EAST",
+        "LEPP": "NORTH"
+      }
+    }
+  ]
 }

@@ -32,6 +32,41 @@
       "arrives": ["KBOS"],
       "fix": ["JEWIT"],
       "level": "A110"
+    },
+    {
+      "name": "KBOS_N_TO_F",
+      "from": "KBOS_N_APP",
+      "to": "KBOS_F_APP",
+      "arrives": ["KBOS"],
+      "level": "A040"
+    },
+    {
+      "name": "KBOS_S_TO_F",
+      "from": "KBOS_S_APP",
+      "to": "KBOS_F_APP",
+      "arrives": ["KBOS"],
+      "level": "A040"
+    },
+    {
+      "name": "KBOS_DEP_DEFAULT",
+      "from": "KBOS_APP",
+      "to": "KZBW_CTR",
+      "departs": ["KBOS"],
+      "level": "A140"
+    },
+    {
+      "name": "KMHT_INBOUND",
+      "from": "KZBW_CTR",
+      "to": "KMHT_APP",
+      "arrives": ["KMHT"],
+      "level": "A100"
+    },
+    {
+      "name": "KMHT_OUTBOUND",
+      "from": "KMHT_APP",
+      "to": "KZBW_CTR",
+      "departs": ["KMHT"],
+      "level": "A100"
     }
   ]
 }

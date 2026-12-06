@@ -3,7 +3,7 @@
   "agreements": [
     {
       "name": "KSEA_ARR_JAKSN",
-      "from": "KZSE_CTR",
+      "from": "KZSE_31_CTR",
       "to": "KSEA_APP",
       "arrives": ["KSEA"],
       "fix": ["JAKSN"],
@@ -11,7 +11,7 @@
     },
     {
       "name": "KSEA_ARR_RADDY",
-      "from": "KZSE_CTR",
+      "from": "KZSE_01_CTR",
       "to": "KSEA_APP",
       "arrives": ["KSEA"],
       "fix": ["RADDY"],
@@ -19,7 +19,7 @@
     },
     {
       "name": "KSEA_ARR_JAWBN",
-      "from": "KZSE_CTR",
+      "from": "KZSE_03_CTR",
       "to": "KSEA_APP",
       "arrives": ["KSEA"],
       "fix": ["JAWBN"],
@@ -27,7 +27,7 @@
     },
     {
       "name": "KSEA_ARR_ARVAD",
-      "from": "KZSE_CTR",
+      "from": "KZSE_02_CTR",
       "to": "KSEA_APP",
       "arrives": ["KSEA"],
       "fix": ["ARVAD"],
@@ -35,7 +35,7 @@
     },
     {
       "name": "KSEA_ARR_OLM",
-      "from": "KZSE_CTR",
+      "from": "KZSE_02_CTR",
       "to": "KSEA_APP",
       "arrives": ["KSEA"],
       "fix": ["OLM"],
@@ -44,7 +44,7 @@
     {
       "name": "KSEA_DEP_BANGR",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_03_CTR",
       "departs": ["KSEA"],
       "fix": ["BANGR"],
       "level": "A150"
@@ -52,7 +52,7 @@
     {
       "name": "KSEA_DEP_HAROB",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_02_CTR",
       "departs": ["KSEA"],
       "fix": ["HAROB"],
       "level": "A150"
@@ -60,7 +60,7 @@
     {
       "name": "KSEA_DEP_ISBRG",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_03_CTR",
       "departs": ["KSEA"],
       "fix": ["ISBRG"],
       "level": "A150"
@@ -68,7 +68,7 @@
     {
       "name": "KSEA_DEP_JEFPO",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_03_CTR",
       "departs": ["KSEA"],
       "fix": ["JEFPO"],
       "level": "A150"
@@ -76,7 +76,7 @@
     {
       "name": "KSEA_DEP_OZWLD",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_03_CTR",
       "departs": ["KSEA"],
       "fix": ["OZWLD"],
       "level": "A150"
@@ -84,7 +84,7 @@
     {
       "name": "KSEA_DEP_SUMMA",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_32_CTR",
       "departs": ["KSEA"],
       "fix": ["SUMMA"],
       "level": "A150"
@@ -92,7 +92,7 @@
     {
       "name": "KSEA_DEP_ELMAA",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_02_CTR",
       "departs": ["KSEA"],
       "fix": ["ELMAA"],
       "level": "A150"
@@ -100,7 +100,7 @@
     {
       "name": "KSEA_DEP_PEAKK",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_32_CTR",
       "departs": ["KSEA"],
       "fix": ["PEAKK"],
       "level": "A150"
@@ -108,7 +108,7 @@
     {
       "name": "KSEA_DEP_SEA",
       "from": "KSEA_APP",
-      "to": "KZSE_CTR",
+      "to": "KZSE_32_CTR",
       "departs": ["KSEA"],
       "fix": ["SEA"],
       "level": "A150"

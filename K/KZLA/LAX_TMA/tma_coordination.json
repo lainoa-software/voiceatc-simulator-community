@@ -306,6 +306,69 @@
       "fix": ["MOOOS"],
       "level": "A090",
       "runways": ["25R"]
+    },
+    {
+      "name": "KLAX_F_TO_D",
+      "from": "KLAX_F_APP",
+      "to": "KLAX_D_APP",
+      "arrives": ["KLAX"],
+      "level": "A050"
+    },
+    {
+      "name": "KLAX_Z_TO_D",
+      "from": "KLAX_Z_APP",
+      "to": "KLAX_D_APP",
+      "arrives": ["KLAX"],
+      "level": "A050"
+    },
+    {
+      "name": "KLAX_DEP_DEFAULT",
+      "from": "KLAX_APP",
+      "to": "KZLA_CTR",
+      "departs": ["KLAX"],
+      "level": "A170"
+    },
+    {
+      "name": "KBUR_INBOUND",
+      "from": "KZLA_CTR",
+      "to": "KBUR_APP",
+      "arrives": ["KBUR"],
+      "level": "A100"
+    },
+    {
+      "name": "KBUR_OUTBOUND",
+      "from": "KBUR_APP",
+      "to": "KZLA_CTR",
+      "departs": ["KBUR"],
+      "level": "A140"
+    },
+    {
+      "name": "KONT_INBOUND",
+      "from": "KZLA_CTR",
+      "to": "KONT_APP",
+      "arrives": ["KONT"],
+      "level": "A120"
+    },
+    {
+      "name": "KONT_OUTBOUND",
+      "from": "KONT_APP",
+      "to": "KZLA_CTR",
+      "departs": ["KONT"],
+      "level": "A170"
+    },
+    {
+      "name": "KSNA_INBOUND",
+      "from": "KZLA_CTR",
+      "to": "KSNA_APP",
+      "arrives": ["KSNA"],
+      "level": "A100"
+    },
+    {
+      "name": "KSNA_OUTBOUND",
+      "from": "KSNA_APP",
+      "to": "KZLA_CTR",
+      "departs": ["KSNA"],
+      "level": "A150"
     }
   ]
 }

@@ -40,6 +40,69 @@
       "departs": ["KSFO"],
       "fix": ["SEGUL"],
       "level": "A160"
+    },
+    {
+      "name": "KSFO_Z_TO_N",
+      "from": "KSFO_Z_APP",
+      "to": "KSFO_N_APP",
+      "arrives": ["KSFO"],
+      "level": "A110"
+    },
+    {
+      "name": "KSFO_N_TO_F",
+      "from": "KSFO_N_APP",
+      "to": "KSFO_F_APP",
+      "arrives": ["KSFO"],
+      "level": "A070"
+    },
+    {
+      "name": "KSFO_B_TO_F",
+      "from": "KSFO_B_APP",
+      "to": "KSFO_F_APP",
+      "arrives": ["KSFO"],
+      "level": "A060"
+    },
+    {
+      "name": "KSFO_B_TO_W",
+      "from": "KSFO_B_APP",
+      "to": "KSFO_W_APP",
+      "arrives": ["KSFO"],
+      "level": "A060"
+    },
+    {
+      "name": "KSFO_DEP_DEFAULT",
+      "from": "KSFO_APP",
+      "to": "KZOA_CTR",
+      "departs": ["KSFO"],
+      "level": "A190"
+    },
+    {
+      "name": "KOAK_INBOUND",
+      "from": "KZOA_CTR",
+      "to": "KOAK_APP",
+      "arrives": ["KOAK"],
+      "level": "A110"
+    },
+    {
+      "name": "KOAK_OUTBOUND",
+      "from": "KOAK_APP",
+      "to": "KZOA_CTR",
+      "departs": ["KOAK"],
+      "level": "A170"
+    },
+    {
+      "name": "KSJC_INBOUND",
+      "from": "KZOA_CTR",
+      "to": "KSJC_APP",
+      "arrives": ["KSJC"],
+      "level": "A100"
+    },
+    {
+      "name": "KSJC_OUTBOUND",
+      "from": "KSJC_APP",
+      "to": "KZOA_CTR",
+      "departs": ["KSJC"],
+      "level": "A170"
     }
   ]
 }

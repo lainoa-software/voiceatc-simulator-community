@@ -1,0 +1,6 @@
+{
+  "schema": 3,
+  "airport": "LOWW",
+  "airac_min": 2503,
+  "initial_climb_ft": 5000
+}

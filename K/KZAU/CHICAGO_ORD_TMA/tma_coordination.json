@@ -3,7 +3,7 @@
   "agreements": [
     {
       "name": "KORD_ARR_BENKY",
-      "from": "KZAU_CTR",
+      "from": "KZAU_51_CTR",
       "to": "KORD_APP",
       "arrives": ["KORD"],
       "fix": ["BENKY"],
@@ -11,7 +11,7 @@
     },
     {
       "name": "KORD_ARR_SHAIN",
-      "from": "KZAU_CTR",
+      "from": "KZAU_77_CTR",
       "to": "KORD_APP",
       "arrives": ["KORD"],
       "fix": ["SHAIN"],
@@ -19,7 +19,7 @@
     },
     {
       "name": "KORD_ARR_TRTLL",
-      "from": "KZAU_CTR",
+      "from": "KZAU_51_CTR",
       "to": "KORD_APP",
       "arrives": ["KORD"],
       "fix": ["TRTLL"],
@@ -27,7 +27,7 @@
     },
     {
       "name": "KORD_ARR_FYTTE",
-      "from": "KZAU_CTR",
+      "from": "KZAU_74_CTR",
       "to": "KORD_APP",
       "arrives": ["KORD"],
       "fix": ["FYTTE"],
@@ -35,7 +35,7 @@
     },
     {
       "name": "KORD_ARR_KRENA",
-      "from": "KZAU_CTR",
+      "from": "KZAU_74_CTR",
       "to": "KORD_APP",
       "arrives": ["KORD"],
       "fix": ["KRENA"],

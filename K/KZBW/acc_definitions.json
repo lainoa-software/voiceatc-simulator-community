@@ -6,7 +6,6 @@
       "call_sign": "Boston Center",
       "services": ["center"],
       "unassigned_frequencies": [
-        "123.750",
         "118.425",
         "118.550",
         "118.825",
@@ -18,18 +17,14 @@
         "124.250",
         "124.525",
         "124.750",
-        "124.850",
         "125.575",
-        "126.225",
         "126.275",
         "127.375",
         "127.650",
         "127.975",
         "128.050",
         "128.100",
-        "128.200",
         "128.325",
-        "128.750",
         "132.300",
         "132.650",
         "132.900",
@@ -40,7 +35,6 @@
         "133.625",
         "134.000",
         "134.300",
-        "134.700",
         "134.950",
         "135.250",
         "135.325",
@@ -49,5 +43,42 @@
       ]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "KZBW_46",
+      "unit": "KZBW_CTR",
+      "frequency": "126.225",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZBW_37",
+      "unit": "KZBW_CTR",
+      "frequency": "134.700",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZBW_16",
+      "unit": "KZBW_CTR",
+      "frequency": "128.200",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZBW_18",
+      "unit": "KZBW_CTR",
+      "frequency": "128.750",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZBW_34",
+      "unit": "KZBW_CTR",
+      "frequency": "124.850",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZBW_36",
+      "unit": "KZBW_CTR",
+      "frequency": "123.750",
+      "roles": ["center"]
+    }
+  ]
 }

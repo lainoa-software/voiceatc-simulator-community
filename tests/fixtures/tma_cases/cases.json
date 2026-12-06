@@ -8152,7 +8152,7 @@
       "expect": []
     },
     {
-      "name": "sub_centre_part_of_callsign_forbidden",
+      "name": "sub_centre_part_of_callsign_allowed",
       "bundle_key": "BARCELONA_TMA",
       "sector_ids": [
         "LEBLCORE"
@@ -8210,10 +8210,6 @@
       "acc_positions": [],
       "coordination": null,
       "expect": [
-        [
-          "TMA_UNIT_PART_OF_CALLSIGN",
-          "units[1] \"SUB_CTR\""
-        ],
         [
           "TMA_CENTER_IN_TMA",
           "units[1] \"SUB_CTR\""
@@ -8344,5 +8340,1193 @@
       },
       "expect": []
     }
-  ]
+  ],
+  "warning_cases": {
+    "comment": "TmaChecker.warnings() conformance: each case runs with bundle_key, defs and sector_catalog below through the agreement-level and sector-overlap warnings and compares the message list in order.",
+    "bundle_key": "TEST_TMA",
+    "defs": {
+      "schema": 3,
+      "units": [
+        {
+          "id": "APP",
+          "call_sign": "Test Approach",
+          "services": [
+            "approach_radar"
+          ]
+        },
+        {
+          "id": "TWR",
+          "call_sign": "Test Tower",
+          "services": [
+            "tower"
+          ],
+          "airport": "XXAA"
+        },
+        {
+          "id": "ACC",
+          "call_sign": "Test Control",
+          "services": [
+            "center"
+          ]
+        }
+      ],
+      "positions": [
+        {
+          "call_sign": "APPN",
+          "unit": "APP",
+          "frequency": "120.100"
+        },
+        {
+          "call_sign": "APPS",
+          "unit": "APP",
+          "frequency": "120.200"
+        },
+        {
+          "call_sign": "APPD",
+          "unit": "APP",
+          "frequency": "120.300",
+          "roles": [
+            "departure"
+          ]
+        },
+        {
+          "call_sign": "APPF",
+          "unit": "APP",
+          "frequency": "120.400",
+          "roles": [
+            "feeder",
+            "final"
+          ]
+        },
+        {
+          "call_sign": "TWRP",
+          "unit": "TWR",
+          "frequency": "118.100"
+        }
+      ],
+      "zones": [
+        {
+          "sector": "XXCTR",
+          "kind": "CTR",
+          "airport": "XXAA"
+        },
+        {
+          "sector": "XXATZ",
+          "kind": "ATZ",
+          "airport": "XXAA"
+        }
+      ]
+    },
+    "sector_catalog": {
+      "XXNS": {
+        "made_of": [
+          "XXN"
+        ]
+      }
+    },
+    "cases": [
+      {
+        "name": "level_two_flows_meet_warns",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": [
+            {
+              "name": "A_IN",
+              "from": "ACC",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXAA"
+              ]
+            },
+            {
+              "name": "B_OUT",
+              "from": "APP",
+              "to": "ACC",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "departs": [
+                "XXAA"
+              ]
+            }
+          ]
+        },
+        "sector_volumes": [],
+        "expect": [
+          "TEST_TMA/tma_coordination.json: agreements \"A_IN\" and \"B_OUT\" meet at FIXA at the same level; give each flow its own level."
+        ]
+      },
+      {
+        "name": "level_different_levels_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": [
+            {
+              "name": "A_IN",
+              "from": "ACC",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXAA"
+              ]
+            },
+            {
+              "name": "B_OUT",
+              "from": "APP",
+              "to": "ACC",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F110",
+              "departs": [
+                "XXAA"
+              ]
+            }
+          ]
+        },
+        "sector_volumes": [],
+        "expect": []
+      },
+      {
+        "name": "level_same_flow_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": [
+            {
+              "name": "A_IN",
+              "from": "ACC",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXAA"
+              ]
+            },
+            {
+              "name": "A_IN_2",
+              "from": "ACC",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXBB"
+              ]
+            }
+          ]
+        },
+        "sector_volumes": [],
+        "expect": []
+      },
+      {
+        "name": "level_one_receiving_stream_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": [
+            {
+              "name": "A_IN",
+              "from": "ACC",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXAA"
+              ]
+            },
+            {
+              "name": "B_IN",
+              "from": "TWR",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXAA"
+              ]
+            }
+          ]
+        },
+        "sector_volumes": [],
+        "expect": []
+      },
+      {
+        "name": "level_one_receiving_stream_other_runway_warns",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": [
+            {
+              "name": "A_IN",
+              "from": "ACC",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXAA"
+              ],
+              "runways": [
+                "27"
+              ]
+            },
+            {
+              "name": "B_IN",
+              "from": "TWR",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXAA"
+              ],
+              "runways": [
+                "09"
+              ]
+            }
+          ]
+        },
+        "sector_volumes": [],
+        "expect": [
+          "TEST_TMA/tma_coordination.json: agreements \"A_IN\" and \"B_IN\" meet at FIXA at the same level; give each flow its own level."
+        ]
+      },
+      {
+        "name": "level_chained_legs_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": [
+            {
+              "name": "D1",
+              "from": "TWR",
+              "to": "APP",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "departs": [
+                "XXAA"
+              ]
+            },
+            {
+              "name": "D2",
+              "from": "APP",
+              "to": "ACC",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "departs": [
+                "XXAA"
+              ]
+            }
+          ]
+        },
+        "sector_volumes": [],
+        "expect": []
+      },
+      {
+        "name": "level_never_open_together_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "1A": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ]
+                }
+              },
+              "1B": {
+                "positions": {
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": [
+            {
+              "name": "A_IN",
+              "from": "ACC",
+              "to": "APPN",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "arrives": [
+                "XXAA"
+              ]
+            },
+            {
+              "name": "B_OUT",
+              "from": "APPS",
+              "to": "ACC",
+              "fix": [
+                "FIXA"
+              ],
+              "level": "F100",
+              "departs": [
+                "XXAA"
+              ]
+            }
+          ]
+        },
+        "sector_volumes": [],
+        "expect": []
+      },
+      {
+        "name": "overlap_two_seats_warns",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": []
+        },
+        "sector_volumes": [
+          {
+            "sector_ids": [
+              "XXN"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          },
+          {
+            "sector_ids": [
+              "XXS"
+            ],
+            "polygon": [
+              [
+                40.1,
+                0.1
+              ],
+              [
+                40.1,
+                0.3
+              ],
+              [
+                40.3,
+                0.3
+              ],
+              [
+                40.3,
+                0.1
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          }
+        ],
+        "expect": [
+          "TEST_TMA/tma_layout.json: sectors \"XXN\" and \"XXS\" overlap in plan and height."
+        ]
+      },
+      {
+        "name": "overlap_touching_heights_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": []
+        },
+        "sector_volumes": [
+          {
+            "sector_ids": [
+              "XXN"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 5000
+          },
+          {
+            "sector_ids": [
+              "XXS"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 5000,
+            "higher_limit": 10000
+          }
+        ],
+        "expect": []
+      },
+      {
+        "name": "overlap_touching_edges_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": []
+        },
+        "sector_volumes": [
+          {
+            "sector_ids": [
+              "XXN"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          },
+          {
+            "sector_ids": [
+              "XXS"
+            ],
+            "polygon": [
+              [
+                40.2,
+                0.0
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.4,
+                0.2
+              ],
+              [
+                40.4,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          }
+        ],
+        "expect": []
+      },
+      {
+        "name": "overlap_border_sliver_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": []
+        },
+        "sector_volumes": [
+          {
+            "sector_ids": [
+              "XXN"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.5,
+                0.2
+              ],
+              [
+                40.5,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          },
+          {
+            "sector_ids": [
+              "XXS"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.199
+              ],
+              [
+                40.0,
+                0.4
+              ],
+              [
+                40.5,
+                0.4
+              ],
+              [
+                40.5,
+                0.199
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          }
+        ],
+        "expect": []
+      },
+      {
+        "name": "overlap_disjoint_jobs_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2D": {
+                "positions": {
+                  "APPF": [
+                    "XXN"
+                  ],
+                  "APPD": [
+                    "XXS"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": []
+        },
+        "sector_volumes": [
+          {
+            "sector_ids": [
+              "XXN"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          },
+          {
+            "sector_ids": [
+              "XXS"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          }
+        ],
+        "expect": []
+      },
+      {
+        "name": "overlap_approach_over_tower_ctr_warns",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2N": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            },
+            "TWR": {
+              "1T": {
+                "positions": {
+                  "TWRP": [
+                    "XXCTR"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": []
+        },
+        "sector_volumes": [
+          {
+            "sector_ids": [
+              "XXN"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          },
+          {
+            "sector_ids": [
+              "XXS"
+            ],
+            "polygon": [
+              [
+                41.0,
+                0.0
+              ],
+              [
+                41.0,
+                0.2
+              ],
+              [
+                41.2,
+                0.2
+              ],
+              [
+                41.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          },
+          {
+            "sector_ids": [
+              "XXCTR"
+            ],
+            "polygon": [
+              [
+                40.1,
+                0.1
+              ],
+              [
+                40.1,
+                0.3
+              ],
+              [
+                40.3,
+                0.3
+              ],
+              [
+                40.3,
+                0.1
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          }
+        ],
+        "expect": [
+          "TEST_TMA/tma_layout.json: sectors \"XXCTR\" and \"XXN\" overlap in plan and height."
+        ]
+      },
+      {
+        "name": "overlap_atz_quiet",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2Z": {
+                "positions": {
+                  "APPN": [
+                    "XXN"
+                  ],
+                  "APPS": [
+                    "XXATZ"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": []
+        },
+        "sector_volumes": [
+          {
+            "sector_ids": [
+              "XXN"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          },
+          {
+            "sector_ids": [
+              "XXATZ"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          }
+        ],
+        "expect": []
+      },
+      {
+        "name": "overlap_made_of_leaves_warn",
+        "layout": {
+          "configurations": {
+            "APP": {
+              "2M": {
+                "positions": {
+                  "APPN": [
+                    "XXNS"
+                  ],
+                  "APPS": [
+                    "XXS"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "coordination": {
+          "schema": 3,
+          "agreements": []
+        },
+        "sector_volumes": [
+          {
+            "sector_ids": [
+              "XXN"
+            ],
+            "polygon": [
+              [
+                40.0,
+                0.0
+              ],
+              [
+                40.0,
+                0.2
+              ],
+              [
+                40.2,
+                0.2
+              ],
+              [
+                40.2,
+                0.0
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          },
+          {
+            "sector_ids": [
+              "XXS"
+            ],
+            "polygon": [
+              [
+                40.1,
+                0.1
+              ],
+              [
+                40.1,
+                0.3
+              ],
+              [
+                40.3,
+                0.3
+              ],
+              [
+                40.3,
+                0.1
+              ]
+            ],
+            "lower_limit": 0,
+            "higher_limit": 10000
+          }
+        ],
+        "expect": [
+          "TEST_TMA/tma_layout.json: sectors \"XXN\" and \"XXS\" overlap in plan and height."
+        ]
+      }
+    ]
+  }
 }

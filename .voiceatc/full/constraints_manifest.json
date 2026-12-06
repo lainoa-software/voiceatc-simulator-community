@@ -1,5 +1,15 @@
 {
   "airports": {
+    "LEMD": {
+      "repo_path": "L/LE/LECM/LECM_R2/MADRID_TMA/LEMD/constraints.json",
+      "sha256": "1523778967d21c7bd1009106998aaa5edfba33e1a4aa164738ef84f4eff56a55",
+      "size_bytes": 135
+    },
+    "LEPA": {
+      "repo_path": "L/LE/LECB/LECP/PALMA_TMA/LEPA/constraints.json",
+      "sha256": "c191b72d4d909a421ed3079b4da9b44fdb343dcb91e0bac871891272fe19b259",
+      "size_bytes": 169
+    },
     "RCDC": {
       "repo_path": "R/RC/RCAA/KAOHSIUNG_TMA/PINGTUNG_APP/RCDC/constraints.json",
       "sha256": "e27737f00dd2338a67919e5371d0ecf1a81315c4443b6bfd36df2e18c7b17dc8",
@@ -41,7 +51,7 @@
       "size_bytes": 225
     }
   },
-  "published_at": "2026-11-30T09:50:11Z",
+  "published_at": "2026-12-06T08:50:31Z",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "requires": ["community.airac_overrides", "community.airspace_files"],
   "schema_version": 1

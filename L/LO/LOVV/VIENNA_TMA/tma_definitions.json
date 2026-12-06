@@ -5,28 +5,92 @@
       "id": "LOWW_APP",
       "call_sign": "Wien Radar",
       "services": ["approach_radar"],
-      "unassigned_frequencies": [
-        "118.775",
-        "119.800",
-        "125.175",
-        "129.050",
-        "134.125",
-        "136.250"
-      ]
+      "unassigned_frequencies": ["119.800", "134.125", "136.250"]
     },
     {
       "id": "LOWW_TWR",
       "call_sign": "Wien Tower",
       "services": ["tower"],
       "airport": "LOWW",
-      "unassigned_frequencies": ["119.400", "121.200", "123.800", "124.475"]
+      "unassigned_frequencies": ["121.200", "123.800", "124.475"]
+    },
+    {
+      "id": "LZIB_APP",
+      "call_sign": "Stefanik Radar",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "LOWG_APP",
+      "call_sign": "Graz Radar",
+      "services": ["approach_radar"]
+    },
+    {
+      "id": "LOWL_APP",
+      "call_sign": "Linz Radar",
+      "services": ["approach_radar"]
     }
   ],
   "positions": [
     {
       "call_sign": "LOWW_APP",
       "unit": "LOWW_APP",
-      "frequency": "134.675"
+      "frequency": "134.675",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LOWW_B_APP",
+      "unit": "LOWW_APP",
+      "frequency": "134.675",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LOWW_N_APP",
+      "unit": "LOWW_APP",
+      "frequency": "118.775",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LOWW_M_APP",
+      "unit": "LOWW_APP",
+      "frequency": "125.175",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LOWW_P_APP",
+      "unit": "LOWW_APP",
+      "frequency": "129.050",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LOWW_TWR",
+      "unit": "LOWW_TWR",
+      "frequency": "119.400",
+      "roles": ["tower"]
+    },
+    {
+      "call_sign": "LZIB_APP",
+      "unit": "LZIB_APP",
+      "frequency": "134.930",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LOWG_APP",
+      "unit": "LOWG_APP",
+      "frequency": "119.300",
+      "roles": ["feeder", "final", "departure"]
+    },
+    {
+      "call_sign": "LOWL_APP",
+      "unit": "LOWL_APP",
+      "frequency": "125.685",
+      "roles": ["feeder", "final", "departure"]
+    }
+  ],
+  "zones": [
+    {
+      "sector": "LOWWCTR",
+      "kind": "CTR",
+      "airport": "LOWW"
     }
   ]
 }

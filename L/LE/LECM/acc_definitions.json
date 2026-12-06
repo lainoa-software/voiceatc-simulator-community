@@ -13,7 +13,6 @@
         "126.550",
         "127.325",
         "127.550",
-        "128.450",
         "129.155",
         "129.455",
         "130.975",
@@ -43,7 +42,8 @@
     {
       "id": "LECS_CTR",
       "part_of": "LECM_CTR",
-      "title": "Sevilla ACC"
+      "title": "Sevilla ACC",
+      "call_sign": "Sevilla Control"
     }
   ],
   "positions": [
@@ -186,6 +186,11 @@
       "call_sign": "LECMZUM",
       "unit": "LECM_R2_CTR",
       "frequency": "132.550"
+    },
+    {
+      "call_sign": "LECSALL",
+      "unit": "LECS_CTR",
+      "frequency": "128.450"
     }
   ]
 }

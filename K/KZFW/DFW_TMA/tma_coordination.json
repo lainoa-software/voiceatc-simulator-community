@@ -3,7 +3,7 @@
   "agreements": [
     {
       "name": "KDFW_ARR_BELLS_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_83_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["BELLS"],
@@ -12,7 +12,7 @@
     },
     {
       "name": "KDFW_ARR_DODJE_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_83_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["DODJE"],
@@ -21,7 +21,7 @@
     },
     {
       "name": "KDFW_ARR_WARDZ_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_83_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["WARDZ"],
@@ -30,7 +30,7 @@
     },
     {
       "name": "KDFW_ARR_BRDJE_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_37_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["BRDJE"],
@@ -39,7 +39,7 @@
     },
     {
       "name": "KDFW_ARR_BOOVE_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_53_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["BOOVE"],
@@ -48,7 +48,7 @@
     },
     {
       "name": "KDFW_ARR_KNEAD_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_53_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["KNEAD"],
@@ -57,7 +57,7 @@
     },
     {
       "name": "KDFW_ARR_VKTRY_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_75_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["VKTRY"],
@@ -66,7 +66,7 @@
     },
     {
       "name": "KDFW_ARR_BEWTS_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_75_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["BEWTS"],
@@ -75,7 +75,7 @@
     },
     {
       "name": "KDFW_ARR_GREGS_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_75_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["GREGS"],
@@ -84,7 +84,7 @@
     },
     {
       "name": "KDFW_ARR_CURLE_S",
-      "from": "KZFW_CTR",
+      "from": "KZFW_53_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["CURLE"],
@@ -93,7 +93,7 @@
     },
     {
       "name": "KDFW_ARR_BRDJE_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_37_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["BRDJE"],
@@ -102,7 +102,7 @@
     },
     {
       "name": "KDFW_ARR_HOWDY_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_83_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["HOWDY"],
@@ -111,7 +111,7 @@
     },
     {
       "name": "KDFW_ARR_DODJE_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_83_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["DODJE"],
@@ -120,7 +120,7 @@
     },
     {
       "name": "KDFW_ARR_FINGR_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_37_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["FINGR"],
@@ -129,7 +129,7 @@
     },
     {
       "name": "KDFW_ARR_BOOVE_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_53_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["BOOVE"],
@@ -138,7 +138,7 @@
     },
     {
       "name": "KDFW_ARR_KNEAD_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_53_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["KNEAD"],
@@ -147,7 +147,7 @@
     },
     {
       "name": "KDFW_ARR_VKTRY_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_75_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["VKTRY"],
@@ -156,7 +156,7 @@
     },
     {
       "name": "KDFW_ARR_BEWTS_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_75_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["BEWTS"],
@@ -165,7 +165,7 @@
     },
     {
       "name": "KDFW_ARR_GREGS_N",
-      "from": "KZFW_CTR",
+      "from": "KZFW_75_CTR",
       "to": "KDFW_APP",
       "arrives": ["KDFW"],
       "fix": ["GREGS"],
@@ -175,7 +175,7 @@
     {
       "name": "KDFW_DEP_AKUNA",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_37_CTR",
       "departs": ["KDFW"],
       "fix": ["AKUNA"],
       "level": "A170"
@@ -183,7 +183,7 @@
     {
       "name": "KDFW_DEP_ALIAN",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_53_CTR",
       "departs": ["KDFW"],
       "fix": ["ALIAN"],
       "level": "A170"
@@ -191,7 +191,7 @@
     {
       "name": "KDFW_DEP_ARDIA",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_96_CTR",
       "departs": ["KDFW"],
       "fix": ["ARDIA"],
       "level": "A170"
@@ -199,7 +199,7 @@
     {
       "name": "KDFW_DEP_BLECO",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_37_CTR",
       "departs": ["KDFW"],
       "fix": ["BLECO"],
       "level": "A170"
@@ -207,7 +207,7 @@
     {
       "name": "KDFW_DEP_DARTZ",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_96_CTR",
       "departs": ["KDFW"],
       "fix": ["DARTZ"],
       "level": "A170"
@@ -215,7 +215,7 @@
     {
       "name": "KDFW_DEP_FORCK",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_83_CTR",
       "departs": ["KDFW"],
       "fix": ["FORCK"],
       "level": "A170"
@@ -223,7 +223,7 @@
     {
       "name": "KDFW_DEP_GRABE",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_37_CTR",
       "departs": ["KDFW"],
       "fix": ["GRABE"],
       "level": "A170"
@@ -231,7 +231,7 @@
     {
       "name": "KDFW_DEP_HRPER",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_75_CTR",
       "departs": ["KDFW"],
       "fix": ["HRPER"],
       "level": "A170"
@@ -239,7 +239,7 @@
     {
       "name": "KDFW_DEP_HUDAD",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_75_CTR",
       "departs": ["KDFW"],
       "fix": ["HUDAD"],
       "level": "A170"
@@ -247,7 +247,7 @@
     {
       "name": "KDFW_DEP_JASPA",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_96_CTR",
       "departs": ["KDFW"],
       "fix": ["JASPA"],
       "level": "A170"
@@ -255,7 +255,7 @@
     {
       "name": "KDFW_DEP_KATZZ",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_53_CTR",
       "departs": ["KDFW"],
       "fix": ["KATZZ"],
       "level": "A170"
@@ -263,7 +263,7 @@
     {
       "name": "KDFW_DEP_KUSSO",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_83_CTR",
       "departs": ["KDFW"],
       "fix": ["KUSSO"],
       "level": "A170"
@@ -271,7 +271,7 @@
     {
       "name": "KDFW_DEP_LOWGN",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_75_CTR",
       "departs": ["KDFW"],
       "fix": ["LOWGN"],
       "level": "A170"
@@ -279,7 +279,7 @@
     {
       "name": "KDFW_DEP_MRSSH",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_83_CTR",
       "departs": ["KDFW"],
       "fix": ["MRSSH"],
       "level": "A170"
@@ -287,7 +287,7 @@
     {
       "name": "KDFW_DEP_NELYN",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_96_CTR",
       "departs": ["KDFW"],
       "fix": ["NELYN"],
       "level": "A170"
@@ -295,7 +295,7 @@
     {
       "name": "KDFW_DEP_SWABR",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_83_CTR",
       "departs": ["KDFW"],
       "fix": ["SWABR"],
       "level": "A170"
@@ -303,7 +303,7 @@
     {
       "name": "KDFW_DEP_TRYTN",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_37_CTR",
       "departs": ["KDFW"],
       "fix": ["TRYTN"],
       "level": "A170"
@@ -311,7 +311,7 @@
     {
       "name": "KDFW_DEP_WSTEX",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_53_CTR",
       "departs": ["KDFW"],
       "fix": ["WSTEX"],
       "level": "A170"
@@ -319,7 +319,7 @@
     {
       "name": "KDFW_DEP_ZACHH",
       "from": "KDFW_APP",
-      "to": "KZFW_CTR",
+      "to": "KZFW_37_CTR",
       "departs": ["KDFW"],
       "fix": ["ZACHH"],
       "level": "A170"

@@ -1,0 +1,17 @@
+{
+  "schema": 3,
+  "configurations": {
+    "KZDC_CTR": {
+      "1": {
+        "positions": {
+          "KZDC_14": ["KZDC14"],
+          "KZDC_17": ["KZDC17"],
+          "KZDC_10": ["KZDC10"],
+          "KZDC_12": ["KZDC12"],
+          "KZDC_32": ["KZDC32"],
+          "KZDC_05": ["KZDC05"]
+        }
+      }
+    }
+  }
+}

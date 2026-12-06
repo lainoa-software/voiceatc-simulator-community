@@ -10,6 +10,14 @@
           "LECPGXX": ["LECPGXX"],
           "LECPTXX": ["LECPTXX"]
         }
+      },
+      "1_DDX_APP": {
+        "positions": {
+          "LECBBKW": ["LECBBKW"],
+          "LECBBKE": ["LECBBKE"],
+          "LECPGXX": ["LECPGXX"],
+          "LECPTXX": ["LECPTXX"]
+        }
       }
     }
   }

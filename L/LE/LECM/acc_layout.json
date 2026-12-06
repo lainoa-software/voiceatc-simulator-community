@@ -68,6 +68,13 @@
           "LECMZUM": ["LECMZUM"]
         }
       }
+    },
+    "LECS_CTR": {
+      "1": {
+        "positions": {
+          "LECSALL": ["LECSALL"]
+        }
+      }
     }
   }
 }

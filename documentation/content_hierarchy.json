@@ -19,10 +19,16 @@
     "community_2611": {
       "airac_cycle": "2611",
       "scope": "FIR codes of neighboring centers"
+    },
+    "aip_algeria_2305": {
+      "effective_date": "2023-05-18",
+      "scope": "Algiers ACC northern sectors",
+      "source": "AIP Algeria ENR 2.1 (18 MAY 23)"
     }
   },
   "nationality_areas": {
     "C": ["CZ"],
+    "D": ["DA"],
     "E": ["EB", "ED", "EF", "EG", "EH", "EI", "EK", "EN", "EP", "ES"],
     "F": ["FA"],
     "G": ["GC"],
@@ -95,6 +101,10 @@
     },
     "CZYZ": {
       "authority": "navigraph_2607",
+      "kind": "fir"
+    },
+    "DAAA": {
+      "authority": "aip_algeria_2305",
       "kind": "fir"
     },
     "EBBU": {

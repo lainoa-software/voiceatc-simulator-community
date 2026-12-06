@@ -52,6 +52,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Callable
 
 TOOLS_DIR = Path(__file__).resolve().parent
 if str(TOOLS_DIR) not in sys.path:
@@ -63,6 +64,8 @@ from legacy_contract import LEGACY_PROCEDURE_OPTIONS_MANIFEST_SCHEMA_VERSION
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = ROOT / ".voiceatc" / "procedure_options_manifest.json"
 USE_MANIFEST_PATH = ROOT / ".voiceatc" / "procedure_use_manifest.json"
+CLIMB_MANIFEST_PATH = ROOT / ".voiceatc" / "initial_climb_manifest.json"
+VARIANTS_MANIFEST_PATH = ROOT / ".voiceatc" / "departure_variants_manifest.json"
 REPO_NAME = "lainoa-software/voiceatc-simulator-community"
 OPTIONS_FILENAME = "procedure_options.json"
 USE_FILENAME = "procedure_use.json"
@@ -597,16 +600,19 @@ def validate_variants_file(path: Path, root: Path = ROOT) -> dict[str, object]:
     return result
 
 
-def build_use_manifest(
+def _build_kind_manifest(
+    files: list[Path],
+    validator: Callable[[Path, Path], dict[str, object]],
+    label: str,
     root: Path = ROOT,
     published_at: str | None = None,
 ) -> dict[str, object]:
     airports: dict[str, dict[str, object]] = {}
-    for path in use_files(root):
-        entry = validate_use_file(path, root)
+    for path in files:
+        entry = validator(path, root)
         airport = str(entry["airport"])
         if airport in airports:
-            raise ValueError(f"duplicate airport '{airport}' across procedure use files")
+            raise ValueError(f"duplicate airport '{airport}' across {label} files")
         airports[airport] = {
             "repo_path": entry["repo_path"],
             "sha256": entry["sha256"],
@@ -620,6 +626,27 @@ def build_use_manifest(
         "airports": dict(sorted(airports.items())),
         "published_at": published_at,
     }
+
+
+def build_use_manifest(
+    root: Path = ROOT,
+    published_at: str | None = None,
+) -> dict[str, object]:
+    return _build_kind_manifest(use_files(root), validate_use_file, "procedure use", root, published_at)
+
+
+def build_climb_manifest(
+    root: Path = ROOT,
+    published_at: str | None = None,
+) -> dict[str, object]:
+    return _build_kind_manifest(climb_files(root), validate_climb_file, "initial climb", root, published_at)
+
+
+def build_variants_manifest(
+    root: Path = ROOT,
+    published_at: str | None = None,
+) -> dict[str, object]:
+    return _build_kind_manifest(variant_files(root), validate_variants_file, "departure variants", root, published_at)
 
 
 def build_manifest(
@@ -684,6 +711,7 @@ def validate_existing_manifest_entries(
     root: Path = ROOT,
     manifest_path: Path = MANIFEST_PATH,
     expected_airports: set[str] | None = None,
+    validator: Callable[[Path, Path], dict[str, object]] = validate_options_file,
 ) -> int:
     if not manifest_path.exists():
         raise ValueError(f"{manifest_path}: manifest is missing")
@@ -717,8 +745,14 @@ def validate_existing_manifest_entries(
         seen_airports.add(airport)
 
     if expected_airports is None:
-        generated = build_manifest(root, published_at="")
-        expected_airports = set(generated["airports"])
+        builder_by_validator = {
+            validate_use_file: build_use_manifest,
+            validate_climb_file: build_climb_manifest,
+            validate_variants_file: build_variants_manifest,
+        }
+        builder = builder_by_validator.get(validator, build_manifest)
+        generated = builder(root, published_at="")
+        expected_airports = set(generated["airports"])  # type: ignore[arg-type]
     expected_airports = {str(airport).strip().upper() for airport in expected_airports}
     missing_airports = sorted(expected_airports - seen_airports)
     unexpected_airports = sorted(seen_airports - expected_airports)
@@ -743,7 +777,7 @@ def validate_existing_manifest_entries(
         if not candidate.is_file():
             raise ValueError(f"{manifest_path}: repo_path for airport '{airport}' is not a file")
 
-        generated_entry = validate_options_file(candidate, root)
+        generated_entry = validator(candidate, root)
         if str(generated_entry["airport"]) != airport:
             raise ValueError(
                 f"{manifest_path}: airport key '{airport}' does not match file airport '{generated_entry['airport']}'"
@@ -775,6 +809,22 @@ def main() -> int:
         validated_entries = 0
         if args.validate_only:
             validated_entries = validate_existing_manifest_entries(expected_airports=set(manifest["airports"]))
+            for kind_path, builder, validator in (
+                (USE_MANIFEST_PATH, build_use_manifest, validate_use_file),
+                (CLIMB_MANIFEST_PATH, build_climb_manifest, validate_climb_file),
+                (VARIANTS_MANIFEST_PATH, build_variants_manifest, validate_variants_file),
+            ):
+                expected = set(builder(published_at="")["airports"])  # type: ignore[arg-type]
+                validate_existing_manifest_entries(
+                    manifest_path=kind_path,
+                    expected_airports=expected,
+                    validator=validator,
+                )
+                validate_existing_manifest_entries(
+                    manifest_path=ROOT / ".voiceatc" / "full" / kind_path.name,
+                    expected_airports=expected,
+                    validator=validator,
+                )
     except Exception as exc:
         message = str(exc)
         if args.validate_only:
@@ -787,17 +837,22 @@ def main() -> int:
             ap: str(entry["repo_path"])
             for ap, entry in manifest["airports"].items()  # type: ignore[union-attr]
         }
-        use_pub_at = published_at
-        if args.preserve_published_at and USE_MANIFEST_PATH.is_file():
-            use_pub_at = existing_published_at(USE_MANIFEST_PATH)
-        use_manifest = build_use_manifest(published_at=use_pub_at)
-        use_default = airac_overrides.publish_raw_manifest(
-            ROOT, USE_MANIFEST_PATH, use_manifest, requires=("community.airspace_files", ROUTE_KEYS_CAPABILITY)
-        )
-        USE_MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
-        USE_MANIFEST_PATH.write_text(
-            json.dumps(use_default, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n"
-        )
+        for kind_path, builder in (
+            (USE_MANIFEST_PATH, build_use_manifest),
+            (CLIMB_MANIFEST_PATH, build_climb_manifest),
+            (VARIANTS_MANIFEST_PATH, build_variants_manifest),
+        ):
+            kind_pub_at = published_at
+            if args.preserve_published_at and kind_path.is_file():
+                kind_pub_at = existing_published_at(kind_path)
+            kind_manifest = builder(published_at=kind_pub_at)
+            kind_default = airac_overrides.publish_raw_manifest(
+                ROOT, kind_path, kind_manifest, requires=("community.airspace_files", ROUTE_KEYS_CAPABILITY)
+            )
+            kind_path.parent.mkdir(parents=True, exist_ok=True)
+            kind_path.write_text(
+                json.dumps(kind_default, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n"
+            )
 
         manifest = airac_overrides.publish_raw_manifest(
             ROOT, MANIFEST_PATH, manifest, requires=("community.airspace_files", ROUTE_KEYS_CAPABILITY)

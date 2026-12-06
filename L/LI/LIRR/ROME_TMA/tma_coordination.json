@@ -56,6 +56,34 @@
       "departs": ["LIRF"],
       "fix": ["SOVAN"],
       "level": "F080"
+    },
+    {
+      "name": "LIRF_ARR_E_FE",
+      "from": "LIRF_E_APP",
+      "to": "LIRF_FE_APP",
+      "arrives": ["LIRF"],
+      "level": "A060"
+    },
+    {
+      "name": "LIRF_ARR_E_FW",
+      "from": "LIRF_E_APP",
+      "to": "LIRF_FW_APP",
+      "arrives": ["LIRF"],
+      "level": "A060"
+    },
+    {
+      "name": "LIRF_ARR_W_FE",
+      "from": "LIRF_W_APP",
+      "to": "LIRF_FE_APP",
+      "arrives": ["LIRF"],
+      "level": "A060"
+    },
+    {
+      "name": "LIRF_ARR_W_FW",
+      "from": "LIRF_W_APP",
+      "to": "LIRF_FW_APP",
+      "arrives": ["LIRF"],
+      "level": "A060"
     }
   ]
 }

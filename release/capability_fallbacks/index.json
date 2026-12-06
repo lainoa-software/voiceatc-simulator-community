@@ -1,6 +1,10 @@
 {
   "L/LE/LECB": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.acc_configuration_links",
+      "community.seat_handoffs",
+      "community.setup_follows_player"
+    ],
     "files": [
       "acc_definitions.json",
       "acc_layout.json",
@@ -8,8 +12,13 @@
     ]
   },
   "L/LE/LECB/LECB_W/BARCELONA_TMA": {
-    "requires": ["community.seat_handoffs", "community.setup_follows_player"],
+    "requires": [
+      "community.acc_configuration_links",
+      "community.seat_handoffs",
+      "community.setup_follows_player"
+    ],
     "files": [
+      "sector_definitions.json",
       "tma_coordination.json",
       "tma_definitions.json",
       "tma_layout.json"
@@ -22,6 +31,7 @@
   "L/LE/LECB/LECP/PALMA_TMA": {
     "requires": [
       "community.position_map_kind",
+      "community.preferred_configurations",
       "community.seat_airports",
       "community.seat_handoffs",
       "community.setup_follows_player"
@@ -37,7 +47,8 @@
     "requires": [
       "community.seat_handoffs",
       "community.setup_follows_player",
-      "community.acc_configuration_links"
+      "community.acc_configuration_links",
+      "community.subcentre_call_sign"
     ],
     "files": [
       "acc_definitions.json",
@@ -47,7 +58,12 @@
   },
   "L/LE/LECM/LECM_R1/BILBAO_TMA": {
     "requires": ["community.seat_handoffs", "community.setup_follows_player"],
-    "files": ["tma_definitions.json", "tma_layout.json"]
+    "files": [
+      "sector_definitions.json",
+      "tma_coordination.json",
+      "tma_definitions.json",
+      "tma_layout.json"
+    ]
   },
   "L/LE/LECM/LECM_R1/GALICIA_TMA": {
     "requires": ["community.seat_handoffs", "community.setup_follows_player"],

@@ -18,17 +18,20 @@
     {
       "call_sign": "LEMDALN",
       "unit": "LEMDAPP",
-      "frequency": "136.105"
+      "frequency": "136.105",
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "LEMDTWR",
       "unit": "LEMDTWR",
-      "frequency": "118.155"
+      "frequency": "118.155",
+      "roles": ["tower"]
     },
     {
       "call_sign": "LEMDALS",
       "unit": "LEMDAPP",
-      "frequency": "136.105"
+      "frequency": "136.105",
+      "roles": ["feeder", "final", "departure"]
     },
     {
       "call_sign": "LEMDARN",

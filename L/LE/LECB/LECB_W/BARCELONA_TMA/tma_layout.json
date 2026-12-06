@@ -7,6 +7,57 @@
           "LEBLCORE": ["LEBLCORE", "LEBLCTR"]
         },
         "airports": ["LEBL", "LEGE", "LERS", "LEDA"]
+      },
+      "6HW": {
+        "positions": {
+          "LEBL_F_APP": ["LEBLFW", "LEBLCTR"],
+          "LEBL_1_APP": ["LEBLT1W"],
+          "LEBL_2_APP": ["LEBLT2W"],
+          "LEBL_3_APP": ["LEBLT3W"],
+          "LEBL_4_APP": ["LEBLT4W"],
+          "LEBL_D_APP": ["LEBLDDX_APP"]
+        },
+        "airports": ["LEBL", "LEGE", "LERS", "LEDA"],
+        "valid_for_runways": {
+          "LEBL": ["WRL", "WLL"]
+        },
+        "acc_configurations": {
+          "LECB_CTR": "1_DDX_APP"
+        }
+      },
+      "6GE": {
+        "positions": {
+          "LEBL_F_APP": ["LEBLFE", "LEBLCTR"],
+          "LEBL_1_APP": ["LEBLT1E"],
+          "LEBL_2_APP": ["LEBLT2E"],
+          "LEBL_3_APP": ["LEBLT3E"],
+          "LEBL_4_APP": ["LEBLT4E"],
+          "LEBL_D_APP": ["LEBLDDX_APP"]
+        },
+        "airports": ["LEBL", "LEGE", "LERS", "LEDA"],
+        "valid_for_runways": {
+          "LEBL": ["ELR"]
+        },
+        "acc_configurations": {
+          "LECB_CTR": "1_DDX_APP"
+        }
+      },
+      "6CN": {
+        "positions": {
+          "LEBL_F_APP": ["LEBLFN", "LEBLCTR"],
+          "LEBL_1_APP": ["LEBLT1N"],
+          "LEBL_2_APP": ["LEBLT2N"],
+          "LEBL_3_APP": ["LEBLT3N"],
+          "LEBL_4_APP": ["LEBLT4N"],
+          "LEBL_D_APP": ["LEBLDDX_APP"]
+        },
+        "airports": ["LEBL", "LEGE", "LERS", "LEDA"],
+        "valid_for_runways": {
+          "LEBL": ["ENR"]
+        },
+        "acc_configurations": {
+          "LECB_CTR": "1_DDX_APP"
+        }
       }
     },
     "LEBLTWR": {

@@ -5,35 +5,141 @@
       "id": "KZOA_CTR",
       "call_sign": "Oakland Center",
       "services": ["center"],
-      "unassigned_frequencies": [
-        "134.550",
-        "119.475",
-        "119.750",
-        "119.975",
-        "121.250",
-        "123.800",
-        "125.750",
-        "125.850",
-        "126.850",
-        "126.900",
-        "127.175",
-        "127.450",
-        "127.800",
-        "127.950",
-        "128.700",
-        "128.800",
-        "132.050",
-        "132.200",
-        "132.800",
-        "132.950",
-        "133.700",
-        "134.150",
-        "134.300",
-        "134.375",
-        "134.450",
-        "134.975"
-      ]
+      "unassigned_frequencies": ["119.475", "126.850", "126.900", "134.300"]
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "call_sign": "KZOA_10",
+      "unit": "KZOA_CTR",
+      "frequency": "128.700",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_11",
+      "unit": "KZOA_CTR",
+      "frequency": "133.700",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_13",
+      "unit": "KZOA_CTR",
+      "frequency": "127.450",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_14",
+      "unit": "KZOA_CTR",
+      "frequency": "134.550",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_15",
+      "unit": "KZOA_CTR",
+      "frequency": "132.800",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_16",
+      "unit": "KZOA_CTR",
+      "frequency": "123.800",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_22",
+      "unit": "KZOA_CTR",
+      "frequency": "121.250",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_29",
+      "unit": "KZOA_CTR",
+      "frequency": "119.750",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_30",
+      "unit": "KZOA_CTR",
+      "frequency": "127.175",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_31",
+      "unit": "KZOA_CTR",
+      "frequency": "134.975",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_32",
+      "unit": "KZOA_CTR",
+      "frequency": "132.950",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_33",
+      "unit": "KZOA_CTR",
+      "frequency": "132.050",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_34",
+      "unit": "KZOA_CTR",
+      "frequency": "134.375",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_35",
+      "unit": "KZOA_CTR",
+      "frequency": "134.150",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_36",
+      "unit": "KZOA_CTR",
+      "frequency": "119.975",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_40",
+      "unit": "KZOA_CTR",
+      "frequency": "127.800",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_41",
+      "unit": "KZOA_CTR",
+      "frequency": "125.850",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_42",
+      "unit": "KZOA_CTR",
+      "frequency": "132.200",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_43",
+      "unit": "KZOA_CTR",
+      "frequency": "134.450",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_44",
+      "unit": "KZOA_CTR",
+      "frequency": "127.950",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_45",
+      "unit": "KZOA_CTR",
+      "frequency": "128.800",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "KZOA_46",
+      "unit": "KZOA_CTR",
+      "frequency": "125.750",
+      "roles": ["center"]
+    }
+  ]
 }

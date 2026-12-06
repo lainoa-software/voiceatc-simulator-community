@@ -522,6 +522,62 @@ class ProcedureOptionsManifestTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "missing entries: RCSS"):
                 MODULE.validate_existing_manifest_entries(root, manifest_path=manifest_path)
 
+    def test_build_climb_and_variants_manifests(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            climb_path = root / "L" / "LE" / "LECB" / "LECP" / "PALMA_TMA" / "LEPA" / "initial_climb.json"
+            climb_path.parent.mkdir(parents=True, exist_ok=True)
+            climb_path.write_text(
+                json.dumps({
+                    "schema": 3,
+                    "airport": "LEPA",
+                    "initial_climb_ft": 6000,
+                    "exceptions": [{"runways": ["24R"], "sids": ["MEROS"], "initial_climb_ft": 5000}],
+                }),
+                encoding="utf-8",
+            )
+            variants_path = root / "K" / "KZNY" / "JFK_TMA" / "KJFK" / "departure_variants.json"
+            variants_path.parent.mkdir(parents=True, exist_ok=True)
+            variants_path.write_text(
+                json.dumps({
+                    "schema": 3,
+                    "airport": "KJFK",
+                    "sids": {"JFK5": {"variants": valid_climb_variants()}},
+                }),
+                encoding="utf-8",
+            )
+
+            climb_manifest = MODULE.build_climb_manifest(root, published_at="2026-11-30T00:00:00Z")
+            self.assertEqual(["LEPA"], list(climb_manifest["airports"]))
+            self.assertEqual(
+                "L/LE/LECB/LECP/PALMA_TMA/LEPA/initial_climb.json",
+                climb_manifest["airports"]["LEPA"]["repo_path"],
+            )
+            climb_manifest_path = root / ".voiceatc" / "initial_climb_manifest.json"
+            climb_manifest_path.parent.mkdir(parents=True, exist_ok=True)
+            climb_manifest_path.write_text(json.dumps(climb_manifest), encoding="utf-8")
+            self.assertEqual(
+                1,
+                MODULE.validate_existing_manifest_entries(
+                    root, manifest_path=climb_manifest_path, validator=MODULE.validate_climb_file
+                ),
+            )
+
+            variants_manifest = MODULE.build_variants_manifest(root, published_at="2026-11-30T00:00:00Z")
+            self.assertEqual(["KJFK"], list(variants_manifest["airports"]))
+            self.assertEqual(
+                "K/KZNY/JFK_TMA/KJFK/departure_variants.json",
+                variants_manifest["airports"]["KJFK"]["repo_path"],
+            )
+            variants_manifest_path = root / ".voiceatc" / "departure_variants_manifest.json"
+            variants_manifest_path.write_text(json.dumps(variants_manifest), encoding="utf-8")
+            self.assertEqual(
+                1,
+                MODULE.validate_existing_manifest_entries(
+                    root, manifest_path=variants_manifest_path, validator=MODULE.validate_variants_file
+                ),
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

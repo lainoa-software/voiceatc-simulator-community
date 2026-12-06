@@ -2,7 +2,7 @@
   "schema": 3,
   "configurations": {
     "EHAM_APP": {
-      "SOUTH": {
+      "1S": {
         "positions": {
           "EHAM_APP": ["EHAMAPP"]
         },
@@ -11,7 +11,7 @@
           "EHAM": ["ARR 18R 18C DEP 24 18L"]
         }
       },
-      "MIXED": {
+      "1M": {
         "positions": {
           "EHAM_APP": ["EHAMAPP"]
         },
@@ -20,13 +20,63 @@
           "EHAM": ["ARR 36R 06 DEP 18L 18C"]
         }
       },
-      "NORTH": {
+      "1N": {
         "positions": {
           "EHAM_APP": ["EHAMAPP"]
         },
         "airports": ["EHAM"],
         "valid_for_runways": {
           "EHAM": ["ARR 36C 36R DEP 36L 36C"]
+        }
+      },
+      "4S": {
+        "positions": {
+          "EHAM_1_APP": ["EHAMFD1"],
+          "EHAM_2_APP": ["EHAMFD2"],
+          "EHAM_A1_APP": ["EHAMAR1"],
+          "EHAM_A2_APP": ["EHAMAR2"]
+        },
+        "airports": ["EHAM"],
+        "valid_for_runways": {
+          "EHAM": ["ARR 18R 18C DEP 24 18L"]
+        }
+      },
+      "4M": {
+        "positions": {
+          "EHAM_1_APP": ["EHAMFD1"],
+          "EHAM_2_APP": ["EHAMFD2"],
+          "EHAM_A1_APP": ["EHAMAR1"],
+          "EHAM_A2_APP": ["EHAMAR2"]
+        },
+        "airports": ["EHAM"],
+        "valid_for_runways": {
+          "EHAM": ["ARR 36R 06 DEP 18L 18C"]
+        }
+      },
+      "4N": {
+        "positions": {
+          "EHAM_1_APP": ["EHAMFD1"],
+          "EHAM_2_APP": ["EHAMFD2"],
+          "EHAM_A1_APP": ["EHAMAR1"],
+          "EHAM_A2_APP": ["EHAMAR2"]
+        },
+        "airports": ["EHAM"],
+        "valid_for_runways": {
+          "EHAM": ["ARR 36C 36R DEP 36L 36C"]
+        }
+      }
+    },
+    "EHAM_TWR": {
+      "1": {
+        "positions": {
+          "EHAM_TWR": ["EHAMCTR"]
+        }
+      }
+    },
+    "EHLE_APP": {
+      "1": {
+        "positions": {
+          "EHLE_APP": ["EHLEAPP"]
         }
       }
     }

@@ -1,0 +1,28 @@
+{
+  "schema": 3,
+  "configurations": {
+    "EDGG_CTR": {
+      "1": {
+        "positions": {
+          "EDGG_TAU_CTR": ["EDGGTAU"],
+          "EDGG_SIG_CTR": ["EDGGSIG"],
+          "EDGG_GIN_CTR": ["EDGGGIN"],
+          "EDGG_GED_CTR": ["EDGGGED"],
+          "EDGG_HAB_CTR": ["EDGGHAB"],
+          "EDGG_HEF_CTR": ["EDGGHEF"],
+          "EDGG_KIR_CTR": ["EDGGKIR"],
+          "EDGG_KNG_CTR": ["EDGGKNG"],
+          "EDGG_KTG_CTR": ["EDGGKTG"],
+          "EDGG_MAN_CTR": ["EDGGMAN"],
+          "EDGG_NKRH_CTR": ["EDGGNKRH"],
+          "EDGG_PSA_CTR": ["EDGGPSA"],
+          "EDGG_RUD_CTR": ["EDGGRUD"],
+          "EDGG_BAD_CTR": ["EDGGBAD"],
+          "EDGG_DKB_CTR": ["EDGGDKB"],
+          "EDGG_LBU_CTR": ["EDGGLBU"],
+          "EDGG_PAD_CTR": ["EDGGPAD"]
+        }
+      }
+    }
+  }
+}

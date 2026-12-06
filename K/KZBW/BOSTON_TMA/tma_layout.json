@@ -16,6 +16,31 @@
             "OVERNIGHT"
           ]
         }
+      },
+      "4": {
+        "positions": {
+          "KBOS_N_APP": ["KBOSNOR"],
+          "KBOS_S_APP": ["KBOSSOU"],
+          "KBOS_F_APP": ["KBOSFIN"],
+          "KBOS_DEP": ["KBOSDEP"]
+        },
+        "airports": ["KBOS"],
+        "valid_for_runways": {
+          "KBOS": [
+            "SOUTHWEST",
+            "NORTHEAST",
+            "NORTHWEST",
+            "NOISE_ABATE",
+            "OVERNIGHT"
+          ]
+        }
+      }
+    },
+    "KMHT_APP": {
+      "1": {
+        "positions": {
+          "KMHT_APP": ["KMHTAPP"]
+        }
       }
     }
   }
