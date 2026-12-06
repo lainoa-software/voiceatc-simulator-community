@@ -3,20 +3,8 @@
   "units": [
     {
       "id": "EDMM_CTR",
-      "call_sign": "Munich Radar",
-      "services": ["center"],
-      "unassigned_frequencies": [
-        "118.235",
-        "124.960",
-        "125.875",
-        "126.065",
-        "126.175",
-        "128.635",
-        "131.055",
-        "133.230",
-        "133.565",
-        "133.615"
-      ]
+      "call_sign": "München Radar",
+      "services": ["center"]
     }
   ],
   "positions": [
@@ -78,6 +66,36 @@
       "call_sign": "EDMM_ZUG_CTR",
       "unit": "EDMM_CTR",
       "frequency": "134.150",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EDMM_BBG_CTR",
+      "unit": "EDMM_CTR",
+      "frequency": "133.615",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EDMM_GER_CTR",
+      "unit": "EDMM_CTR",
+      "frequency": "133.230",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EDMM_HAL_CTR",
+      "unit": "EDMM_CTR",
+      "frequency": "118.235",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EDMM_HOF_CTR",
+      "unit": "EDMM_CTR",
+      "frequency": "133.565",
+      "roles": ["center"]
+    },
+    {
+      "call_sign": "EDMM_MEI_CTR",
+      "unit": "EDMM_CTR",
+      "frequency": "124.960",
       "roles": ["center"]
     }
   ]
