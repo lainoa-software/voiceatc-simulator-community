@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "2c05b37e726fee3e8fe422ff806f8670e0e1f469",
+  "commit_sha": "f86087377f7158881ec3a8de50fb2495b3e4afbf",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-06/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-07/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -3471,8 +3471,8 @@
         "tma_definitions": {
           "repo_path": "airac_variants/K/KZTL/ATLANTA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "679033a925a5543821f4761cc0cf9a5f13347f2312862be6ab8b3a3de76275d3",
-          "size_bytes": 3068
+          "sha256": "915d021e7465b54cac94da494e0faf464f708ec41ac1fa16785aef4216190398",
+          "size_bytes": 3040
         },
         "tma_layout": {
           "repo_path": "airac_variants/K/KZTL/ATLANTA_TMA/tma_layout.json",
@@ -3512,7 +3512,11 @@
         }
       },
       "id": "K/KZTL/ATLANTA_TMA",
-      "requires": ["community.airspace_files", "community.seat_kind"]
+      "requires": [
+        "community.airspace_files",
+        "community.seat_airports",
+        "community.seat_kind"
+      ]
     },
     {
       "files": {
@@ -10338,10 +10342,10 @@
     }
   ],
   "entry_count": 434,
-  "generated_at": "2026-12-06T18:26:12Z",
-  "published_at": "2026-12-06T18:26:12Z",
-  "release_tag": "daily-2026-12-06",
+  "generated_at": "2026-12-07T09:47:46Z",
+  "published_at": "2026-12-07T09:47:46Z",
+  "release_tag": "daily-2026-12-07",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "14e4c02b89d6c290b06f6afa9133038644b3635601183173f2c15bae1bbc0230",
-  "size_bytes": 1771626
+  "sha256": "435050474f2d6835e568c578e0cd6f4f5a57edc5397503b7c711e550441d3423",
+  "size_bytes": 1771615
 }
