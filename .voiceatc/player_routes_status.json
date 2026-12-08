@@ -3728,6 +3728,46 @@
           "status": "deprecated"
         }
       },
+      "UKBB_UKDD": {
+        "32c0791a": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
+      "UKBB_UKHH": {
+        "34d13f27": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
+      "UKDD_UKBB": {
+        "e878aac0": {
+          "checked_airac": "2612",
+          "reasons": ["airway_disconnect: UKDD->UKBB: VEBI not on airway L67"],
+          "status": "deprecated"
+        }
+      },
+      "UKHH_UKBB": {
+        "cea68d30": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
+      "UKOH_UKBB": {
+        "117b428c": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        },
+        "7d0111aa": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
       "ULAA_UMKK": {
         "a8c8f39e": {
           "checked_airac": "2612",
@@ -5067,7 +5107,7 @@
       }
     }
   },
-  "generated_at": "2026-12-07T09:47:46Z",
+  "generated_at": "2026-12-08T09:41:14Z",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 1
 }

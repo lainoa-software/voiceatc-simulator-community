@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "f86087377f7158881ec3a8de50fb2495b3e4afbf",
+  "commit_sha": "90ec6dcf6fab84ec38cddaa5b91a4734bdee7fc2",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-07/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-08/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -10342,9 +10342,9 @@
     }
   ],
   "entry_count": 434,
-  "generated_at": "2026-12-07T09:47:46Z",
-  "published_at": "2026-12-07T09:47:46Z",
-  "release_tag": "daily-2026-12-07",
+  "generated_at": "2026-12-08T09:41:14Z",
+  "published_at": "2026-12-08T09:41:14Z",
+  "release_tag": "daily-2026-12-08",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "sha256": "435050474f2d6835e568c578e0cd6f4f5a57edc5397503b7c711e550441d3423",
   "size_bytes": 1771615
