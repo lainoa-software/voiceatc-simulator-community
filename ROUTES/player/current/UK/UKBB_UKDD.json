@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "origin": "UKBB",
+  "dest": "UKDD",
+  "routes": [
+    {
+      "id": "32c0791a",
+      "route": "UKBB DCT BASOR L33 DEMER M70 ORSUS DCT UKDD",
+      "created_at": "2026-12-08T08:47:20Z",
+      "creation_airac": "2612"
+    }
+  ]
+}
