@@ -136,6 +136,18 @@ class KeptJobsTests(unittest.TestCase):
                  centre_bundle([seat("CTRSEAT", ["final"]), seat("OTHER")], {"CTRSEAT": ["MID"]}).items()}
         self.assertIn("MOVED_TMA/tma_definitions.json: CTRSEAT lost the center job", MODULE.check(moved, BASE)[0])
 
+    def test_another_unit_may_add_a_seat_with_the_same_call_sign(self):
+        base = centre_bundle([seat("OTHER")], {"OTHER": ["LOW"]})
+        base[f"{FIR}/acc_definitions.json"]["positions"] = [seat("SHARED", unit="XXXX_CTR")]
+        head = centre_bundle([seat("SHARED", ["departure"]), seat("OTHER")], {"OTHER": ["LOW"]})
+        head[f"{FIR}/acc_definitions.json"]["positions"] = [seat("SHARED", unit="XXXX_CTR")]
+        self.assertEqual([], MODULE.check(head, base))
+
+    def test_a_seat_moved_to_another_unit_still_needs_its_job(self):
+        head = centre_bundle([seat("OTHER")], {"OTHER": ["LOW"]})
+        head[f"{FIR}/acc_definitions.json"]["positions"] = [seat("CTRSEAT", ["final"], unit="XXXX_CTR")]
+        self.assertIn("CTRSEAT lost the center job", MODULE.check(head, BASE)[0])
+
 
 class CommandLineTests(unittest.TestCase):
     def test_base_ref_is_read_from_git(self):
