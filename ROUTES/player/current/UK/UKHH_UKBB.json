@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "origin": "UKHH",
+  "dest": "UKBB",
+  "routes": [
+    {
+      "id": "cea68d30",
+      "route": "UKHH DCT UDVIR P142 GOTAP DCT UKBB",
+      "created_at": "2026-12-08T08:44:05Z",
+      "creation_airac": "2612"
+    }
+  ]
+}
