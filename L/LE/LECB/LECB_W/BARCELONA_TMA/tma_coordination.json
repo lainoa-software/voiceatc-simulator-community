@@ -304,32 +304,100 @@
       "level": "A050"
     },
     {
-      "name": "LEBL_ARR_1_FIN",
-      "from": "LEBL_1_APP",
-      "to": "LEBL_F_APP",
+      "name": "LEBL_ARR_1_F24",
+      "from": "LEBLT1",
+      "to": "LEBLF24",
       "arrives": ["LEBL"],
-      "level": "A050"
+      "level": "A050",
+      "runways": ["24R", "24L"]
     },
     {
-      "name": "LEBL_ARR_2_FIN",
-      "from": "LEBL_2_APP",
-      "to": "LEBL_F_APP",
+      "name": "LEBL_ARR_1_F06",
+      "from": "LEBLT1",
+      "to": "LEBLF06",
       "arrives": ["LEBL"],
-      "level": "A050"
+      "level": "A050",
+      "runways": ["06L"]
     },
     {
-      "name": "LEBL_ARR_3_FIN",
-      "from": "LEBL_3_APP",
-      "to": "LEBL_F_APP",
+      "name": "LEBL_ARR_1_F02",
+      "from": "LEBLT1",
+      "to": "LEBLF02",
       "arrives": ["LEBL"],
-      "level": "A050"
+      "level": "A050",
+      "runways": ["02"]
     },
     {
-      "name": "LEBL_ARR_4_FIN",
-      "from": "LEBL_4_APP",
-      "to": "LEBL_F_APP",
+      "name": "LEBL_ARR_2_F24",
+      "from": "LEBLT2",
+      "to": "LEBLF24",
       "arrives": ["LEBL"],
-      "level": "A050"
+      "level": "A050",
+      "runways": ["24R", "24L"]
+    },
+    {
+      "name": "LEBL_ARR_2_F06",
+      "from": "LEBLT2",
+      "to": "LEBLF06",
+      "arrives": ["LEBL"],
+      "level": "A050",
+      "runways": ["06L"]
+    },
+    {
+      "name": "LEBL_ARR_2_F02",
+      "from": "LEBLT2",
+      "to": "LEBLF02",
+      "arrives": ["LEBL"],
+      "level": "A050",
+      "runways": ["02"]
+    },
+    {
+      "name": "LEBL_ARR_3_F24",
+      "from": "LEBLT3",
+      "to": "LEBLF24",
+      "arrives": ["LEBL"],
+      "level": "A050",
+      "runways": ["24R", "24L"]
+    },
+    {
+      "name": "LEBL_ARR_3_F06",
+      "from": "LEBLT3",
+      "to": "LEBLF06",
+      "arrives": ["LEBL"],
+      "level": "A050",
+      "runways": ["06L"]
+    },
+    {
+      "name": "LEBL_ARR_3_F02",
+      "from": "LEBLT3",
+      "to": "LEBLF02",
+      "arrives": ["LEBL"],
+      "level": "A050",
+      "runways": ["02"]
+    },
+    {
+      "name": "LEBL_ARR_4_F24",
+      "from": "LEBLT4",
+      "to": "LEBLF24",
+      "arrives": ["LEBL"],
+      "level": "A050",
+      "runways": ["24R", "24L"]
+    },
+    {
+      "name": "LEBL_ARR_4_F06",
+      "from": "LEBLT4",
+      "to": "LEBLF06",
+      "arrives": ["LEBL"],
+      "level": "A050",
+      "runways": ["06L"]
+    },
+    {
+      "name": "LEBL_ARR_4_F02",
+      "from": "LEBLT4",
+      "to": "LEBLF02",
+      "arrives": ["LEBL"],
+      "level": "A050",
+      "runways": ["02"]
     }
   ]
 }

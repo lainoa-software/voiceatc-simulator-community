@@ -50,6 +50,7 @@ class Seat:
     jobs: frozenset[str]
     services: frozenset[str]
     sectors: set[str] = field(default_factory=set)
+    unit: str = ""
 
 
 @dataclass
@@ -147,7 +148,7 @@ def load_tree(files: dict[str, dict]) -> Tree:
         units = {unit["id"]: unit for source in (parent_acc, document) for unit in source.get("units", [])}
         for position in document.get("positions", []):
             services = _services(units.get(position.get("unit"), {}))
-            seat = Seat(path, _jobs(position, services), services)
+            seat = Seat(path, _jobs(position, services), services, unit=position.get("unit", ""))
             tree.seats.setdefault(position["call_sign"], []).append(seat)
             local[folder, position["call_sign"]] = seat
     for path, document in files.items():
@@ -199,7 +200,12 @@ def check_kept_jobs(base: Tree, head: Tree) -> list[str]:
                     "removed together with its sectors."
                 )
             continue
-        for seat in after:
+        # Another unit may define the same call sign as a seat of its own (Barcelona's approach and
+        # the LECB centre both have LEBLDDX). Compare the seats on the units it had, unless none is
+        # left there, so a seat moved to another unit still keeps its jobs.
+        units_before = {seat.unit for seat in before}
+        same_unit = [seat for seat in after if seat.unit in units_before]
+        for seat in same_unit or after:
             lost = sorted(kept - seat.jobs)
             if lost:
                 problems.append(
