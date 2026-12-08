@@ -1,6 +1,6 @@
 {
   "asset_name": "misc-drawings-2612-full.zip",
-  "commit_sha": "90ec6dcf6fab84ec38cddaa5b91a4734bdee7fc2",
+  "commit_sha": "53206ec2b33b43821563daec3fc954c1b3202b16",
   "dataset": "misc_drawings",
   "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-08/misc-drawings-2612-full.zip",
   "entries": [
@@ -695,8 +695,8 @@
     }
   ],
   "entry_count": 106,
-  "generated_at": "2026-12-08T09:41:14Z",
-  "published_at": "2026-12-08T09:41:14Z",
+  "generated_at": "2026-12-08T11:50:54Z",
+  "published_at": "2026-12-08T11:50:54Z",
   "release_tag": "daily-2026-12-08",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "sha256": "b258804ce451685ec6faf2d1123166b4224e759269a8b2d9312bde2ae0559d58",

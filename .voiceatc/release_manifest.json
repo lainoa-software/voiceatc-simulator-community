@@ -70,8 +70,8 @@
       "size_bytes": 578153
     }
   },
-  "commit_sha": "90ec6dcf6fab84ec38cddaa5b91a4734bdee7fc2",
-  "published_at": "2026-12-08T09:41:14Z",
+  "commit_sha": "53206ec2b33b43821563daec3fc954c1b3202b16",
+  "published_at": "2026-12-08T11:50:54Z",
   "release_tag": "daily-2026-12-08",
   "release_title": "Daily Community Release - Tuesday 2026-12-08",
   "repo": "lainoa-software/voiceatc-simulator-community",
