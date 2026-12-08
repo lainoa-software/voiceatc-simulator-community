@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "origin": "UKDD",
+  "dest": "UKBB",
+  "routes": [
+    {
+      "id": "e878aac0",
+      "route": "UKDD DCT PEKIT L67 VEBI DCT UKBB",
+      "created_at": "2026-12-08T08:45:30Z",
+      "creation_airac": "2612"
+    }
+  ]
+}
