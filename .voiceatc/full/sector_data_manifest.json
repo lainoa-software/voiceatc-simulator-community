@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "53206ec2b33b43821563daec3fc954c1b3202b16",
+  "commit_sha": "bbc76530b33fca5b81b67b5a45abc6a4cab4ea6c",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-08/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-09/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -3658,20 +3658,20 @@
         "tma_coordination": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_coordination.json",
           "requires": ["community.airspace_files"],
-          "sha256": "ab9ec75cce8920a96c438a25d7972624a8226030419f33426500dcde38c973c1",
-          "size_bytes": 6948
+          "sha256": "ba015f3f5d70716f0c78ac8ebc122d4ea853d595cbe5fdb93d7aeb70167b478f",
+          "size_bytes": 8384
         },
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "69b4d469022df88cf488ab0c5089639f897456f6d2798a9fb4139365a79ef5be",
-          "size_bytes": 2664
+          "sha256": "2e6a98aafc7b53ce4ceb21f78f2a3efe211c665fa15fde05bfe64207b8ee862f",
+          "size_bytes": 2950
         },
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_layout.json",
           "requires": ["community.airspace_files"],
-          "sha256": "49c8692deb7841250bb6431610e0de1b1d835f257680e2456f3006de8e5e2cda",
-          "size_bytes": 2901
+          "sha256": "8e916b9de393d93b550c1433b14eb6a2e7074a211aade3aea49e904e37c90cd0",
+          "size_bytes": 2835
         }
       },
       "id": "L/LE/LECB/LECB_W/BARCELONA_TMA",
@@ -10342,10 +10342,10 @@
     }
   ],
   "entry_count": 434,
-  "generated_at": "2026-12-08T11:50:54Z",
-  "published_at": "2026-12-08T11:50:54Z",
-  "release_tag": "daily-2026-12-08",
+  "generated_at": "2026-12-09T12:43:31Z",
+  "published_at": "2026-12-09T12:43:31Z",
+  "release_tag": "daily-2026-12-09",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "435050474f2d6835e568c578e0cd6f4f5a57edc5397503b7c711e550441d3423",
-  "size_bytes": 1771615
+  "sha256": "bc1e3552cb98a192c39374e78e12d3bb746110bb90430457392d4c70924975f1",
+  "size_bytes": 1771837
 }
