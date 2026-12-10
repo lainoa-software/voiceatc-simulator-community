@@ -1,10 +1,10 @@
 {
-  "commit_sha": "bbc76530b33fca5b81b67b5a45abc6a4cab4ea6c",
+  "commit_sha": "a4efb9e18c9f5192471e797ee6d159157354217b",
   "current": {
     "airac": "2612",
     "asset_name": "player-routes-2612.tsv",
     "content_type": "text/tab-separated-values; charset=utf-8",
-    "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-09/player-routes-2612.tsv",
+    "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-10/player-routes-2612.tsv",
     "pair_count": 697,
     "route_count": 697,
     "sha256": "07575fbd6d0a50973f2cf752d76fb4594e643fd91003c29944ac0814e5ebba69",
@@ -14,14 +14,14 @@
     "airac": "2503",
     "asset_name": "player-routes-default-2503.tsv",
     "content_type": "text/tab-separated-values; charset=utf-8",
-    "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-09/player-routes-default-2503.tsv",
+    "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-10/player-routes-default-2503.tsv",
     "pair_count": 12,
     "route_count": 16,
     "sha256": "c0933a369d70096974e817e56de6fd04d99826aa330ccdad71b6d221ab139f4e",
     "size_bytes": 1039
   },
-  "published_at": "2026-12-09T12:43:31Z",
-  "release_tag": "daily-2026-12-09",
+  "published_at": "2026-12-10T15:20:56Z",
+  "release_tag": "daily-2026-12-10",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 1
 }
