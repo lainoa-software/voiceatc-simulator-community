@@ -201,17 +201,19 @@ def check_kept_jobs(base: Tree, head: Tree) -> list[str]:
                 )
             continue
         # Another unit may define the same call sign as a seat of its own (Barcelona's approach and
-        # the LECB centre both have LEBLDDX). Compare the seats on the units it had, unless none is
-        # left there, so a seat moved to another unit still keeps its jobs.
+        # the LECB centre both have LEBLDDX), so each unit's seats keep that unit's jobs. A unit
+        # with no seat left hands its jobs to the seats on new units, so a moved seat keeps them.
         units_before = {seat.unit for seat in before}
-        same_unit = [seat for seat in after if seat.unit in units_before]
-        for seat in same_unit or after:
-            lost = sorted(kept - seat.jobs)
-            if lost:
-                problems.append(
-                    f"{seat.file}: {call_sign} lost the {', '.join(lost)} job. "
-                    "Centre and tower jobs can't be removed from a seat."
-                )
+        moved = [seat for seat in after if seat.unit not in units_before] or after
+        for unit in sorted(units_before):
+            unit_kept = set().union(*(seat.jobs for seat in before if seat.unit == unit)) - APPROACH_JOBS
+            for seat in [seat for seat in after if seat.unit == unit] or moved:
+                lost = sorted(unit_kept - seat.jobs)
+                if lost:
+                    problems.append(
+                        f"{seat.file}: {call_sign} lost the {', '.join(lost)} job. "
+                        "Centre and tower jobs can't be removed from a seat."
+                    )
     return problems
 
 
