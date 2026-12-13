@@ -2549,10 +2549,10 @@
       }
     }
   },
-  "commit_sha": "7e5361f582530c885aca291a71ea02ab32b144d8",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-12/sector-data-2612.zip",
-  "published_at": "2026-12-12T15:33:45Z",
-  "release_tag": "daily-2026-12-12",
+  "commit_sha": "b8b007933f59058675b6a7e517d60db470f0f910",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-13/sector-data-2612.zip",
+  "published_at": "2026-12-13T14:24:40Z",
+  "release_tag": "daily-2026-12-13",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 2,
   "sha256": "c078be5b7e09c827470a11d8e9ad8fe48ef7bd2e8b98cb04241b3a62302497b4",
