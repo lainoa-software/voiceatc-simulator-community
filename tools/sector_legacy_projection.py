@@ -48,7 +48,6 @@ _BUNDLE_PATH_TO_LEGACY = {
     "L/LE/LECB/LECP/PALMA_TMA": "L/LE/LECB/LECB_E/PALMA_TMA",
     "L/LE/LECB/LECL/VALENCIA_TMA": "L/LE/LECB/LECB_W/VALENCIA_TMA",
 }
-_LEGACY_TO_BUNDLE_PATH = {v: k for k, v in _BUNDLE_PATH_TO_LEGACY.items()}
 
 _LEG_TYPE_TO_TERM = {
     "initial_fix": "IF",
@@ -82,10 +81,6 @@ def legacy_path_for_bundle(bundle_path: str, index_entry: dict[str, object] | No
     if isinstance(index_entry, dict) and index_entry.get("legacy_bundle_path"):
         return str(index_entry["legacy_bundle_path"])
     return _BUNDLE_PATH_TO_LEGACY.get(bundle_path, bundle_path)
-
-
-def schema3_path_for_legacy_bundle(legacy_bundle_path: str) -> str:
-    return _LEGACY_TO_BUNDLE_PATH.get(legacy_bundle_path, legacy_bundle_path)
 
 
 def _canonical_lf(raw_bytes: bytes) -> bytes:
@@ -1502,39 +1497,6 @@ def _merge_proc_single_docs(
     return out
 
 
-def project_procedure_options_payload(
-    use_doc: dict[str, object] | None,
-    climb_doc: dict[str, object] | None = None,
-    dep_doc: dict[str, object] | None = None,
-) -> bytes:
-    """Reconstruct legacy procedure_options.json bytes from schema-3 procedure files."""
-    if isinstance(use_doc, dict) and use_doc.get("schema") != 3 and climb_doc is None and dep_doc is None:
-        # Legacy/schema-2 dict caller
-        converted = _convert_with_airac_overrides(use_doc, lambda d: d)
-        return (json.dumps(converted, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
-    airport = ""
-    for d in (use_doc, climb_doc, dep_doc):
-        if isinstance(d, dict) and d.get("airport"):
-            airport = str(d["airport"]).strip().upper()
-            break
-    base = _merge_proc_single_docs(
-        _resolve_default_doc(use_doc) if use_doc else None,
-        _resolve_default_doc(climb_doc) if climb_doc else None,
-        _resolve_default_doc(dep_doc) if dep_doc else None,
-        airport=airport,
-    )
-    overrides: dict[str, object] = {}
-    for tier in airac_overrides.TIERS:
-        u_t = (use_doc or {}).get("airac_overrides", {}).get(tier) if isinstance((use_doc or {}).get("airac_overrides"), dict) else None
-        c_t = (climb_doc or {}).get("airac_overrides", {}).get(tier) if isinstance((climb_doc or {}).get("airac_overrides"), dict) else None
-        v_t = (dep_doc or {}).get("airac_overrides", {}).get(tier) if isinstance((dep_doc or {}).get("airac_overrides"), dict) else None
-        if u_t or c_t or v_t:
-            overrides[tier] = _merge_proc_single_docs(u_t, c_t, v_t, airport=airport)
-    if overrides:
-        base["airac_overrides"] = overrides
-    return (json.dumps(base, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
-
-
 CANONICAL_TO_LEGACY_UNIT_ALIASES: dict[str, str] = {
     "EDDF_APP": "DF_APP",
     "EDDF_TWR": "DF_TWR",
@@ -1633,18 +1595,6 @@ def _convert_map_display_single(
             rewritten[aliases.get(upper, str(raw_key))] = block
         out["positions"] = rewritten
     return out
-
-
-def project_map_display_payload(
-    doc: dict[str, object],
-    *,
-    airport: str = "",
-    unit_aliases: dict[str, str] | None = None,
-) -> bytes:
-    converted = _convert_with_airac_overrides(
-        doc, lambda d: _convert_map_display_single(d, airport=airport, unit_aliases=unit_aliases)
-    )
-    return (json.dumps(converted, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
 
 
 def _lookup_frozen_file_entry(
