@@ -369,7 +369,7 @@ class GatedKeyTests(unittest.TestCase):
         return GATES.check_gated_keys(root, GATES.load_capability_fallbacks(root))
 
     def test_new_position_field_without_fallback_fails_validation(self) -> None:
-        # Community PR 419's shape: seat_kind added to a TMA with no copy for older builds.
+        # seat_kind added to a TMA with no copy for older builds.
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             _bundle_with_seat_kind(root, None, [])

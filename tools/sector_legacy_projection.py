@@ -1399,7 +1399,6 @@ def _merge_proc_single_docs(
     if isinstance(climb_doc, dict) and "initial_climb_ft" in climb_doc:
         defaults["init_climb"] = climb_doc["initial_climb_ft"]
 
-    # Process procedure_use rows into defaults / stars / sids / iaps / transitions / configs / runways
     if isinstance(use_doc, dict):
         for row in use_doc.get("use", []) or []:
             if not isinstance(row, dict):
@@ -1446,7 +1445,6 @@ def _merge_proc_single_docs(
     if defaults:
         out["defaults"] = defaults
 
-    # Process initial_climb exceptions
     if isinstance(climb_doc, dict):
         for ex in climb_doc.get("exceptions", []) or []:
             if not isinstance(ex, dict) or "initial_climb_ft" not in ex:
@@ -1475,7 +1473,6 @@ def _merge_proc_single_docs(
                     else:
                         cm["init_climb"] = ic
 
-    # Process departure_variants
     if isinstance(dep_doc, dict) and isinstance(dep_doc.get("sids"), dict):
         for sid_id, s_entry in dep_doc["sids"].items():
             if not isinstance(s_entry, dict):
@@ -1855,7 +1852,6 @@ def project_legacy_file_bytes(
             if va_cand.is_file():
                 src_path = va_cand
         for old_p, new_p in _BUNDLE_PATH_TO_LEGACY.items():
-            # reverse check: legacy path uses new_p
             if norm.startswith(new_p + "/"):
                 cand = root / (old_p + norm[len(new_p):])
                 if cand.is_file():

@@ -84,7 +84,7 @@ class VisualProceduresPortfolioTests(unittest.TestCase):
 
     def test_sweetwater_branch_flies_the_charted_downwind_base_and_final(self) -> None:
         # The plate's arrows run from STEPN east past KLOMN, turn base south after
-        # State Route 125, then join the 275 final; PR #131 had reversed this.
+        # State Route 125, then join the 275 final.
         procedure = airport_file("KSAN")["procedures"][0]
         variants = {variant["id"]: variant for variant in procedure["variants"]}
         branch = variants["MZB_R084_EAST_BRANCH"]

@@ -304,7 +304,7 @@ def _validate_projection_pair(
                 f"{legacy_path}: legacy projection {field} differs from {rich_path}"
             )
     # The projection rewrites only KJFK rows and copies every other line byte for
-    # byte, so a routes.tsv edit without re-projection (#238) shows up here.
+    # byte, so a routes.tsv edit without re-projection shows up here.
     rich_lines = rich_path.read_bytes().splitlines(keepends=True)
     legacy_lines = legacy_path.read_bytes().splitlines(keepends=True)
     for line_number, (rich_line, legacy_line) in enumerate(zip(rich_lines, legacy_lines), start=1):
