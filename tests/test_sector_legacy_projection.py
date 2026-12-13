@@ -444,7 +444,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
             REPO_ROOT, source_bundles, force_generate=True
         )
 
-        # Regression checks for Finding 3 (pos_airports on every position) and Finding 2 (is_delegation).
+        # pos_airports on every position, and is_delegation.
         mke_inf = json.loads(projection["projected_bytes"]["K/KZAU/MILWAUKEE_TMA/sector_influence.json"].decode("utf-8"))
         self.assertEqual(
             {r["sector_id"] for r in mke_inf["sector_influences"]},
@@ -465,7 +465,7 @@ class SectorLegacyProjectionTests(unittest.TestCase):
         gal_sd = json.loads(projection["projected_bytes"]["L/LE/LECM/LECM_R1/GALICIA_TMA/sector_definitions.json"].decode("utf-8"))
         self.assertEqual(sum(1 for r in gal_sd["sector_definitions"] if r.get("delegation") is True), 2)
 
-        # Named intentional schema-3 / patch-0006 differences for sector_influence.json (all other 120 match exactly):
+        # Named intentional schema-3 differences for sector_influence.json (all other 120 match exactly):
         intentional_influence_diffs = {
             "E/ED/EDGG/FRANKFURT_MAIN_TMA",  # adds split DFAN/DFAS and neighbours EDDS_APP/EDDL_APP
             "E/ED/EDMM/EDDM_TMA",          # schema-3 config-level airports widen DMN*/DMS*

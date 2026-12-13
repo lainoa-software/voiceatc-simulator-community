@@ -164,8 +164,7 @@ def _validate_registry(registry: dict[str, Any]) -> list[str]:
 
     # A nationality area is the first two letters of its FIR code, so its first
     # letter is the region. Registering it anywhere else makes the registry agree
-    # with a misfiled folder instead of catching it: France, Greece, Italy,
-    # Austria, Portugal and Switzerland sat under 'E' that way for a month.
+    # with a misfiled folder instead of catching it.
     for region, areas in _nationalities.items():
         if not isinstance(areas, list):
             errors.append(f"registry: nationality areas for region '{region}' must be an array")

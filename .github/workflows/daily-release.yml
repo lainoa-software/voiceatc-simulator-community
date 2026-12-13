@@ -716,9 +716,9 @@ jobs:
           python tools/visual_procedures_manifest.py --write --preserve-published-at
           python tools/visual_go_arounds_manifest.py --write --preserve-published-at
           python tools/visual_sight_references_manifest.py --write --preserve-published-at
-          # Strict verification belongs after the write, never before it. The
-          # preflight used to run these, so a manifest that lagged main failed the
-          # release at the step before the one that would have repaired it.
+          # Strict verification belongs after the write, never before it: a
+          # manifest that lags main would fail the release before the step that
+          # repairs it.
           python tools/constraints_manifest.py --validate-only
           python tools/procedure_options_manifest.py --validate-only
           python tools/map_display_manifest.py --validate-only

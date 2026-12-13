@@ -38,9 +38,6 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-# ---------------------------------------------------------------------------
-# Ensure tools/ directory is on sys.path so sibling imports work
-# ---------------------------------------------------------------------------
 _TOOLS_DIR = Path(__file__).resolve().parent
 if str(_TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(_TOOLS_DIR))
@@ -53,15 +50,8 @@ from routes_connectivity_check import (  # noqa: E402
     load_airport_aliases,
 )
 
-# ---------------------------------------------------------------------------
-# AIRAC guard constant
-# ---------------------------------------------------------------------------
 _PROTECTED_AIRAC_MAX = 2503  # inclusive — 2503 is the bundled default
 
-
-# ---------------------------------------------------------------------------
-# Per-route outcome
-# ---------------------------------------------------------------------------
 
 @dataclass
 class RouteOutcome:
@@ -75,9 +65,6 @@ def _is_lainoa(author: str) -> bool:
     return author.strip() in ("LainoaSoftware", "")
 
 
-# ---------------------------------------------------------------------------
-# Core validation — delegated wholesale to the contribution gate
-# ---------------------------------------------------------------------------
 
 def _validate_rows(
     routes_path: Path,
@@ -92,13 +79,7 @@ def _validate_rows(
 
     routes_connectivity_check.validate_routes is the single implementation of
     "would the game fly this route", so this tool calls it rather than keeping a
-    second copy that can drift.  The copy it used to keep resolved hops through
-    the compacted graph, which rejects any route naming a fix the graph bake
-    collapsed, an oceanic lat/lon point the graph does not hold, or an airway
-    Navigraph splits across FIRs — and it read the last fix off the raw token
-    list, so every route ending "... DCT <dest>" failed the STAR entry check on
-    the literal token DCT.  Against AIRAC 2608 that pair of faults marked 73,941
-    of 99,869 routes for rebuild where the shared checker marks 3,904.
+    second copy that can drift.
 
     validate_routes walks the file itself, so its findings are grouped back onto
     rows by line number, which parse_routes_file assigns uniquely.
@@ -133,9 +114,6 @@ def _validate_rows(
     return outcomes
 
 
-# ---------------------------------------------------------------------------
-# TSV reconstruction helpers
-# ---------------------------------------------------------------------------
 
 def _read_raw_lines(routes_path: Path) -> list[str]:
     """Read all lines preserving exact content (including blanks)."""
@@ -162,17 +140,14 @@ def _write_migration_tsv(
         for i, raw_line in enumerate(source_lines):
             line = raw_line.rstrip("\r\n")
 
-            # First line: replace AIRAC header
             if i == 0:
                 fh.write(f"airac {target_airac}\n")
                 continue
 
-            # Column-name header row — write verbatim
             if line.upper().startswith("ORIGIN\t"):
                 fh.write(raw_line if raw_line.endswith(("\n", "\r")) else raw_line + "\n")
                 continue
 
-            # Empty or whitespace-only lines — preserve
             if not line.strip():
                 fh.write(raw_line if raw_line.endswith(("\n", "\r")) else raw_line + "\n")
                 continue
@@ -192,9 +167,6 @@ def _write_migration_tsv(
                 fh.write(raw_line if raw_line.endswith(("\n", "\r")) else raw_line + "\n")
 
 
-# ---------------------------------------------------------------------------
-# Report generation
-# ---------------------------------------------------------------------------
 
 def _build_json_report(
     target_airac: str,
@@ -327,9 +299,6 @@ def _build_md_report(report: dict, max_community_display: int = 50) -> str:
     return "\n".join(lines) + "\n"
 
 
-# ---------------------------------------------------------------------------
-# Main
-# ---------------------------------------------------------------------------
 
 def main() -> int:
     parser = argparse.ArgumentParser(
@@ -359,9 +328,7 @@ def main() -> int:
 
     target_airac = args.target_airac.strip()
 
-    # -----------------------------------------------------------------------
-    # Hard guard: never modify routes for the bundled default AIRAC or older
-    # -----------------------------------------------------------------------
+    # Hard guard: never modify routes for the bundled default AIRAC or older.
     if not target_airac.isdigit() or len(target_airac) != 4:
         print(f"ERROR: --target-airac must be a 4-digit AIRAC cycle, got: {target_airac!r}",
               file=sys.stderr)
@@ -382,9 +349,6 @@ def main() -> int:
     report_json_path = Path(args.report_json)
     report_md_path = Path(args.report_md) if args.report_md.strip() else None
 
-    # -----------------------------------------------------------------------
-    # Validate inputs
-    # -----------------------------------------------------------------------
     for label, path in [("routes", routes_path), ("graph", graph_path)]:
         if not path.exists():
             print(f"ERROR: {label} file not found: {path}", file=sys.stderr)
@@ -403,9 +367,6 @@ def main() -> int:
         )
         return 1
 
-    # -----------------------------------------------------------------------
-    # Parse routes
-    # -----------------------------------------------------------------------
     print(f"Parsing routes: {routes_path}")
     try:
         source_airac, rows = parse_routes_file(routes_path)
@@ -414,9 +375,6 @@ def main() -> int:
         return 1
     print(f"  Source AIRAC: {source_airac}  |  Routes: {len(rows):,}")
 
-    # -----------------------------------------------------------------------
-    # Validate every non-blank route
-    # -----------------------------------------------------------------------
     print(f"Validating {len(rows):,} routes against AIRAC {target_airac} navdata…")
     print(f"  Navdata: {navdata_path}", flush=True)
     print(f"  Graph:   {graph_path} (FRA DCT warnings only)", flush=True)
@@ -429,9 +387,6 @@ def main() -> int:
         print(f"ERROR validating routes: {exc}", file=sys.stderr)
         return 1
 
-    # -----------------------------------------------------------------------
-    # Summary
-    # -----------------------------------------------------------------------
     lainoa_count = sum(1 for o in outcomes if o.category == "lainoa_rebuild")
     community_count = sum(1 for o in outcomes if o.category == "community_flag")
     ok_count = sum(1 for o in outcomes if o.category == "ok")
@@ -440,18 +395,12 @@ def main() -> int:
     print(f"  LainoaSoftware to rebuild:   {lainoa_count:,}")
     print(f"  Community routes to review:  {community_count:,}")
 
-    # -----------------------------------------------------------------------
-    # Build blank-keys set for migration TSV
-    # -----------------------------------------------------------------------
     blank_keys: set[tuple[str, str]] = {
         (o.row.origin, o.row.dest)
         for o in outcomes
         if o.category == "lainoa_rebuild"
     }
 
-    # -----------------------------------------------------------------------
-    # Write migration_ready.tsv
-    # -----------------------------------------------------------------------
     print(f"\nWriting migration_ready.tsv: {output_tsv}")
     try:
         source_lines = _read_raw_lines(routes_path)
@@ -460,9 +409,6 @@ def main() -> int:
         print(f"ERROR writing migration TSV: {exc}", file=sys.stderr)
         return 1
 
-    # -----------------------------------------------------------------------
-    # Write reports
-    # -----------------------------------------------------------------------
     report = _build_json_report(
         target_airac, source_airac, graph_path, navdata_path, outcomes
     )

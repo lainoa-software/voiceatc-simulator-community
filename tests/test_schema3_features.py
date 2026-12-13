@@ -1287,7 +1287,7 @@ class CapabilityFallbacksTests(unittest.TestCase):
                 [r["name"] for r in json.loads(generated[f"feature_variants/{tma}/tma_coordination.json"])["agreements"]],
             )
 
-        # Case B: tma_layout.json is in capability_fallbacks; tma_coordination.json is not, and uses #359 features.
+        # Case B: tma_layout.json is in capability_fallbacks; tma_coordination.json is not, and uses sector ends and a neighbour centre.
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             build_acc_fixture(

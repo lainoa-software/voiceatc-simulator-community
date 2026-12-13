@@ -98,11 +98,6 @@ def _safe_repo_paths(paths: list[str], dataset_label: str) -> list[str]:
     return normalized
 
 
-def build_deterministic_zip(root: Path, repo_paths: list[str], output_path: Path) -> dict[str, object]:
-    archive_sources = {repo_path: repo_path for repo_path in repo_paths}
-    return build_deterministic_zip_from_sources(root, archive_sources, output_path)
-
-
 def build_deterministic_zip_from_sources(
     root: Path,
     archive_sources: dict[str, str],

@@ -72,7 +72,6 @@ USE_FILENAME = "procedure_use.json"
 CLIMB_FILENAME = "initial_climb.json"
 VARIANTS_FILENAME = "departure_variants.json"
 BUCKETS = ("stars", "sids", "iaps")
-USE_BUCKETS = ("sids", "stars", "approaches", "transitions")
 USE_ROW_KINDS = ("all", "sids", "stars", "approaches", "transitions")
 USE_ROW_KEYS = {"kind", "spawn", "configs", "runways", "aircraft", "join_from", *USE_ROW_KINDS[1:]}
 CLIMB_RULE_KINDS = ("route_contains", "aircraft_type", "utc_window", "fallback")

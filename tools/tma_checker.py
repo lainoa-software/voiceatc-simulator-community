@@ -33,10 +33,8 @@ RULES_PATH = Path(__file__).with_name("tma_rules.json")
 RULES = json.loads(RULES_PATH.read_text(encoding="utf-8"))
 SERVICES: dict[str, dict] = RULES["services"]
 SERVICE_LIST = ", ".join(SERVICES)
-PLAYABLE = [name for name, row in SERVICES.items() if row["playable"]]
 
 ICAO_RE = re.compile(r"^[A-Z0-9]{4}$")
-SECTOR_RE = re.compile(r"^[A-Z0-9_]+$")
 ZONE_KINDS: list[str] = list(RULES.get("zone_kinds", []))
 POSITION_ROLES: list[str] = list(RULES.get("position_roles", []))
 MAP_KINDS: tuple[str, ...] = ("tower", "approach", "center")

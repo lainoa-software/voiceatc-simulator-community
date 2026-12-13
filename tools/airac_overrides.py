@@ -91,14 +91,6 @@ def _configuration_refs(value: object, sector: bool) -> set[str]:
     return found
 
 
-def full_repo_paths(gated: dict) -> list[str]:
-    paths = set()
-    for entry in gated["full_entries"]:
-        for item in entry.get("files", {"content": entry}).values():
-            paths.add(item["repo_path"])
-    return sorted(paths)
-
-
 def default_entry(root: Path, entry: dict, *, projected_bytes: dict[str, bytes] | None = None) -> dict:
     """Materialize legacy bytes separately, never overwrite a contributor's file."""
     result = deepcopy(entry)
