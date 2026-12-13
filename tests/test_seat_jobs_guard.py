@@ -143,6 +143,20 @@ class KeptJobsTests(unittest.TestCase):
         head[f"{FIR}/acc_definitions.json"]["positions"] = [seat("SHARED", unit="XXXX_CTR")]
         self.assertEqual([], MODULE.check(head, base))
 
+    def test_a_call_sign_shared_by_a_centre_seat_and_an_approach_seat_passes_unchanged(self):
+        files = centre_bundle([seat("SHARED", ["departure"]), seat("OTHER")], {"OTHER": ["LOW"]})
+        files[f"{FIR}/acc_definitions.json"]["positions"] = [seat("SHARED", unit="XXXX_CTR")]
+        self.assertEqual([], MODULE.check(files, files))
+
+    def test_the_centre_seat_of_a_shared_call_sign_still_needs_its_job(self):
+        base = centre_bundle([seat("SHARED", ["departure"]), seat("OTHER")], {"OTHER": ["LOW"]})
+        base[f"{FIR}/acc_definitions.json"]["positions"] = [seat("SHARED", unit="XXXX_CTR")]
+        head = centre_bundle([seat("SHARED", ["departure"]), seat("OTHER")], {"OTHER": ["LOW"]})
+        head[f"{FIR}/acc_definitions.json"]["positions"] = [seat("SHARED", ["final"], unit="XXXX_CTR")]
+        problems = MODULE.check(head, base)
+        self.assertEqual(1, len(problems))
+        self.assertIn(f"{FIR}/acc_definitions.json: SHARED lost the center job", problems[0])
+
     def test_a_seat_moved_to_another_unit_still_needs_its_job(self):
         head = centre_bundle([seat("OTHER")], {"OTHER": ["LOW"]})
         head[f"{FIR}/acc_definitions.json"]["positions"] = [seat("CTRSEAT", ["final"], unit="XXXX_CTR")]
