@@ -39,6 +39,7 @@ ZONE_KINDS: list[str] = list(RULES.get("zone_kinds", []))
 POSITION_ROLES: list[str] = list(RULES.get("position_roles", []))
 MAP_KINDS: tuple[str, ...] = ("tower", "approach", "center")
 SEAT_KINDS: tuple[str, ...] = ("approach", "center")
+COUNTERS = ("ARRIVALS", "DEPARTURES", "CROSSINGS")
 FREQ_RE = re.compile(r"^\d{3}\.\d{3}$")
 LEVEL_RE = re.compile(r"^(?:[FA]\d{3}|EVEN|ODD)$")
 CODE_RE = re.compile(RULES["code_pattern"])
@@ -48,7 +49,8 @@ KEYS = {
     "layout_root": {"configurations", "runway_combinations"},
     "coordination_root": {"agreements"},
     "unit": {"id", "call_sign", "part_of", "title", "services", "airport", "unassigned_frequencies"},
-    "position": {"call_sign", "unit", "frequency", "roles", "airports", "map_kind", "seat_kind", "name"},
+    "position": {"call_sign", "unit", "frequency", "roles", "airports", "counters", "map_kind",
+                 "seat_kind", "name"},
     "zone": {"sector", "kind", "airport"},
     "configuration_entry": {"positions", "airports", "valid_for_runways", "acc_configurations", "preferred"},
     "runway_combination": {"id", "title", "airports"},
@@ -404,6 +406,7 @@ def _check_positions(w: _Walk, payload: dict, units: dict[str, dict]) -> dict[st
             for a_index, code in enumerate(w.array(pos, "airports", where)):
                 if not isinstance(code, str) or not ICAO_RE.search(code):
                     w.add("TMA_AIRPORT_INVALID", f"{where}.airports[{a_index}]", code)
+        _check_counters(w, pos, where)
         if "name" in pos:
             w.text(pos, "name", where)
         _check_map_kind(w, pos, where)
@@ -422,6 +425,20 @@ def _check_map_kind(w: _Walk, node: dict, where: str) -> None:
     value = node["map_kind"]
     if not isinstance(value, str) or value not in MAP_KINDS:
         w.add("TMA_FIELD_SHAPE", f"{where}.map_kind", f"one of: {', '.join(MAP_KINDS)}")
+
+
+def _check_counters(w: _Walk, node: dict, where: str) -> None:
+    if "counters" not in node:
+        return
+    seen: set[str] = set()
+    for index, word in enumerate(w.array(node, "counters", where)):
+        counter_where = f"{where}.counters[{index}]"
+        if not isinstance(word, str) or word not in COUNTERS:
+            w.add("TMA_FIELD_SHAPE", counter_where, f"one of: {', '.join(COUNTERS)}")
+        elif word in seen:
+            w.add("TMA_ID_DUPLICATE", counter_where, word)
+        else:
+            seen.add(word)
 
 
 def _check_seat_kind(w: _Walk, node: dict, where: str) -> None:
