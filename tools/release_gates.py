@@ -228,6 +228,7 @@ BASELINE_KEYS: dict[str, frozenset[str]] = {
 GATED_KEYS: dict[str, dict[str, str]] = {
     "position": {
         "airports": "community.seat_airports",
+        "counters": "community.seat_counters",
         "map_kind": "community.position_map_kind",
         "seat_kind": "community.seat_kind",
         "name": "community.seat_kind",
