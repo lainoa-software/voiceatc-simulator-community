@@ -10,7 +10,7 @@
       },
       "6HW": {
         "positions": {
-          "LEBLF24": ["LEBLFW", "LEBLCTR"],
+          "LEBLF24": ["LEBLF24", "LEBLCTR"],
           "LEBLT1": ["LEBLT1W"],
           "LEBLT2": ["LEBLT2W"],
           "LEBLT3": ["LEBLT3W"],
