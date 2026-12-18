@@ -45,6 +45,7 @@
       "unit": "LEBLAPP",
       "frequency": "119.105",
       "roles": ["final"],
+      "counters": ["ARRIVALS"],
       "seat_kind": "approach"
     },
     {
@@ -52,6 +53,7 @@
       "unit": "LEBLAPP",
       "frequency": "119.105",
       "roles": ["final"],
+      "counters": ["ARRIVALS"],
       "seat_kind": "approach"
     },
     {
@@ -59,6 +61,7 @@
       "unit": "LEBLAPP",
       "frequency": "119.105",
       "roles": ["final"],
+      "counters": ["ARRIVALS"],
       "seat_kind": "approach"
     },
     {

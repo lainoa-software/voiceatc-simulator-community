@@ -184,7 +184,8 @@
       "community.acc_configuration_links",
       "community.seat_handoffs",
       "community.setup_follows_player",
-      "community.seat_kind"
+      "community.seat_kind",
+      "community.seat_counters"
     ],
     "files": [
       "sector_definitions.json",
