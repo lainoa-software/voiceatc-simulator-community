@@ -27,7 +27,7 @@
       },
       "6GE": {
         "positions": {
-          "LEBLF06": ["LEBLFE", "LEBLCTR"],
+          "LEBLF06": ["LEBLF06", "LEBLCTR"],
           "LEBLT1": ["LEBLT1E"],
           "LEBLT2": ["LEBLT2E"],
           "LEBLT3": ["LEBLT3E"],
