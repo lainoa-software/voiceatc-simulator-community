@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2612-full.zip",
-  "commit_sha": "baad7c7d0dca99d39a04bdbbb1332719deb3e717",
+  "commit_sha": "ee73868412e26f7d5fcc1c16597f650d99cee798",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-18/sector-data-2612-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-19/sector-data-2612-full.zip",
   "entries": [
     {
       "files": {
@@ -3664,8 +3664,8 @@
         "tma_definitions": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "2e6a98aafc7b53ce4ceb21f78f2a3efe211c665fa15fde05bfe64207b8ee862f",
-          "size_bytes": 2950
+          "sha256": "d8926b1650e21669ae9fe2c94ec225e8f9bae654f455de65ea790fd6558282b0",
+          "size_bytes": 3046
         },
         "tma_layout": {
           "repo_path": "feature_variants/L/LE/LECB/LECB_W/BARCELONA_TMA/tma_layout.json",
@@ -3679,6 +3679,7 @@
         "community.acc_configuration_links",
         "community.airspace_files",
         "community.neighbour_centers",
+        "community.seat_counters",
         "community.seat_handoffs",
         "community.seat_kind",
         "community.setup_follows_player"
@@ -10342,10 +10343,10 @@
     }
   ],
   "entry_count": 434,
-  "generated_at": "2026-12-18T06:32:00Z",
-  "published_at": "2026-12-18T06:32:00Z",
-  "release_tag": "daily-2026-12-18",
+  "generated_at": "2026-12-19T06:09:06Z",
+  "published_at": "2026-12-19T06:09:06Z",
+  "release_tag": "daily-2026-12-19",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "bc1e3552cb98a192c39374e78e12d3bb746110bb90430457392d4c70924975f1",
-  "size_bytes": 1771837
+  "sha256": "328a1be6056b2b4406d5e8838ae40cb30cf9317f81ae7e947df085acbc998be7",
+  "size_bytes": 1771869
 }
