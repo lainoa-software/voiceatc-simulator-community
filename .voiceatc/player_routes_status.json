@@ -846,6 +846,13 @@
           "status": "ok"
         }
       },
+      "LOWI_EDDL": {
+        "cf17c297": {
+          "checked_airac": "2612",
+          "reasons": [],
+          "status": "ok"
+        }
+      },
       "LOWW_RKSI": {
         "86c726e5": {
           "checked_airac": "2612",
@@ -5107,7 +5114,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T07:12:08Z",
+  "generated_at": "2026-12-23T16:16:30Z",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 1
 }
