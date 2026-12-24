@@ -1,23 +1,23 @@
 {
-  "airac": "2612",
-  "asset_name": "routes-2612.tsv",
-  "commit_sha": "8635558c90c8296dab48103c7a3599ae80af4e88",
+  "airac": "2613",
+  "asset_name": "routes-2613.tsv",
+  "commit_sha": "e0e3d40b6b625bf0935a3eac4e95c0e222a249c6",
   "compatibility_fallback": false,
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-24/routes-2612.tsv",
-  "published_at": "2026-12-24T07:23:09Z",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-24/routes-2613.tsv",
+  "published_at": "2026-12-24T19:30:12Z",
   "release_tag": "daily-2026-12-24",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "rich_routes_tsv": {
-    "asset_name": "routes-rich-2612.tsv",
-    "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-24/routes-rich-2612.tsv",
+    "asset_name": "routes-rich-2613.tsv",
+    "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-24/routes-rich-2613.tsv",
     "projection_id": "rich_route_coordinates_v1",
-    "route_count": 100273,
-    "sha256": "c637c87c95410097a70259b1dc1112cd44daa49a722658e72ef43de4ea6991d0",
-    "size_bytes": 12261903
+    "route_count": 100292,
+    "sha256": "b2dbbe415937a899465dc3c4990c5000508736c0ebb1af27e5ac3497067fa859",
+    "size_bytes": 12258515
   },
-  "route_count": 100273,
+  "route_count": 100292,
   "schema_version": 2,
-  "sha256": "64caa55bda2f961cb5429a57827cf3f5f539527b3899f99c006d55de6d2ffade",
-  "size_bytes": 12262932,
-  "source_airac": "2612"
+  "sha256": "eb2bc5b4f463ad82f2b4e09324a518fb3e8c8abf6c07720dafd9f1ada75be35c",
+  "size_bytes": 12259544,
+  "source_airac": "2613"
 }
