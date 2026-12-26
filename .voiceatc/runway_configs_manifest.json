@@ -1,5 +1,5 @@
 {
-  "airport_count": 263,
+  "airport_count": 265,
   "airports": {
     "CYEG": {
       "repo_path": "C/CZ/CZEG/EDMONTON_TMA/CYEG/runway_configs.json",
@@ -290,6 +290,11 @@
       "repo_path": "E/ES/ESAA/ESOS_Y/ESOS_APP/ESSB/runway_configs.json",
       "sha256": "83b50bd599c560f87a21c9feeae88878bfa1b36a73f0fd6d0d451624e78284e1",
       "size_bytes": 232
+    },
+    "ETNL": {
+      "repo_path": "E/ED/EDWW/LAAGE_TMA/ETNL/runway_configs.json",
+      "sha256": "9403177e30e34924bfb6e09a67c7f1803d8011b7bb8342d41ed43780754de9bc",
+      "size_bytes": 226
     },
     "FACT": {
       "repo_path": "F/FA/FACA/CAPE_TOWN_CTR/FACT/runway_configs.json",
@@ -936,6 +941,11 @@
       "sha256": "74a18fa3c4376d572ee48ab648ac160a6a2920480dcd964096b1d45853f287fc",
       "size_bytes": 284
     },
+    "LUKK": {
+      "repo_path": "L/LU/LUUU/CHISINAU_TMA/LUKK/runway_configs.json",
+      "sha256": "5ed635521617fd14f43673b30df6905493bfb7c1ec45476fc69958a3fa99771a",
+      "size_bytes": 544
+    },
     "OEJN": {
       "repo_path": "O/OE/OEJD/JEDDAH_TMA/OEJN/runway_configs.json",
       "sha256": "e021e2159f60eea7463939d64f1bb5f6a3ae24a44c2c51a95174262dbacca1f2",
@@ -1318,12 +1328,12 @@
     }
   },
   "asset_name": "runway-configs-2613.zip",
-  "commit_sha": "faf9a08b4b36be86c84f52c2146e265af605721f",
+  "commit_sha": "9fab2232da88c66b422b949805f32bd21a383875",
   "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-26/runway-configs-2613.zip",
-  "published_at": "2026-12-26T07:14:08Z",
+  "published_at": "2026-12-26T11:46:16Z",
   "release_tag": "daily-2026-12-26",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 2,
-  "sha256": "3c42bbd0ef59ef8d0c08dc2e9e04e77d76363045c5fa296aaad1621f6043ecc6",
-  "size_bytes": 81905
+  "sha256": "8f9c0359ab8f838deb1ce4a2de93ba1f07fdc7f871d9e9a9f68f92cfde047c74",
+  "size_bytes": 82507
 }

@@ -1,6 +1,6 @@
 {
   "asset_name": "runway-configs-2613-full.zip",
-  "commit_sha": "faf9a08b4b36be86c84f52c2146e265af605721f",
+  "commit_sha": "9fab2232da88c66b422b949805f32bd21a383875",
   "dataset": "runway_configs",
   "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-26/runway-configs-2613-full.zip",
   "entries": [
@@ -764,6 +764,19 @@
       "requires": ["community.airspace_files"],
       "sha256": "600345cf049dfa17e0b04196355ffcda917938c50b54b4caf451a220988b4d91",
       "size_bytes": 247
+    },
+    {
+      "id": "ETNL",
+      "repo_path": "E/ED/EDWW/LAAGE_TMA/ETNL/runway_configs.json",
+      "sha256": "9403177e30e34924bfb6e09a67c7f1803d8011b7bb8342d41ed43780754de9bc",
+      "size_bytes": 226
+    },
+    {
+      "id": "ETNL",
+      "repo_path": "airac_variants/E/ED/EDWW/LAAGE_TMA/ETNL/runway_configs.json",
+      "requires": ["community.airspace_files"],
+      "sha256": "f8dd347b58cad4e5f327aa6fb3ffdcce064aa26fb85e415c44ec2e1153ae2d9b",
+      "size_bytes": 241
     },
     {
       "id": "FACT",
@@ -2443,6 +2456,19 @@
       "size_bytes": 299
     },
     {
+      "id": "LUKK",
+      "repo_path": "L/LU/LUUU/CHISINAU_TMA/LUKK/runway_configs.json",
+      "sha256": "5ed635521617fd14f43673b30df6905493bfb7c1ec45476fc69958a3fa99771a",
+      "size_bytes": 544
+    },
+    {
+      "id": "LUKK",
+      "repo_path": "airac_variants/L/LU/LUUU/CHISINAU_TMA/LUKK/runway_configs.json",
+      "requires": ["community.airspace_files"],
+      "sha256": "7634b2ab77b8ea1b31ebce9c14ca1a08e069fbf8b5d4fba586d58d550feee4b9",
+      "size_bytes": 559
+    },
+    {
       "id": "OEJN",
       "repo_path": "O/OE/OEJD/JEDDAH_TMA/OEJN/runway_configs.json",
       "sha256": "e021e2159f60eea7463939d64f1bb5f6a3ae24a44c2c51a95174262dbacca1f2",
@@ -3438,11 +3464,11 @@
       "size_bytes": 1165
     }
   ],
-  "entry_count": 528,
-  "generated_at": "2026-12-26T07:14:08Z",
-  "published_at": "2026-12-26T07:14:08Z",
+  "entry_count": 532,
+  "generated_at": "2026-12-26T11:46:16Z",
+  "published_at": "2026-12-26T11:46:16Z",
   "release_tag": "daily-2026-12-26",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "a35548222b5317b5bb1987ce33d4e64be509895e6ab9d894a4f0b631bc4fe61a",
-  "size_bytes": 175234
+  "sha256": "62d3de4c2bb77ff6e702977b45ac75cc9328dcfb9de6300a4b828907b308d820",
+  "size_bytes": 176519
 }
