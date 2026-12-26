@@ -45,7 +45,8 @@
       "LP",
       "LR",
       "LS",
-      "LT"
+      "LT",
+      "LU"
     ],
     "O": ["OE", "OM", "OT"],
     "P": ["PA", "PG", "PH"],
@@ -311,6 +312,10 @@
       "authority": "navigraph_2607",
       "kind": "fir"
     },
+    "LUUU": {
+      "authority": "navigraph_2607",
+      "kind": "fir"
+    },
     "OEJD": {
       "authority": "navigraph_2607",
       "kind": "fir"
@@ -565,6 +570,7 @@
     "L/LS/LSAS/ZURICH_TMA": ["LSZH"],
     "L/LT/LTBB/ISTANBUL_TMA": ["LTBA", "LTFJ", "LTFM"],
     "L/LH/LHCC/BUDAPEST_TMA": ["LHBP"],
+    "L/LU/LUUU/CHISINAU_TMA": ["LUKK"],
     "O/OE/OEJD/JEDDAH_TMA": ["OEJN"],
     "O/OE/OEJD/RIYADH_TMA": ["OERK"],
     "O/OM/OMAE/ABU_DHABI_TMA": ["OMAA"],

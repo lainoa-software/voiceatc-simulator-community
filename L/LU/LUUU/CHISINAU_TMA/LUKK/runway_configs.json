@@ -1,0 +1,36 @@
+{
+  "schema": 3,
+  "airport": "LUKK",
+  "runway_configs": [
+    {
+      "id": "08_OPS",
+      "name": "08_OPS",
+      "arr": "08",
+      "dep": "08"
+    },
+    {
+      "id": "26_OPS",
+      "name": "26_OPS",
+      "arr": "26",
+      "dep": "26"
+    },
+    {
+      "id": "08_ARR_26_DEP",
+      "name": "08_ARR-26_DEP",
+      "arr": "08",
+      "dep": "26"
+    },
+    {
+      "id": "09_OPS",
+      "name": "09_OPS",
+      "arr": "09",
+      "dep": "09"
+    },
+    {
+      "id": "27_OPS",
+      "name": "27_OPS",
+      "arr": "27",
+      "dep": "27"
+    }
+  ]
+}
