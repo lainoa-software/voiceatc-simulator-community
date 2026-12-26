@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "origin": "EGLL",
+  "dest": "TBPB",
+  "routes": [
+    {
+      "id": "eb376498",
+      "route": "EGLL DCT GOGSI N621 EVTES N514 ADKIK JOZMA GAPLI OMOKO 48N015W 46N020W 4030N03000W 37N035W 32N040W 28N045W 24N050W 19N055W FISST URSIK BGI DCT TBPB",
+      "created_at": "2026-12-12T21:51:05Z",
+      "creation_airac": "2612"
+    }
+  ]
+}
