@@ -1,7 +1,7 @@
 {
   "asset_name": "color-profiles-2613.zip",
-  "commit_sha": "8314f30f5c9cbeea01a7372c9f0f0e03473a0805",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-25/color-profiles-2613.zip",
+  "commit_sha": "faf9a08b4b36be86c84f52c2146e265af605721f",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-26/color-profiles-2613.zip",
   "profile_count": 51,
   "profiles": {
     "C/CZ": {
@@ -714,8 +714,8 @@
       }
     }
   },
-  "published_at": "2026-12-25T07:38:55Z",
-  "release_tag": "daily-2026-12-25",
+  "published_at": "2026-12-26T07:14:08Z",
+  "release_tag": "daily-2026-12-26",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "schema_version": 2,
   "sha256": "bc303b895bcf324cdd3071aa5fd5f28ea78e040d373edb78f6f4e4453e625c91",
