@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import sys
 import zipfile
@@ -32,6 +33,7 @@ from legacy_contract import LEGACY_DATASET_MANIFEST_SCHEMA_VERSION, LEGACY_RELEA
 REPO_NAME = "lainoa-software/voiceatc-simulator-community"
 RELEASE_MANIFEST_ASSET_NAME = "release-manifest.json"
 RELEASE_TITLE_PREFIX = "Daily Community Release"
+NOTICES_FILE_NAME = "NOTICES.md"
 ZIP_TIMESTAMP = (2024, 1, 1, 0, 0, 0)
 ZIP_FILE_MODE = 0o100644 << 16
 
@@ -98,12 +100,61 @@ def _safe_repo_paths(paths: list[str], dataset_label: str) -> list[str]:
     return normalized
 
 
+def load_notices(root: Path) -> tuple[bytes, set[str]]:
+    """NOTICES.md and the repo files it lists. Their data may not ship without it, so a
+    missing file, an empty list or a listed file that moved stops the build."""
+    path = root / NOTICES_FILE_NAME
+    if not path.is_file():
+        raise ValueError(f"Missing {NOTICES_FILE_NAME}")
+    raw_bytes = path.read_bytes()
+    listed = {
+        f"{folder}/{name.strip()}"
+        for folder, names in re.findall(r"^- `([^`]+)`: (.+)$", raw_bytes.decode("utf-8"), re.MULTILINE)
+        for name in names.split(",")
+    }
+    if not listed:
+        raise ValueError(f"{NOTICES_FILE_NAME} lists no files")
+    gone = sorted(repo_path for repo_path in listed if not (root / repo_path).is_file())
+    if gone:
+        raise ValueError(f"{NOTICES_FILE_NAME} lists files that are not there: {', '.join(gone)}")
+    return raw_bytes, listed
+
+
+def build_zip_with_notices(
+    root: Path,
+    archive_sources: dict[str, str],
+    output_path: Path,
+    notices: tuple[bytes, set[str]],
+    *,
+    generated_bytes: dict[str, bytes] | None = None,
+    add_entry: bool = False,
+) -> dict[str, object]:
+    """A zip holding a listed file gets NOTICES.md as its comment, and as an entry when
+    ``add_entry``. Only the ``-full`` zips may: the game drops unlisted entries from those,
+    but rejects the whole download of a default zip that has one."""
+    raw_bytes, listed = notices
+    holds_listed = any(
+        path.removeprefix("airac_variants/").removeprefix("feature_variants/") in listed
+        for path in archive_sources
+    )
+    if holds_listed and add_entry:
+        archive_sources = {**archive_sources, NOTICES_FILE_NAME: NOTICES_FILE_NAME}
+    return build_deterministic_zip_from_sources(
+        root,
+        archive_sources,
+        output_path,
+        generated_bytes=generated_bytes,
+        comment=raw_bytes if holds_listed else b"",
+    )
+
+
 def build_deterministic_zip_from_sources(
     root: Path,
     archive_sources: dict[str, str],
     output_path: Path,
     *,
     generated_bytes: dict[str, bytes] | None = None,
+    comment: bytes = b"",
 ) -> dict[str, object]:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     in_memory = generated_bytes or {}
@@ -130,6 +181,7 @@ def build_deterministic_zip_from_sources(
             info.create_system = 3
             info.external_attr = ZIP_FILE_MODE
             archive.writestr(info, payload_bytes)
+        archive.comment = comment
 
     raw_bytes = output_path.read_bytes()
     return {
@@ -405,6 +457,7 @@ def build_release_bundle(
     root: Path = ROOT,
 ) -> dict[str, object]:
     output_dir.mkdir(parents=True, exist_ok=True)
+    notices = load_notices(root)
 
     routes_distribution = routes_release_manifest.validate_routes_distribution(root)
     airac = str(routes_distribution["rich"]["airac"])
@@ -496,35 +549,40 @@ def build_release_bundle(
     mva_repo_paths = sorted({str(entry["repo_path"]) for entry in mva_airports.values()})
     runway_repo_paths = sorted({str(entry["repo_path"]) for entry in runway_airports.values()})
     misc_drawings_repo_paths = sorted({str(entry["repo_path"]) for entry in misc_drawings_airports.values()})
-    mva_asset = build_deterministic_zip_from_sources(
+    mva_asset = build_zip_with_notices(
         root,
         {p: p for p in mva_repo_paths},
         output_dir / mva_asset_name,
+        notices,
         generated_bytes=mva_generated_bytes,
     )
-    runway_asset = build_deterministic_zip_from_sources(
+    runway_asset = build_zip_with_notices(
         root,
         {p: p for p in runway_repo_paths},
         output_dir / runway_asset_name,
+        notices,
         generated_bytes=runway_generated_bytes,
     )
-    sector_data_asset = build_deterministic_zip_from_sources(
+    sector_data_asset = build_zip_with_notices(
         root,
         sector_default_sources,
         output_dir / sector_data_asset_name,
+        notices,
         generated_bytes=sector_projected_bytes,
     )
-    misc_drawings_asset = build_deterministic_zip_from_sources(
+    misc_drawings_asset = build_zip_with_notices(
         root,
         {p: p for p in misc_drawings_repo_paths},
         output_dir / misc_drawings_asset_name,
+        notices,
         generated_bytes=misc_generated_bytes,
     )
     color_generated_bytes = color_profiles_projection.get("generated_bytes") or {}
-    color_profiles_asset = build_deterministic_zip_from_sources(
+    color_profiles_asset = build_zip_with_notices(
         root,
         color_default_sources,
         output_dir / color_profiles_asset_name,
+        notices,
         generated_bytes=color_generated_bytes,
     )
 
@@ -572,35 +630,45 @@ def build_release_bundle(
             color_full_entries.append(entry)
 
     full_assets = {
-        "mva": build_deterministic_zip_from_sources(
+        "mva": build_zip_with_notices(
             root,
             mva_full_sources,
             output_dir / _full_asset_name(mva_asset_name),
+            notices,
             generated_bytes=mva_generated_bytes,
+            add_entry=True,
         ),
-        "runway_configs": build_deterministic_zip_from_sources(
+        "runway_configs": build_zip_with_notices(
             root,
             runway_full_sources,
             output_dir / _full_asset_name(runway_asset_name),
+            notices,
             generated_bytes=runway_generated_bytes,
+            add_entry=True,
         ),
-        "sector_data": build_deterministic_zip_from_sources(
+        "sector_data": build_zip_with_notices(
             root,
             sector_full_sources,
             output_dir / _full_asset_name(sector_data_asset_name),
+            notices,
             generated_bytes=sector_full_bytes,
+            add_entry=True,
         ),
-        "misc_drawings": build_deterministic_zip_from_sources(
+        "misc_drawings": build_zip_with_notices(
             root,
             misc_full_sources,
             output_dir / _full_asset_name(misc_drawings_asset_name),
+            notices,
             generated_bytes=misc_generated_bytes,
+            add_entry=True,
         ),
-        "color_profiles": build_deterministic_zip_from_sources(
+        "color_profiles": build_zip_with_notices(
             root,
             color_full_sources,
             output_dir / _full_asset_name(color_profiles_asset_name),
+            notices,
             generated_bytes=color_full_generated,
+            add_entry=True,
         ),
     }
     full_manifests = {

@@ -77,6 +77,7 @@ Ask in the questions channel: https://discord.gg/Hr4Z8e3cyn
 
 This repository is licensed under
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Some airspace outlines keep their own licences: see [NOTICES.md](NOTICES.md).
 
 ## AIRAC variants
 

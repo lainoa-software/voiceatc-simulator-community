@@ -50,6 +50,8 @@ def build_fixture_repo(root: Path) -> None:
         encoding="utf-8",
     )
     (root / "ROUTES" / "routes_legacy.tsv").write_bytes(routes_path.read_bytes())
+    # The build needs the notices file; this one lists a file no zip carries.
+    (root / "NOTICES.md").write_text("- `ROUTES`: routes.tsv\n", encoding="utf-8")
 
     write_json(
         root / "L" / "LE" / "LECM" / "LECM_R2" / "MADRID_TMA" / "mva.json",
