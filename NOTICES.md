@@ -13,7 +13,6 @@ repository; download zips use the same paths, some of them under `airac_variants
 ## What we changed
 
 We changed the data: areas were joined, split, cut, rounded and in places given new heights.
-In the map drawing files, control zone borders were drawn from the data.
 
 ## Oakland ARTCC on VATSIM
 
