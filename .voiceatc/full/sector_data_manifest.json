@@ -1,8 +1,8 @@
 {
   "asset_name": "sector-data-2613-full.zip",
-  "commit_sha": "e36c90a6b2ca3fbcd9712e088e726278ca40b68d",
+  "commit_sha": "04769898734df1afc3b812037a34c9ec9305cea5",
   "dataset": "sector_data",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-29/sector-data-2613-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-30/sector-data-2613-full.zip",
   "entries": [
     {
       "files": {
@@ -3201,8 +3201,8 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZOA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "116cb7c167e8b4e14839f3d2803b86f3dd119fec1b6fa60c5cf4b94570a908d2",
-          "size_bytes": 30768
+          "sha256": "445c41dfa368932a3b976c2abf3a08cc60a61ca1d9b5b2d8fc2e8a5851984dcc",
+          "size_bytes": 27722
         }
       },
       "id": "K/KZOA",
@@ -3239,8 +3239,8 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "f7bc256f32bc0bd98b000f1f65f0bbcd22b38a483d27776b83161b7f51c2945b",
-          "size_bytes": 100626
+          "sha256": "23c922151f087bb526a43937f2fc52a2d01458d834f569aa4a7a2f283376ed1c",
+          "size_bytes": 36325
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/tma_coordination.json",
@@ -3269,8 +3269,8 @@
         "definitions": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/sector_definitions.json",
           "requires": ["community.airspace_files"],
-          "sha256": "f7bc256f32bc0bd98b000f1f65f0bbcd22b38a483d27776b83161b7f51c2945b",
-          "size_bytes": 100626
+          "sha256": "23c922151f087bb526a43937f2fc52a2d01458d834f569aa4a7a2f283376ed1c",
+          "size_bytes": 36325
         },
         "tma_coordination": {
           "repo_path": "airac_variants/K/KZOA/SFO_TMA/tma_coordination.json",
@@ -10343,10 +10343,10 @@
     }
   ],
   "entry_count": 434,
-  "generated_at": "2026-12-29T08:17:53Z",
-  "published_at": "2026-12-29T08:17:53Z",
-  "release_tag": "daily-2026-12-29",
+  "generated_at": "2026-12-30T07:53:14Z",
+  "published_at": "2026-12-30T07:53:14Z",
+  "release_tag": "daily-2026-12-30",
   "repo": "lainoa-software/voiceatc-simulator-community",
-  "sha256": "328a1be6056b2b4406d5e8838ae40cb30cf9317f81ae7e947df085acbc998be7",
-  "size_bytes": 1771869
+  "sha256": "d3add3a80d9ba9555d82ac981e4fd76df4473e13014eb817cff757d7fa355f44",
+  "size_bytes": 1772166
 }

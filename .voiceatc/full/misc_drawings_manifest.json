@@ -1,8 +1,8 @@
 {
   "asset_name": "misc-drawings-2613-full.zip",
-  "commit_sha": "e36c90a6b2ca3fbcd9712e088e726278ca40b68d",
+  "commit_sha": "04769898734df1afc3b812037a34c9ec9305cea5",
   "dataset": "misc_drawings",
-  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-29/misc-drawings-2613-full.zip",
+  "download_url": "https://github.com/lainoa-software/voiceatc-simulator-community/releases/download/daily-2026-12-30/misc-drawings-2613-full.zip",
   "entries": [
     {
       "id": "CYUL",
@@ -695,9 +695,9 @@
     }
   ],
   "entry_count": 106,
-  "generated_at": "2026-12-29T08:17:53Z",
-  "published_at": "2026-12-29T08:17:53Z",
-  "release_tag": "daily-2026-12-29",
+  "generated_at": "2026-12-30T07:53:14Z",
+  "published_at": "2026-12-30T07:53:14Z",
+  "release_tag": "daily-2026-12-30",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "sha256": "b258804ce451685ec6faf2d1123166b4224e759269a8b2d9312bde2ae0559d58",
   "size_bytes": 848073
