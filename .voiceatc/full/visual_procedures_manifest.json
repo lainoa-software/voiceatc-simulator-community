@@ -121,7 +121,7 @@
       "size_bytes": 2157
     }
   },
-  "published_at": "2026-12-30T07:53:21Z",
+  "published_at": "2026-12-31T07:56:18Z",
   "repo": "lainoa-software/voiceatc-simulator-community",
   "requires": ["community.airac_overrides", "community.airspace_files"],
   "schema_version": 1
