@@ -10,7 +10,7 @@
       },
       "6HW": {
         "positions": {
-          "LEBLF24": ["LEBLFW", "LEBLCTR"],
+          "LEBLF24": ["LEBLF24", "LEBLCTR"],
           "LEBLT1": ["LEBLT1W"],
           "LEBLT2": ["LEBLT2W"],
           "LEBLT3": ["LEBLT3W"],
@@ -27,7 +27,7 @@
       },
       "6GE": {
         "positions": {
-          "LEBLF06": ["LEBLFE", "LEBLCTR"],
+          "LEBLF06": ["LEBLF06", "LEBLCTR"],
           "LEBLT1": ["LEBLT1E"],
           "LEBLT2": ["LEBLT2E"],
           "LEBLT3": ["LEBLT3E"],
