@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "origin": "ETNN",
+  "dest": "ETNL",
+  "routes": [
+    {
+      "id": "17fb560e",
+      "route": "ETNN DCT BAM DCT EXOBA DCT WUN DCT LAG DCT ETNL",
+      "created_at": "2027-01-01T23:05:02Z",
+      "creation_airac": "2613"
+    }
+  ]
+}
